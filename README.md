@@ -1,14 +1,18 @@
 # VibraSense Studio
 
-VibraSense is a local laboratory application for studying fluid viscosity through damped motion. An ESP32 records magnetic field and temperature data. Studio processes the signals, compares measurements with reference fluids, and keeps a record of each trial.
+Watch a spring-mounted sphere settle in a liquid, then use the decay of its motion to study viscosity. VibraSense Studio processes magnetic field and temperature readings from an ESP32, compares trials with reference fluids, and saves the results locally.
 
 **[Download VibraSense for Windows x64 (1.51 GB)](https://github.com/noureldinwael6-ai/VibraSense/releases/download/studio-match-2026.12/VibraSense-Studio-Windows-x64.zip)** · [Release notes and SHA-256](https://github.com/noureldinwael6-ai/VibraSense/releases/tag/studio-match-2026.12)
 
-The portable download includes the application, calibration references, simulation banks, local Qwen assistant, ESP32 firmware and guides. GitHub’s **Code → Download ZIP** contains the [source project](#run-from-source).
+[![VibraSense Simulation Studio showing the immersed sphere, spring and two decaying curves for displacement and velocity](docs/screenshots/spring-response.png)](docs/screenshots/spring-response.png)
 
-[Operating guide](docs/Windows.md) · [Measurement model](PHYSICS_MODEL.md) · [Instrument setup](docs/Commissioning.md)
+*Simulation Studio · A 35 mm release in a virtual 10 cP liquid. The two plots follow the same motion over 12 seconds.*
+
+[Screenshot gallery](#screenshot-gallery) · [Operating guide](docs/Windows.md) · [Measurement model](PHYSICS_MODEL.md) · [Instrument setup](docs/Commissioning.md) · [Run from source](#run-from-source)
 
 ## Using Studio on Windows
+
+The portable download includes the application, calibration references, simulation banks, local Qwen assistant, ESP32 firmware and guides. GitHub’s **Code → Download ZIP** contains the [source project](#run-from-source).
 
 1. Download the Windows x64 ZIP above and extract the whole archive into a new folder.
 2. Open **Codex last version** and run **Start VibraSense.bat**. Keep the console open while using Studio.
@@ -17,6 +21,35 @@ The portable download includes the application, calibration references, simulati
 5. Review the recorded trials in **Analysis & library**. Export an experiment ZIP for a single sample or make a full backup before moving computers.
 
 Studio stores local data under `%LOCALAPPDATA%\VibraSenseCodex` by default. A source checkout or release download does not transfer your experiment history.
+
+## Screenshot gallery
+
+These screenshots come from the running application. The examples use simulated signals and fluids. Select an image to see it at full size.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="docs/screenshots/workspace.png"><img src="docs/screenshots/workspace.png" alt="Studio home with Calibration, Test fluid, Simulation, and Analysis and library workspaces" width="100%"></a>
+      <br><strong>Choose a workflow</strong><br>Start a calibration, test a sample, simulate a release or revisit saved trials.
+    </td>
+    <td width="50%" valign="top">
+      <a href="docs/screenshots/digital-twin.png"><img src="docs/screenshots/digital-twin.png" alt="3D digital twin showing travel limits, the sensor beneath the vessel and force arrows on the sphere" width="100%"></a>
+      <br><strong>Explore the 3D apparatus</strong><br>Rotate the digital twin and follow the balance of weight, buoyancy and drag.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="docs/screenshots/signal-fit.png"><img src="docs/screenshots/signal-fit.png" alt="Three simulated magnetic axes, the fitted motion and the residual over time" width="100%"></a>
+      <br><strong>Inspect the fit</strong><br>Compare all three magnetic axes with the fitted motion and see where the model misses the signal.
+    </td>
+    <td width="50%" valign="top">
+      <a href="docs/screenshots/viscosity.png"><img src="docs/screenshots/viscosity.png" alt="Virtual laboratory showing dynamic and kinematic viscosity estimates, temperature, repeatability and simulation band" width="100%"></a>
+      <br><strong>Review the estimate</strong><br>Check dynamic and kinematic viscosity alongside temperature, repeatability and the simulation range.
+    </td>
+  </tr>
+</table>
+
+**Try the last two views without an instrument.** Open **Simulation → Virtual fluid laboratory**. Use seed **38**, **One liquid · three releases**, a target of **63 cP**, density **843 kg/m³** and **20 °C**. Select **Run simulation** to inspect the prediction and the first release.
 
 ## How to read a result
 
