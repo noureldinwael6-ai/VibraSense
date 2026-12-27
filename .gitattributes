@@ -1,0 +1,10 @@
+# Preserve exact file bytes for scientific assets with pinned checksums.
+* -text
+*.zip binary
+*.sqlite binary
+*.npz binary
+*.npy binary
+*.gz binary
+*.jpeg binary
+*.wav binary
+

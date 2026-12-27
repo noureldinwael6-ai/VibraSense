@@ -1,0 +1,27 @@
+{
+  "origin": "virtual",
+  "source": "VibraSense_V3_7992_Results.csv",
+  "sha256": "2893fd5af76e127270978c260c4c27acc26b8e942ce5e4d8abc21f6a843dca6a",
+  "geometry": {
+    "moving_mass_g": 58,
+    "spring_N_m": 7,
+    "ball_diameter_mm": 10,
+    "beaker_diameter_mm": 80,
+    "beaker_depth_mm": 170
+  },
+  "imported": 3108,
+  "incompatible": 1776,
+  "duplicates": 0,
+  "skipped": 3108,
+  "other_files": 34,
+  "policy": "V3 bottom-mounted hypotheses only. Other geometries, holdouts, mixed archives and unverified schemas excluded. No training.",
+  "units": {
+    "true_density": "kg/m\u00b3",
+    "temperature_C": "\u00b0C",
+    "true_mu_cP": "cP",
+    "lengths": "mm"
+  },
+  "included": {
+    "Windows/_internal/assets/priority/cases.json.gz": "61714d77fe62e48a17a7777fac0cfed39a7309051e021f73f537c73bba78ba0c"
+  }
+}

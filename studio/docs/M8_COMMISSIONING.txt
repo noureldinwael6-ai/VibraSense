@@ -1,0 +1,59 @@
+VibraSense M8.2D  |  One guided recording attempt
+Open “New commissioning attempt.bat” for EACH attempt, including retries.
+Fill in this copy. Press Ctrl+S before connecting and after each step.
+Record unknowns as unknown. If blocked, go to 5 and keep this file.
+
+1  Before connection
+Operator / session / attempt number =
+Setup / sample / magnet orientation / sensor below beaker =
+Board / expected firmware / confirmed COM port =
+Wiring and LCD bus checked / buffer safe if reset =
+Current operator permission for connection / recording (separately) =
+
+Opening a port can reset the board. Stop if the port, wiring, buffer
+safety or connection permission is uncertain. No upload or settings change.
+
+2  Identify
+Use Start VibraSense Dev.bat → Sensors & distance. Connect only to the
+confirmed port. Recover pending data first. Stop on an incompatible board,
+missing RAW1 or EVID1, failed initialization or no recording permission.
+Reported firmware / capabilities / boot ID =
+Sensor readiness / register summary / connection stability =
+
+3  Capture
+In Test fluid or Calibrate with fluids choose the apparatus and sample.
+Allow enough time for return to rest. Choose Start guided recording.
+Check that saved rows advance. Let the ball settle. Mark equilibrium.
+Move to the intended close stretch. Enter a ruler reading only if measured.
+Use Mark + hold or Mark − hold by the setup sign. For enhanced references
+follow negative hold → equilibrium → positive hold. Follow the PC, as the
+LCD pauses. Show release cue is optional. Press Mark release as you let go.
+Watch damping through return to rest. Stop and save or wait for timed stop.
+Recording ID / planned stroke / measured signed holds (mm) =
+Observed settling / release / damping / return to rest =
+
+4  Compare with raw evidence
+Stay connected until saved. Keep Evidence ZIP and the original profile.
+Use Check sensor and recording, Analyze and review, then Review release.
+Evidence path or journal / saved rows / end reason / transfer complete =
+Tick and fresh XYZ rates (Hz) / longest gap (ms) / retries or missing rows =
+Strongest XYZ counts / overflow, read errors, rails or clock breaks =
+Manual mark / automatic estimate or uncertainty / reviewed row and reason =
+Raw motion versus observed stages / anomalies =
+
+Inspect gaps over 15 ms against the 100 Hz target. High counts alone do
+not establish clipping. Leave ambiguous onset unresolved unless supported.
+
+5  Preserve the outcome
+If interrupted, keep power, profile, port and boot. Use Resume transfer.
+Stop if still live. If recovery fails keep the journal and export the
+available prefix from Saved and interrupted recordings. Never clear to retry.
+Outcome (blocked / failed / partial / complete) =
+Where it stopped / exact error / recovery and evidence location =
+Consecutive complete recordings in this session =
+
+Count only distinct verified transfers with contiguous rows covering settling
+through return to rest. A resumed transfer is the same attempt. Keep every
+failure. For the next attempt create a fresh sheet before Repeat recording.
+Aim for five consecutive complete recordings. This checks acquisition only.
+No viscosity, displacement accuracy or physical release timing is certified.

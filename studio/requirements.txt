@@ -1,0 +1,10 @@
+# Development and local-release requirements. Version ranges allow wheel upgrades.
+fastapi>=0.110,<1
+uvicorn>=0.27,<1
+pyserial>=3.5,<4
+numpy>=1.26,<3
+scipy>=1.12,<2
+pydantic>=2,<3
+httpx>=0.27,<1
+# V6 adaptive inverse & sensor fault classifier uses Numba-compiled numerical kernels.
+numba>=0.60,<1

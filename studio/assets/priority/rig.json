@@ -1,0 +1,29 @@
+{
+  "name": "VibraSense bottom mount, approximate apparatus",
+  "source": "Operator report and sketch, 2026-12-17",
+  "status": "provisional",
+  "eligible_for_measured_calibration": false,
+  "magnetometer_position": "below the beaker, under the magnet",
+  "motion_axis": "vertical",
+  "positive_distance": "away from sensor",
+  "approximate": {
+    "ball_and_magnet_mass_kg": 0.058,
+    "spring_constant_N_per_m": 7.0,
+    "ball_diameter_m": 0.010,
+    "vessel_diameter_m": 0.080,
+    "vessel_depth_m": 0.170,
+    "nominal_capacity_L": 1.0
+  },
+  "unknown": {
+    "verified_internal_diameter_m": null,
+    "liquid_fill_depth_m": null,
+    "magnet_dimensions_m": null,
+    "sensor_to_vessel_gap_m": null,
+    "sensor_to_magnet_at_equilibrium_m": null,
+    "minimum_bottom_clearance_m": null,
+    "submerged_volume_m3": null,
+    "effective_drag_radius_m": null,
+    "total_effective_oscillating_mass_kg": null,
+    "uncertainties": null
+  }
+}

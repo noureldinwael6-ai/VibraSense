@@ -1,0 +1,445 @@
+fluid_id,family,label,glycerol_mass_fraction,base_temp_C,mu_Pas,rho_kgm3,provenance
+GW000,glycerol-water,0.0 wt% glycerol,0.0,25.0,0.0008927393204667217,996.890249910307,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW001,glycerol-water,0.4 wt% glycerol,0.004,25.0,0.0009011421790966648,997.7945929729067,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW002,glycerol-water,0.8 wt% glycerol,0.008,25.0,0.0009096671615406468,998.7070846810292,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW003,glycerol-water,1.2 wt% glycerol,0.012,25.0,0.00091831659107384,999.623801898415,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW004,glycerol-water,1.6 wt% glycerol,0.016,25.0,0.0009270928449487877,1000.5438512799195,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW005,glycerol-water,2.0 wt% glycerol,0.02,25.0,0.0009359983558686969,1001.466799622152,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW006,glycerol-water,2.4 wt% glycerol,0.024,25.0,0.0009450356135067895,1002.3923882838963,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW007,glycerol-water,2.8 wt% glycerol,0.028,25.0,0.0009542071660733401,1003.3204445657374,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW008,glycerol-water,3.2 wt% glycerol,0.032,25.0,0.0009635156219320668,1004.2508446015996,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW009,glycerol-water,3.6 wt% glycerol,0.036000000000000004,25.0,0.0009729636512676355,1005.1834949638761,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW010,glycerol-water,4.0 wt% glycerol,0.04,25.0,0.0009825539878060953,1006.1183224731103,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW011,glycerol-water,4.4 wt% glycerol,0.044,25.0,0.0009922894305901253,1007.0552680853848,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW012,glycerol-water,4.8 wt% glycerol,0.048,25.0,0.0010021728458110685,1007.9942829987735,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW013,glycerol-water,5.2 wt% glycerol,0.052000000000000005,25.0,0.0010122071686997833,1008.9353260537499,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW014,glycerol-water,5.6 wt% glycerol,0.056,25.0,0.0010223954054784513,1009.8783619304129,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW015,glycerol-water,6.0 wt% glycerol,0.06,25.0,0.0010327406353755307,1010.8233598585925,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW016,glycerol-water,6.4 wt% glycerol,0.064,25.0,0.001043246012706172,1011.7702926704129,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW017,glycerol-water,6.8 wt% glycerol,0.068,25.0,0.001053914769020473,1012.7191360886901,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW018,glycerol-water,7.2 wt% glycerol,0.07200000000000001,25.0,0.0010647502153220696,1013.6698681821075,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW019,glycerol-water,7.6 wt% glycerol,0.076,25.0,0.0010757557443596406,1014.6224689410441,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW020,glycerol-water,8.0 wt% glycerol,0.08,25.0,0.001086934832994031,1015.5769199424674,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW021,glycerol-water,8.4 wt% glycerol,0.084,25.0,0.001098291044643791,1016.533204081726,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW022,glycerol-water,8.8 wt% glycerol,0.088,25.0,0.0011098280318120478,1017.4913053554078,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW023,glycerol-water,9.2 wt% glycerol,0.092,25.0,0.001121549538697767,1018.4512086837045,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW024,glycerol-water,9.6 wt% glycerol,0.096,25.0,0.0011334594038945455,1019.4128997637503,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW025,glycerol-water,10.0 wt% glycerol,0.1,25.0,0.0011455615631802544,1020.3763649475094,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW026,glycerol-water,10.4 wt% glycerol,0.10400000000000001,25.0,0.0011578600524009526,1021.341591139329,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW027,glycerol-water,10.8 wt% glycerol,0.108,25.0,0.0011703590104526662,1022.308565709402,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW028,glycerol-water,11.2 wt% glycerol,0.112,25.0,0.0011830626823647443,1023.2772764201992,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW029,glycerol-water,11.6 wt% glycerol,0.116,25.0,0.0011959754224887059,1024.2477113635773,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW030,glycerol-water,12.0 wt% glycerol,0.12,25.0,0.0012091016977965985,1025.2198589067286,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW031,glycerol-water,12.4 wt% glycerol,0.124,25.0,0.001222446091293128,1026.1937076455065,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW032,glycerol-water,12.8 wt% glycerol,0.128,25.0,0.0012360133055459366,1027.1692463639477,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW033,glycerol-water,13.2 wt% glycerol,0.132,25.0,0.0012498081663386458,1028.1464639990281,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW034,glycerol-water,13.6 wt% glycerol,0.136,25.0,0.0012638356264514483,1029.1253496098645,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW035,glycerol-water,14.0 wt% glycerol,0.14,25.0,0.0012781007695742478,1030.1058923507162,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW036,glycerol-water,14.4 wt% glycerol,0.14400000000000002,25.0,0.0012926088143575818,1031.0880814472469,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW037,glycerol-water,14.8 wt% glycerol,0.148,25.0,0.0013073651186067438,1032.0719061755974,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW038,glycerol-water,15.2 wt% glycerol,0.152,25.0,0.0013223751836248243,1033.0573558438998,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW039,glycerol-water,15.6 wt% glycerol,0.156,25.0,0.001337644658710576,1034.0444197759068,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW040,glycerol-water,16.0 wt% glycerol,0.16,25.0,0.0013531793458173235,1035.033087296479,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW041,glycerol-water,16.4 wt% glycerol,0.164,25.0,0.0013689852043793735,1036.0233477186955,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW042,glycerol-water,16.8 wt% glycerol,0.168,25.0,0.0013850683563126896,1037.0151903323956,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW043,glycerol-water,17.2 wt% glycerol,0.17200000000000001,25.0,0.0014014350911969054,1038.0086043939868,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW044,glycerol-water,17.6 wt% glycerol,0.176,25.0,0.0014180918716460275,1039.003579117373,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW045,glycerol-water,18.0 wt% glycerol,0.18,25.0,0.0014350453388755852,1040.0001036658837,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW046,glycerol-water,18.4 wt% glycerol,0.184,25.0,0.0014523023184742341,1040.99816714509,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW047,glycerol-water,18.8 wt% glycerol,0.188,25.0,0.0014698698263882841,1041.997758596425,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW048,glycerol-water,19.2 wt% glycerol,0.192,25.0,0.0014877550751279554,1042.9988669915138,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW049,glycerol-water,19.6 wt% glycerol,0.196,25.0,0.0015059654802045506,1044.0014812271559,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW050,glycerol-water,20.0 wt% glycerol,0.2,25.0,0.0015245086668082312,1045.00559012089,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW051,glycerol-water,20.4 wt% glycerol,0.20400000000000001,25.0,0.0015433924767364385,1046.0111824070857,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW052,glycerol-water,20.8 wt% glycerol,0.20800000000000002,25.0,0.001562624975583551,1047.0182467335196,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW053,glycerol-water,21.2 wt% glycerol,0.212,25.0,0.0015822144602027925,1048.026771658389,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW054,glycerol-water,21.6 wt% glycerol,0.216,25.0,0.0016021694664519876,1049.036745647725,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW055,glycerol-water,22.0 wt% glycerol,0.22,25.0,0.0016224987772352492,1050.048157073177,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW056,glycerol-water,22.4 wt% glycerol,0.224,25.0,0.0016432114308532733,1051.06099421013,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW057,glycerol-water,22.8 wt% glycerol,0.228,25.0,0.0016643167296755623,1052.075245236138,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW058,glycerol-water,23.2 wt% glycerol,0.232,25.0,0.00168582424914843,1053.0908982296403,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW059,glycerol-water,23.6 wt% glycerol,0.23600000000000002,25.0,0.0017077438471534236,1054.1079411689486,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW060,glycerol-water,24.0 wt% glycerol,0.24,25.0,0.0017300856737314117,1055.1263619314775,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW061,glycerol-water,24.4 wt% glycerol,0.244,25.0,0.001752860181188362,1056.1461482932073,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW062,glycerol-water,24.8 wt% glycerol,0.248,25.0,0.0017760781345996155,1057.1672879283615,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW063,glycerol-water,25.2 wt% glycerol,0.252,25.0,0.0017997506227302492,1058.1897684092833,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW064,glycerol-water,25.6 wt% glycerol,0.256,25.0,0.0018238890693900189,1059.213577206503,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW065,glycerol-water,26.0 wt% glycerol,0.26,25.0,0.001848505245242252,1060.2387016889797,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW066,glycerol-water,26.4 wt% glycerol,0.264,25.0,0.0018736112800870491,1061.2651291245122,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW067,glycerol-water,26.8 wt% glycerol,0.268,25.0,0.0018992196756400946,1062.292846680304,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW068,glycerol-water,27.2 wt% glycerol,0.272,25.0,0.0019253433188295517,1063.3218414236796,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW069,glycerol-water,27.6 wt% glycerol,0.276,25.0,0.00195199549563451,1064.352100322942,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW070,glycerol-water,28.0 wt% glycerol,0.28,25.0,0.0019791899054897384,1065.3836102483606,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW071,glycerol-water,28.4 wt% glycerol,0.28400000000000003,25.0,0.0020069406762826805,1066.4163579732906,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW072,glycerol-water,28.8 wt% glycerol,0.28800000000000003,25.0,0.002035262379969997,1067.450330175411,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW073,glycerol-water,29.2 wt% glycerol,0.292,25.0,0.0020641700488422746,1068.4855134380803,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW074,glycerol-water,29.6 wt% glycerol,0.296,25.0,0.0020936791924670885,1069.521894251801,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW075,glycerol-water,30.0 wt% glycerol,0.3,25.0,0.0021238058153420637,1070.5594590157943,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW076,glycerol-water,30.4 wt% glycerol,0.304,25.0,0.002154566435291269,1071.5981940396716,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW077,glycerol-water,30.8 wt% glycerol,0.308,25.0,0.0021859781026399845,1072.6380855452098,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW078,glycerol-water,31.2 wt% glycerol,0.312,25.0,0.002218058420204734,1073.6791196682154,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW079,glycerol-water,31.6 wt% glycerol,0.316,25.0,0.0022508255641373667,1074.7212824604844,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW080,glycerol-water,32.0 wt% glycerol,0.32,25.0,0.002284298305664059,1075.7645598918477,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW081,glycerol-water,32.4 wt% glycerol,0.324,25.0,0.0023184960337622293,1076.8089378523018,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW082,glycerol-water,32.8 wt% glycerol,0.328,25.0,0.002353438778820681,1077.8544021542216,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW083,glycerol-water,33.2 wt% glycerol,0.332,25.0,0.002389147237330672,1078.9009385346535,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW084,glycerol-water,33.6 wt% glycerol,0.336,25.0,0.002425642797658185,1079.9485326576853,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW085,glycerol-water,34.0 wt% glycerol,0.34,25.0,0.002462947566950385,1080.9971701168904,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW086,glycerol-water,34.4 wt% glycerol,0.34400000000000003,25.0,0.0025010843992321324,1082.0468364378462,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW087,glycerol-water,34.8 wt% glycerol,0.34800000000000003,25.0,0.002540076924751411,1083.0975170807203,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW088,glycerol-water,35.2 wt% glycerol,0.352,25.0,0.0025799495806358122,1084.1491974429293,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW089,glycerol-water,35.6 wt% glycerol,0.356,25.0,0.0026207276429256053,1085.2018628618623,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW090,glycerol-water,36.0 wt% glycerol,0.36,25.0,0.002662437260052513,1086.2554986176674,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW091,glycerol-water,36.4 wt% glycerol,0.364,25.0,0.0027051054878372126,1087.3100899361068,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW092,glycerol-water,36.8 wt% glycerol,0.368,25.0,0.002748760326082586,1088.3656219914683,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW093,glycerol-water,37.2 wt% glycerol,0.372,25.0,0.0027934307568441286,1089.4220799095406,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW094,glycerol-water,37.6 wt% glycerol,0.376,25.0,0.0028391467844634454,1090.479448770644,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW095,glycerol-water,38.0 wt% glycerol,0.38,25.0,0.002885939477455677,1091.5377136127217,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW096,glycerol-water,38.4 wt% glycerol,0.384,25.0,0.0029338410123468713,1092.5968594344843,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW097,glycerol-water,38.8 wt% glycerol,0.388,25.0,0.0029828847195627266,1093.6568711986083,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW098,glycerol-water,39.2 wt% glycerol,0.392,25.0,0.0030331051314761086,1094.717733834989,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW099,glycerol-water,39.6 wt% glycerol,0.396,25.0,0.003084538032726802,1095.7794322440438,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW100,glycerol-water,40.0 wt% glycerol,0.4,25.0,0.0031372205129336183,1096.8419513000647,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW101,glycerol-water,40.4 wt% glycerol,0.404,25.0,0.0031911910219260373,1097.9052758546213,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW102,glycerol-water,40.8 wt% glycerol,0.40800000000000003,25.0,0.003246489427629887,1098.9693907400097,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW103,glycerol-water,41.2 wt% glycerol,0.41200000000000003,25.0,0.0033031570767496463,1100.034280772748,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW104,glycerol-water,41.6 wt% glycerol,0.41600000000000004,25.0,0.0033612368583983325,1101.0999307571158,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW105,glycerol-water,42.0 wt% glycerol,0.42,25.0,0.0034207732708349207,1102.1663254887367,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW106,glycerol-water,42.4 wt% glycerol,0.424,25.0,0.003481812491478893,1103.233449758205,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW107,glycerol-water,42.8 wt% glycerol,0.428,25.0,0.0035444024503816372,1104.3012883547497,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW108,glycerol-water,43.2 wt% glycerol,0.432,25.0,0.003608592907345382,1105.3698260699396,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW109,glycerol-water,43.6 wt% glycerol,0.436,25.0,0.0036744355328919356,1106.439047701426,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW110,glycerol-water,44.0 wt% glycerol,0.44,25.0,0.003741983993295842,1107.5089380567208,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW111,glycerol-water,44.4 wt% glycerol,0.444,25.0,0.0038112940399098027,1108.57948195701,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW112,glycerol-water,44.8 wt% glycerol,0.448,25.0,0.0038824236030243144,1109.6506642410031,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW113,glycerol-water,45.2 wt% glycerol,0.452,25.0,0.0039554328905185236,1110.7224697688084,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW114,glycerol-water,45.6 wt% glycerol,0.456,25.0,0.004030384491575301,1111.7948834258461,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW115,glycerol-water,46.0 wt% glycerol,0.46,25.0,0.004107343485750845,1112.8678901267842,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW116,glycerol-water,46.4 wt% glycerol,0.464,25.0,0.004186377557707332,1113.941474819506,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW117,glycerol-water,46.8 wt% glycerol,0.468,25.0,0.0042675571179368295,1115.0156224891011,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW118,glycerol-water,47.2 wt% glycerol,0.47200000000000003,25.0,0.004350955429825642,1116.09031816188,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW119,glycerol-water,47.6 wt% glycerol,0.47600000000000003,25.0,0.004436648743430762,1117.1655469094135,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW120,glycerol-water,48.0 wt% glycerol,0.48,25.0,0.004524716436363986,1118.2412938525902,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW121,glycerol-water,48.4 wt% glycerol,0.484,25.0,0.004615241162205144,1119.3175441656942,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW122,glycerol-water,48.8 wt% glycerol,0.488,25.0,0.004708309006893341,1120.3942830805004,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW123,glycerol-water,49.2 wt% glycerol,0.492,25.0,0.00480400965357462,1121.4714958903808,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW124,glycerol-water,49.6 wt% glycerol,0.496,25.0,0.0049024365564161385,1122.54916795443,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW125,glycerol-water,50.0 wt% glycerol,0.5,25.0,0.0050036871239308505,1123.6272847015973,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW126,glycerol-water,50.4 wt% glycerol,0.504,25.0,0.005107862912393075,1124.7058316348293,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW127,glycerol-water,50.8 wt% glycerol,0.508,25.0,0.00521506982996436,1125.7847943352185,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW128,glycerol-water,51.2 wt% glycerol,0.512,25.0,0.0053254183521910135,1126.8641584661577,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW129,glycerol-water,51.6 wt% glycerol,0.516,25.0,0.005439023749579588,1127.9439097774955,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW130,glycerol-water,52.0 wt% glycerol,0.52,25.0,0.005556006328005145,1129.0240341096917,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW131,glycerol-water,52.4 wt% glycerol,0.524,25.0,0.005676491682758838,1130.1045173979708,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW132,glycerol-water,52.8 wt% glycerol,0.528,25.0,0.005800610967097492,1131.1853456764698,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW133,glycerol-water,53.2 wt% glycerol,0.532,25.0,0.005928501176217866,1132.266505082377,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW134,glycerol-water,53.6 wt% glycerol,0.536,25.0,0.006060305447642845,1133.3479818600622,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW135,glycerol-water,54.0 wt% glycerol,0.54,25.0,0.006196173379076725,1134.4297623651912,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW136,glycerol-water,54.4 wt% glycerol,0.544,25.0,0.006336261364861474,1135.5118330688251,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW137,glycerol-water,54.8 wt% glycerol,0.548,25.0,0.0064807329522468616,1136.5941805614984,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW138,glycerol-water,55.2 wt% glycerol,0.552,25.0,0.006629759218774356,1137.6767915572764,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW139,glycerol-water,55.6 wt% glycerol,0.556,25.0,0.006783519172168611,1138.7596528977829,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW140,glycerol-water,56.0 wt% glycerol,0.56,25.0,0.006942200174231906,1139.8427515562007,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW141,glycerol-water,56.4 wt% glycerol,0.5640000000000001,25.0,0.007105998390345906,1140.9260746412374,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW142,glycerol-water,56.8 wt% glycerol,0.5680000000000001,25.0,0.007275119266303785,1142.0096094010532,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW143,glycerol-water,57.2 wt% glycerol,0.5720000000000001,25.0,0.007449778034322788,1143.0933432271472,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW144,glycerol-water,57.6 wt% glycerol,0.5760000000000001,25.0,0.00763020025022576,1144.1772636581995,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW145,glycerol-water,58.0 wt% glycerol,0.58,25.0,0.007816622363928948,1145.2613583838597,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW146,glycerol-water,58.4 wt% glycerol,0.584,25.0,0.008009292325535086,1146.3456152484853,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW147,glycerol-water,58.8 wt% glycerol,0.588,25.0,0.008208470229505084,1147.430022254814,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW148,glycerol-water,59.2 wt% glycerol,0.592,25.0,0.008414428999571138,1148.5145675675785,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW149,glycerol-water,59.6 wt% glycerol,0.596,25.0,0.008627455117258796,1149.5992395170456,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW150,glycerol-water,60.0 wt% glycerol,0.6,25.0,0.008847849397107737,1150.6840266024815,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW151,glycerol-water,60.4 wt% glycerol,0.604,25.0,0.00907592781192188,1151.7689174955349,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW152,glycerol-water,60.8 wt% glycerol,0.608,25.0,0.009312022371640891,1152.8539010435343,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW153,glycerol-water,61.2 wt% glycerol,0.612,25.0,0.009556482059708975,1153.9389662726876,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW154,glycerol-water,61.6 wt% glycerol,0.616,25.0,0.009809673831125021,1155.0241023911824,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW155,glycerol-water,62.0 wt% glycerol,0.62,25.0,0.010071983676693003,1156.1092987921784,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW156,glycerol-water,62.4 wt% glycerol,0.624,25.0,0.010343817758356248,1157.1945450566798,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW157,glycerol-water,62.8 wt% glycerol,0.628,25.0,0.010625603620894748,1158.2798309562886,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW158,glycerol-water,63.2 wt% glycerol,0.632,25.0,0.010917791485696571,1159.3651464558204,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW159,glycerol-water,63.6 wt% glycerol,0.636,25.0,0.011220855632783818,1160.45048171578,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW160,glycerol-water,64.0 wt% glycerol,0.64,25.0,0.01153529587778559,1161.535827094685,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW161,glycerol-water,64.4 wt% glycerol,0.644,25.0,0.01186163915110829,1162.6211731512283,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW162,glycerol-water,64.8 wt% glycerol,0.648,25.0,0.01220044118716273,1163.7065106462646,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW163,glycerol-water,65.2 wt% glycerol,0.652,25.0,0.0125522883321716,1164.7918305446162,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW164,glycerol-water,65.6 wt% glycerol,0.656,25.0,0.012917799479807068,1165.8771240166793,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW165,glycerol-water,66.0 wt% glycerol,0.66,25.0,0.013297628144701153,1166.962382439821,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW166,glycerol-water,66.4 wt% glycerol,0.664,25.0,0.013692464684738705,1168.0475973995542,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW167,glycerol-water,66.8 wt% glycerol,0.668,25.0,0.014103038683992195,1169.1327606904688,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW168,glycerol-water,67.2 wt% glycerol,0.672,25.0,0.014530121509195673,1170.2178643169152,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW169,glycerol-water,67.6 wt% glycerol,0.676,25.0,0.014974529053793982,1171.3029004934072,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW170,glycerol-water,68.0 wt% glycerol,0.68,25.0,0.01543712468485015,1172.387861644744,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW171,glycerol-water,68.4 wt% glycerol,0.684,25.0,0.015918822409462515,1173.4727404058126,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW172,glycerol-water,68.8 wt% glycerol,0.6880000000000001,25.0,0.016420590278844755,1174.557529621067,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW173,glycerol-water,69.2 wt% glycerol,0.6920000000000001,25.0,0.016943454049871055,1175.6422223436498,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW174,glycerol-water,69.6 wt% glycerol,0.6960000000000001,25.0,0.017488501125701408,1176.7268118341356,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW175,glycerol-water,70.0 wt% glycerol,0.7000000000000001,25.0,0.018056884799095136,1177.8112915588713,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW176,glycerol-water,70.4 wt% glycerol,0.704,25.0,0.018649828824214072,1178.895655187883,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW177,glycerol-water,70.8 wt% glycerol,0.708,25.0,0.01926863234513256,1179.979896592319,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW178,glycerol-water,71.2 wt% glycerol,0.712,25.0,0.019914675211932308,1181.0640098413965,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW179,glycerol-water,71.6 wt% glycerol,0.716,25.0,0.02058942371819672,1182.1479891988158,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW180,glycerol-water,72.0 wt% glycerol,0.72,25.0,0.021294436796956355,1183.2318291186032,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW181,glycerol-water,72.4 wt% glycerol,0.724,25.0,0.022031372715715657,1184.3155242403388,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW182,glycerol-water,72.8 wt% glycerol,0.728,25.0,0.022801996315143003,1185.399069383727,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW183,glycerol-water,73.2 wt% glycerol,0.732,25.0,0.02360818684037735,1186.4824595424534,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW184,glycerol-water,73.6 wt% glycerol,0.736,25.0,0.02445194641874376,1187.5656898772822,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW185,glycerol-water,74.0 wt% glycerol,0.74,25.0,0.02533540924302761,1188.6487557083244,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW186,glycerol-water,74.4 wt% glycerol,0.744,25.0,0.026260851525398317,1189.731652506421,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW187,glycerol-water,74.8 wt% glycerol,0.748,25.0,0.027230702293661205,1190.8143758835624,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW188,glycerol-water,75.2 wt% glycerol,0.752,25.0,0.028247555108831836,1191.8969215822724,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW189,glycerol-water,75.6 wt% glycerol,0.756,25.0,0.029314180791155005,1192.979285463862,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW190,glycerol-water,76.0 wt% glycerol,0.76,25.0,0.030433541250726805,1194.0614634954693,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW191,glycerol-water,76.4 wt% glycerol,0.764,25.0,0.03160880452893765,1195.1434517357716,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW192,glycerol-water,76.8 wt% glycerol,0.768,25.0,0.03284336116815517,1196.225246319261,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW193,glycerol-water,77.2 wt% glycerol,0.772,25.0,0.034140842039554864,1197.3068434389493,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW194,glycerol-water,77.6 wt% glycerol,0.776,25.0,0.03550513777293945,1198.3882393273705,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW195,glycerol-water,78.0 wt% glycerol,0.78,25.0,0.03694041994794618,1199.469430235715,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW196,glycerol-water,78.4 wt% glycerol,0.784,25.0,0.03845116422343205,1200.5504124109264,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW197,glycerol-water,78.8 wt% glycerol,0.788,25.0,0.04004217560127946,1201.6311820705648,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW198,glycerol-water,79.2 wt% glycerol,0.792,25.0,0.041718616042647684,1202.7117353752226,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW199,glycerol-water,79.6 wt% glycerol,0.796,25.0,0.04348603467910607,1203.7920683982434,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW200,glycerol-water,80.0 wt% glycerol,0.8,25.0,0.04535040088846916,1204.8721770924817,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW201,glycerol-water,80.4 wt% glycerol,0.804,25.0,0.0473181405359025,1205.9520572537886,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW202,glycerol-water,80.8 wt% glycerol,0.808,25.0,0.04939617571542494,1207.0317044808853,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW203,glycerol-water,81.2 wt% glycerol,0.812,25.0,0.05159196836581201,1208.1111141312326,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW204,glycerol-water,81.6 wt% glycerol,0.8160000000000001,25.0,0.053913568178688046,1209.1902812724575,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW205,glycerol-water,82.0 wt% glycerol,0.8200000000000001,25.0,0.05636966526594864,1210.269200628835,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW206,glycerol-water,82.4 wt% glycerol,0.8240000000000001,25.0,0.05896964810934865,1211.3478665222651,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW207,glycerol-water,82.8 wt% glycerol,0.8280000000000001,25.0,0.061723667378002285,1212.4262728070817,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW208,glycerol-water,83.2 wt% glycerol,0.8320000000000001,25.0,0.06464270627068093,1213.5044127979697,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW209,glycerol-water,83.6 wt% glycerol,0.836,25.0,0.06773865812032337,1214.5822791901226,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW210,glycerol-water,84.0 wt% glycerol,0.84,25.0,0.07102441208943647,1215.659863970672,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW211,glycerol-water,84.4 wt% glycerol,0.844,25.0,0.07451394788859267,1216.7371583202494,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW212,glycerol-water,84.8 wt% glycerol,0.848,25.0,0.07822244056782654,1217.8141525033686,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW213,glycerol-water,85.2 wt% glycerol,0.852,25.0,0.08216637656443655,1218.890835746105,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW214,glycerol-water,85.6 wt% glycerol,0.856,25.0,0.08636368234291122,1219.967196099282,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW215,glycerol-water,86.0 wt% glycerol,0.86,25.0,0.0908338671361781,1221.043220285077,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW216,glycerol-water,86.4 wt% glycerol,0.864,25.0,0.09559818149533132,1222.118893524581,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW217,glycerol-water,86.8 wt% glycerol,0.868,25.0,0.10067979358115625,1223.1941993434014,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW218,glycerol-water,87.2 wt% glycerol,0.872,25.0,0.10610398538947867,1224.2691193518401,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW219,glycerol-water,87.6 wt% glycerol,0.876,25.0,0.11189837139867861,1225.3436329955189,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW220,glycerol-water,88.0 wt% glycerol,0.88,25.0,0.11809314246751931,1226.4177172714851,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW221,glycerol-water,88.4 wt% glycerol,0.884,25.0,0.12472133820165522,1227.491346403803,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW222,glycerol-water,88.8 wt% glycerol,0.888,25.0,0.13181915145585527,1228.5644914713587,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW223,glycerol-water,89.2 wt% glycerol,0.892,25.0,0.13942626915557652,1229.6371199789837,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW224,glycerol-water,89.6 wt% glycerol,0.896,25.0,0.14758625421713337,1230.7091953609493,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW225,glycerol-water,90.0 wt% glycerol,0.9,25.0,0.1563469740333904,1231.7806764032848,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW226,glycerol-water,90.4 wt% glycerol,0.904,25.0,0.1657610817870019,1232.8515165679726,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW227,glycerol-water,90.8 wt% glycerol,0.908,25.0,0.17588655777385678,1233.9216631977035,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW228,glycerol-water,91.2 wt% glycerol,0.912,25.0,0.18678731898693615,1234.991056574094,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW229,glycerol-water,91.6 wt% glycerol,0.916,25.0,0.19853390645056213,1236.0596287945996,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW230,glycerol-water,92.0 wt% glycerol,0.92,25.0,0.2112042612369899,1237.1273024230493,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW231,glycerol-water,92.4 wt% glycerol,0.924,25.0,0.22488460177704866,1238.1939888546835,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW232,glycerol-water,92.8 wt% glycerol,0.928,25.0,0.23967041703638708,1239.2595863171798,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW233,glycerol-water,93.2 wt% glycerol,0.932,25.0,0.2556675924191963,1240.3239774019464,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW234,glycerol-water,93.6 wt% glycerol,0.936,25.0,0.2729936879422232,1241.3870259811536,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW235,glycerol-water,94.0 wt% glycerol,0.9400000000000001,25.0,0.29177939136527203,1242.4485733095673,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW236,glycerol-water,94.4 wt% glycerol,0.9440000000000001,25.0,0.3121701726563159,1243.5084330265072,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW237,glycerol-water,94.8 wt% glycerol,0.9480000000000001,25.0,0.33432817051304686,1244.5663846460504,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW238,glycerol-water,95.2 wt% glycerol,0.9520000000000001,25.0,0.35843434678228697,1245.6221649251247,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW239,glycerol-water,95.6 wt% glycerol,0.9560000000000001,25.0,0.38469095066368764,1246.6754561800806,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW240,glycerol-water,96.0 wt% glycerol,0.96,25.0,0.41332434173493376,1247.7258700913358,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW241,glycerol-water,96.4 wt% glycerol,0.964,25.0,0.4445882293104585,1248.7729246158651,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW242,glycerol-water,96.8 wt% glycerol,0.968,25.0,0.4787673957087828,1249.8160099566378,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW243,glycerol-water,97.2 wt% glycerol,0.972,25.0,0.5161819829761366,1250.8543363271497,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW244,glycerol-water,97.6 wt% glycerol,0.976,25.0,0.5571924368866065,1251.8868496359264,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW245,glycerol-water,98.0 wt% glycerol,0.98,25.0,0.6022052190882561,1252.912086361899,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW246,glycerol-water,98.4 wt% glycerol,0.984,25.0,0.6516794186729249,1253.927901553764,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW247,glycerol-water,98.8 wt% glycerol,0.988,25.0,0.7061344189283069,1254.930894443551,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW248,glycerol-water,99.2 wt% glycerol,0.992,25.0,0.766158804460808,1255.9149535123104,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW249,glycerol-water,99.6 wt% glycerol,0.996,25.0,0.8324207293352551,1256.8661484130514,Cheng viscosity; Volk-Kahler density; synthetic recipe
+GW250,glycerol-water,100.0 wt% glycerol,1.0,25.0,0.9056800096938468,1257.7000000000016,Cheng viscosity; Volk-Kahler density; synthetic recipe
+PROP00,generic Newtonian stress fluid,0.5 cP / 700 kg/m3,,25.0,0.0005,700.0,Synthetic property specification; not named commercial fluid or certified standard
+PROP01,generic Newtonian stress fluid,2 cP / 700 kg/m3,,25.0,0.002,700.0,Synthetic property specification; not named commercial fluid or certified standard
+PROP02,generic Newtonian stress fluid,10 cP / 700 kg/m3,,25.0,0.01,700.0,Synthetic property specification; not named commercial fluid or certified standard
+PROP03,generic Newtonian stress fluid,50 cP / 700 kg/m3,,25.0,0.05,700.0,Synthetic property specification; not named commercial fluid or certified standard
+PROP04,generic Newtonian stress fluid,200 cP / 700 kg/m3,,25.0,0.2,700.0,Synthetic property specification; not named commercial fluid or certified standard
+PROP05,generic Newtonian stress fluid,1000 cP / 700 kg/m3,,25.0,1.0,700.0,Synthetic property specification; not named commercial fluid or certified standard
+PROP06,generic Newtonian stress fluid,4000 cP / 700 kg/m3,,25.0,4.0,700.0,Synthetic property specification; not named commercial fluid or certified standard
+PROP07,generic Newtonian stress fluid,10000 cP / 700 kg/m3,,25.0,10.0,700.0,Synthetic property specification; not named commercial fluid or certified standard
+PROP10,generic Newtonian stress fluid,0.5 cP / 850 kg/m3,,25.0,0.0005,850.0,Synthetic property specification; not named commercial fluid or certified standard
+PROP11,generic Newtonian stress fluid,2 cP / 850 kg/m3,,25.0,0.002,850.0,Synthetic property specification; not named commercial fluid or certified standard
+PROP12,generic Newtonian stress fluid,10 cP / 850 kg/m3,,25.0,0.01,850.0,Synthetic property specification; not named commercial fluid or certified standard
+PROP13,generic Newtonian stress fluid,50 cP / 850 kg/m3,,25.0,0.05,850.0,Synthetic property specification; not named commercial fluid or certified standard
+PROP14,generic Newtonian stress fluid,200 cP / 850 kg/m3,,25.0,0.2,850.0,Synthetic property specification; not named commercial fluid or certified standard
+PROP15,generic Newtonian stress fluid,1000 cP / 850 kg/m3,,25.0,1.0,850.0,Synthetic property specification; not named commercial fluid or certified standard
+PROP16,generic Newtonian stress fluid,4000 cP / 850 kg/m3,,25.0,4.0,850.0,Synthetic property specification; not named commercial fluid or certified standard
+PROP17,generic Newtonian stress fluid,10000 cP / 850 kg/m3,,25.0,10.0,850.0,Synthetic property specification; not named commercial fluid or certified standard
+PROP20,generic Newtonian stress fluid,0.5 cP / 1000 kg/m3,,25.0,0.0005,1000.0,Synthetic property specification; not named commercial fluid or certified standard
+PROP21,generic Newtonian stress fluid,2 cP / 1000 kg/m3,,25.0,0.002,1000.0,Synthetic property specification; not named commercial fluid or certified standard
+PROP22,generic Newtonian stress fluid,10 cP / 1000 kg/m3,,25.0,0.01,1000.0,Synthetic property specification; not named commercial fluid or certified standard
+PROP23,generic Newtonian stress fluid,50 cP / 1000 kg/m3,,25.0,0.05,1000.0,Synthetic property specification; not named commercial fluid or certified standard
+PROP24,generic Newtonian stress fluid,200 cP / 1000 kg/m3,,25.0,0.2,1000.0,Synthetic property specification; not named commercial fluid or certified standard
+PROP25,generic Newtonian stress fluid,1000 cP / 1000 kg/m3,,25.0,1.0,1000.0,Synthetic property specification; not named commercial fluid or certified standard
+PROP26,generic Newtonian stress fluid,4000 cP / 1000 kg/m3,,25.0,4.0,1000.0,Synthetic property specification; not named commercial fluid or certified standard
+PROP27,generic Newtonian stress fluid,10000 cP / 1000 kg/m3,,25.0,10.0,1000.0,Synthetic property specification; not named commercial fluid or certified standard
+PROP30,generic Newtonian stress fluid,0.5 cP / 1150 kg/m3,,25.0,0.0005,1150.0,Synthetic property specification; not named commercial fluid or certified standard
+PROP31,generic Newtonian stress fluid,2 cP / 1150 kg/m3,,25.0,0.002,1150.0,Synthetic property specification; not named commercial fluid or certified standard
+PROP32,generic Newtonian stress fluid,10 cP / 1150 kg/m3,,25.0,0.01,1150.0,Synthetic property specification; not named commercial fluid or certified standard
+PROP33,generic Newtonian stress fluid,50 cP / 1150 kg/m3,,25.0,0.05,1150.0,Synthetic property specification; not named commercial fluid or certified standard
+PROP34,generic Newtonian stress fluid,200 cP / 1150 kg/m3,,25.0,0.2,1150.0,Synthetic property specification; not named commercial fluid or certified standard
+PROP35,generic Newtonian stress fluid,1000 cP / 1150 kg/m3,,25.0,1.0,1150.0,Synthetic property specification; not named commercial fluid or certified standard
+PROP36,generic Newtonian stress fluid,4000 cP / 1150 kg/m3,,25.0,4.0,1150.0,Synthetic property specification; not named commercial fluid or certified standard
+PROP37,generic Newtonian stress fluid,10000 cP / 1150 kg/m3,,25.0,10.0,1150.0,Synthetic property specification; not named commercial fluid or certified standard
+PROP40,generic Newtonian stress fluid,0.5 cP / 1300 kg/m3,,25.0,0.0005,1300.0,Synthetic property specification; not named commercial fluid or certified standard
+PROP41,generic Newtonian stress fluid,2 cP / 1300 kg/m3,,25.0,0.002,1300.0,Synthetic property specification; not named commercial fluid or certified standard
+PROP42,generic Newtonian stress fluid,10 cP / 1300 kg/m3,,25.0,0.01,1300.0,Synthetic property specification; not named commercial fluid or certified standard
+PROP43,generic Newtonian stress fluid,50 cP / 1300 kg/m3,,25.0,0.05,1300.0,Synthetic property specification; not named commercial fluid or certified standard
+PROP44,generic Newtonian stress fluid,200 cP / 1300 kg/m3,,25.0,0.2,1300.0,Synthetic property specification; not named commercial fluid or certified standard
+PROP45,generic Newtonian stress fluid,1000 cP / 1300 kg/m3,,25.0,1.0,1300.0,Synthetic property specification; not named commercial fluid or certified standard
+PROP46,generic Newtonian stress fluid,4000 cP / 1300 kg/m3,,25.0,4.0,1300.0,Synthetic property specification; not named commercial fluid or certified standard
+PROP47,generic Newtonian stress fluid,10000 cP / 1300 kg/m3,,25.0,10.0,1300.0,Synthetic property specification; not named commercial fluid or certified standard
+PROP50,generic Newtonian stress fluid,0.5 cP / 1500 kg/m3,,25.0,0.0005,1500.0,Synthetic property specification; not named commercial fluid or certified standard
+PROP51,generic Newtonian stress fluid,2 cP / 1500 kg/m3,,25.0,0.002,1500.0,Synthetic property specification; not named commercial fluid or certified standard
+PROP52,generic Newtonian stress fluid,10 cP / 1500 kg/m3,,25.0,0.01,1500.0,Synthetic property specification; not named commercial fluid or certified standard
+PROP53,generic Newtonian stress fluid,50 cP / 1500 kg/m3,,25.0,0.05,1500.0,Synthetic property specification; not named commercial fluid or certified standard
+PROP54,generic Newtonian stress fluid,200 cP / 1500 kg/m3,,25.0,0.2,1500.0,Synthetic property specification; not named commercial fluid or certified standard
+PROP55,generic Newtonian stress fluid,1000 cP / 1500 kg/m3,,25.0,1.0,1500.0,Synthetic property specification; not named commercial fluid or certified standard
+PROP56,generic Newtonian stress fluid,4000 cP / 1500 kg/m3,,25.0,4.0,1500.0,Synthetic property specification; not named commercial fluid or certified standard
+PROP57,generic Newtonian stress fluid,10000 cP / 1500 kg/m3,,25.0,10.0,1500.0,Synthetic property specification; not named commercial fluid or certified standard
+SW001,sucrose-water,0.5 wt% sucrose,,20.0,0.0010176337969337544,1000.0,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW002,sucrose-water,1.0 wt% sucrose,,20.0,0.00103076758994681,1002.0,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW003,sucrose-water,1.5 wt% sucrose,,20.0,0.001044267610699847,1004.0,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW004,sucrose-water,2.0 wt% sucrose,,20.0,0.0010581400492595133,1006.0,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW005,sucrose-water,2.5 wt% sucrose,,20.0,0.0010723912396847321,1008.0,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW006,sucrose-water,3.0 wt% sucrose,,20.0,0.0010870276586187702,1010.0,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW007,sucrose-water,3.5 wt% sucrose,,20.0,0.0011020559237655157,1012.0,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW008,sucrose-water,4.0 wt% sucrose,,20.0,0.001117482792239212,1014.0,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW009,sucrose-water,4.5 wt% sucrose,,20.0,0.001133315158776701,1016.0,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW010,sucrose-water,5.0 wt% sucrose,,20.0,0.001149560053801042,1018.0,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW011,sucrose-water,5.5 wt% sucrose,,20.0,0.0011662372095637926,1019.9956097560976,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW012,sucrose-water,6.0 wt% sucrose,,20.0,0.0011833739091599118,1021.9843902439025,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW013,sucrose-water,6.5 wt% sucrose,,20.0,0.0012009891968119536,1023.969268292683,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW014,sucrose-water,7.0 wt% sucrose,,20.0,0.0012191029315027954,1025.9531707317074,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW015,sucrose-water,7.5 wt% sucrose,,20.0,0.0012377358290353983,1027.939024390244,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW016,sucrose-water,8.0 wt% sucrose,,20.0,0.0012569095065713205,1029.9297560975608,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW017,sucrose-water,8.5 wt% sucrose,,20.0,0.0012766465298040114,1031.928292682927,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW018,sucrose-water,9.0 wt% sucrose,,20.0,0.001296970462933787,1033.9375609756098,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW019,sucrose-water,9.5 wt% sucrose,,20.0,0.0013179059216230737,1035.9604878048779,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW020,sucrose-water,10.0 wt% sucrose,,20.0,0.0013394786291230673,1038.0,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW021,sucrose-water,10.5 wt% sucrose,,20.0,0.0013617338799363225,1040.0541168462848,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW022,sucrose-water,11.0 wt% sucrose,,20.0,0.0013847106851696404,1042.1188111174135,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW023,sucrose-water,11.5 wt% sucrose,,20.0,0.0014084266071313664,1044.193939875213,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW024,sucrose-water,12.0 wt% sucrose,,20.0,0.0014328997443231767,1046.2793601815088,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW025,sucrose-water,12.5 wt% sucrose,,20.0,0.0014581487381387784,1048.3749290981282,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW026,sucrose-water,13.0 wt% sucrose,,20.0,0.0014841927795084839,1050.4805036868975,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW027,sucrose-water,13.5 wt% sucrose,,20.0,0.0015110516154609847,1052.5959410096427,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW028,sucrose-water,14.0 wt% sucrose,,20.0,0.0015387455555723887,1054.7210981281908,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW029,sucrose-water,14.5 wt% sucrose,,20.0,0.001567295478271215,1056.8558321043677,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW030,sucrose-water,15.0 wt% sucrose,,20.0,0.001596722836966657,1059.0,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW031,sucrose-water,15.5 wt% sucrose,,20.0,0.001627078229369069,1061.154158139535,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW032,sucrose-water,16.0 wt% sucrose,,20.0,0.0016584249447491352,1063.3188671834625,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW033,sucrose-water,16.5 wt% sucrose,,20.0,0.0016908053777607353,1065.4939906976745,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW034,sucrose-water,17.0 wt% sucrose,,20.0,0.001724263968823788,1067.679392248062,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW035,sucrose-water,17.5 wt% sucrose,,20.0,0.001758847318437937,1069.8749354005167,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW036,sucrose-water,18.0 wt% sucrose,,20.0,0.001794604308600842,1072.0804837209303,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW037,sucrose-water,18.5 wt% sucrose,,20.0,0.0018315862318126802,1074.295900775194,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW038,sucrose-water,19.0 wt% sucrose,,20.0,0.0018698469281839217,1076.5210501291988,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW039,sucrose-water,19.5 wt% sucrose,,20.0,0.0019094429312017196,1078.7557953488372,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW040,sucrose-water,20.0 wt% sucrose,,20.0,0.001950433622751593,1081.0,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW041,sucrose-water,20.5 wt% sucrose,,20.0,0.001992898685491123,1083.2586,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW042,sucrose-water,21.0 wt% sucrose,,20.0,0.002036919664312833,1085.534577777778,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW043,sucrose-water,21.5 wt% sucrose,,20.0,0.0020825633670360946,1087.8248666666668,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW044,sucrose-water,22.0 wt% sucrose,,20.0,0.0021298999418078142,1090.1263999999999,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW045,sucrose-water,22.5 wt% sucrose,,20.0,0.002179003064319924,1092.4361111111111,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW046,sucrose-water,23.0 wt% sucrose,,20.0,0.002229950136558062,1094.7509333333333,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW047,sucrose-water,23.5 wt% sucrose,,20.0,0.0022828224978525885,1097.0678,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW048,sucrose-water,24.0 wt% sucrose,,20.0,0.002337705649058494,1099.3836444444446,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW049,sucrose-water,24.5 wt% sucrose,,20.0,0.002394689490750386,1101.6954,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW050,sucrose-water,25.0 wt% sucrose,,20.0,0.0024538685763829935,1104.0,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW051,sucrose-water,25.5 wt% sucrose,,20.0,0.002515390619599396,1106.295595744681,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW052,sucrose-water,26.0 wt% sucrose,,20.0,0.002579410628380491,1108.584340425532,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW053,sucrose-water,26.5 wt% sucrose,,20.0,0.0026460420431311717,1110.869170212766,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW054,sucrose-water,27.0 wt% sucrose,,20.0,0.0027154042950597868,1113.1530212765956,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW055,sucrose-water,27.5 wt% sucrose,,20.0,0.0027876231518981654,1115.438829787234,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW056,sucrose-water,28.0 wt% sucrose,,20.0,0.0028628310854093447,1117.7295319148934,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW057,sucrose-water,28.5 wt% sucrose,,20.0,0.0029411676621539534,1120.0280638297872,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW058,sucrose-water,29.0 wt% sucrose,,20.0,0.003022779959092058,1122.3373617021277,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW059,sucrose-water,29.5 wt% sucrose,,20.0,0.003107823005711206,1124.6603617021278,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW060,sucrose-water,30.0 wt% sucrose,,20.0,0.0031964602544939814,1127.0,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW061,sucrose-water,30.5 wt% sucrose,,20.0,0.003288909492737286,1129.3542301346072,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW062,sucrose-water,31.0 wt% sucrose,,20.0,0.0033854220069383175,1131.7189648284843,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW063,sucrose-water,31.5 wt% sucrose,,20.0,0.003486228746439495,1134.0940790273555,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW064,sucrose-water,32.0 wt% sucrose,,20.0,0.003591575671666025,1136.479447676943,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW065,sucrose-water,32.5 wt% sucrose,,20.0,0.003701724866341689,1138.87494572297,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW066,sucrose-water,33.0 wt% sucrose,,20.0,0.0038169557413202694,1141.2804481111593,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW067,sucrose-water,33.5 wt% sucrose,,20.0,0.003937566338267219,1143.695829787234,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW068,sucrose-water,34.0 wt% sucrose,,20.0,0.004063874742227898,1146.120965696917,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW069,sucrose-water,34.5 wt% sucrose,,20.0,0.004196220613004121,1148.5557307859312,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW070,sucrose-water,35.0 wt% sucrose,,20.0,0.004334966846239244,1151.0,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW071,sucrose-water,35.5 wt% sucrose,,20.0,0.004480472218869737,1153.4500196232339,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW072,sucrose-water,36.0 wt% sucrose,,20.0,0.004633148135249522,1155.903924646782,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW073,sucrose-water,36.5 wt% sucrose,,20.0,0.0047934812588749515,1158.364423076923,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW074,sucrose-water,37.0 wt% sucrose,,20.0,0.004961995812563095,1160.8342229199372,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW075,sucrose-water,37.5 wt% sucrose,,20.0,0.005139256889833924,1163.3160321821035,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW076,sucrose-water,38.0 wt% sucrose,,20.0,0.005325874095263444,1165.8125588697017,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW077,sucrose-water,38.5 wt% sucrose,,20.0,0.0055225055495071096,1168.326510989011,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW078,sucrose-water,39.0 wt% sucrose,,20.0,0.005729862298906783,1170.860596546311,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW079,sucrose-water,39.5 wt% sucrose,,20.0,0.005948713174344703,1173.4175235478806,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW080,sucrose-water,40.0 wt% sucrose,,20.0,0.006179890149367491,1176.0,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW081,sucrose-water,40.5 wt% sucrose,,20.0,0.006424419362507474,1178.6158846153846,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW082,sucrose-water,41.0 wt% sucrose,,20.0,0.006683345116403027,1181.267076923077,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW083,sucrose-water,41.5 wt% sucrose,,20.0,0.006957629067648901,1183.947346153846,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW084,sucrose-water,42.0 wt% sucrose,,20.0,0.007248306214004286,1186.6504615384617,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW085,sucrose-water,42.5 wt% sucrose,,20.0,0.007556491010873915,1189.3701923076924,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW086,sucrose-water,43.0 wt% sucrose,,20.0,0.00788338404140157,1192.1003076923075,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW087,sucrose-water,43.5 wt% sucrose,,20.0,0.008230279293779834,1194.834576923077,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW088,sucrose-water,44.0 wt% sucrose,,20.0,0.008598572104896484,1197.566769230769,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW089,sucrose-water,44.5 wt% sucrose,,20.0,0.008989767835553915,1200.2906538461536,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW090,sucrose-water,45.0 wt% sucrose,,20.0,0.009405491349281252,1203.0,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW091,sucrose-water,45.5 wt% sucrose,,20.0,0.009847824643897399,1205.695581818182,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW092,sucrose-water,46.0 wt% sucrose,,20.0,0.01031918691966666,1208.3842909090909,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW093,sucrose-water,46.5 wt% sucrose,,20.0,0.010821960113089491,1211.0690727272727,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW094,sucrose-water,47.0 wt% sucrose,,20.0,0.011358750981274129,1213.7528727272727,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW095,sucrose-water,47.5 wt% sucrose,,20.0,0.011932415049940566,1216.4386363636365,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW096,sucrose-water,48.0 wt% sucrose,,20.0,0.012546083384859835,1219.1293090909091,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW097,sucrose-water,48.5 wt% sucrose,,20.0,0.013203192549722034,1221.8278363636364,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW098,sucrose-water,49.0 wt% sucrose,,20.0,0.013907518163852276,1224.5371636363634,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW099,sucrose-water,49.5 wt% sucrose,,20.0,0.014663212531128681,1227.2602363636363,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW100,sucrose-water,50.0 wt% sucrose,,20.0,0.015474846878090951,1230.0,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW101,sucrose-water,50.5 wt% sucrose,,20.0,0.01634749038516563,1232.7587636363635,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW102,sucrose-water,51.0 wt% sucrose,,20.0,0.01728690778882416,1235.5348363636365,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW103,sucrose-water,51.5 wt% sucrose,,20.0,0.01829954571689565,1238.3251636363636,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW104,sucrose-water,52.0 wt% sucrose,,20.0,0.019392568933417016,1241.126690909091,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW105,sucrose-water,52.5 wt% sucrose,,20.0,0.02057395071059931,1243.9363636363637,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW106,sucrose-water,53.0 wt% sucrose,,20.0,0.02185257582594834,1246.7511272727274,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW107,sucrose-water,53.5 wt% sucrose,,20.0,0.023238358111801135,1249.5679272727273,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW108,sucrose-water,54.0 wt% sucrose,,20.0,0.024742374803050363,1252.383709090909,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW109,sucrose-water,54.5 wt% sucrose,,20.0,0.026377020303879586,1255.195418181818,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW110,sucrose-water,55.0 wt% sucrose,,20.0,0.028156182436630418,1258.0,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW111,sucrose-water,55.5 wt% sucrose,,20.0,0.03009514730488597,1260.7913103448275,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW112,sucrose-water,56.0 wt% sucrose,,20.0,0.03221147668736992,1263.5691034482759,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW113,sucrose-water,56.5 wt% sucrose,,20.0,0.034525521384974577,1266.3391724137932,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW114,sucrose-water,57.0 wt% sucrose,,20.0,0.03706033126034839,1269.1073103448277,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW115,sucrose-water,57.5 wt% sucrose,,20.0,0.03984205943933466,1271.8793103448274,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW116,sucrose-water,58.0 wt% sucrose,,20.0,0.04290043373190599,1274.6609655172415,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW117,sucrose-water,58.5 wt% sucrose,,20.0,0.04626930749969998,1277.4580689655172,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW118,sucrose-water,59.0 wt% sucrose,,20.0,0.04998730460708653,1280.2764137931035,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW119,sucrose-water,59.5 wt% sucrose,,20.0,0.05409857601315746,1283.1217931034482,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW120,sucrose-water,60.0 wt% sucrose,,20.0,0.05865368910871228,1286.0,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW121,sucrose-water,60.5 wt% sucrose,,20.0,0.06371250723482856,1288.9117806670436,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW122,sucrose-water,61.0 wt% sucrose,,20.0,0.06934432953018345,1291.8518485019783,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW123,sucrose-water,61.5 wt% sucrose,,20.0,0.07562735715882005,1294.8169474279252,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW124,sucrose-water,62.0 wt% sucrose,,20.0,0.08265201123078593,1297.8038213680045,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW125,sucrose-water,62.5 wt% sucrose,,20.0,0.09052307080722394,1300.8092142453365,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW126,sucrose-water,63.0 wt% sucrose,,20.0,0.09936222284333436,1303.8298699830414,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW127,sucrose-water,63.5 wt% sucrose,,20.0,0.10931111043274609,1306.8625325042397,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW128,sucrose-water,64.0 wt% sucrose,,20.0,0.1205349852447484,1309.903945732052,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW129,sucrose-water,64.5 wt% sucrose,,20.0,0.1332270943023966,1312.9508535895986,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SW130,sucrose-water,65.0 wt% sucrose,,20.0,0.1476139614539975,1316.0,"ISCOTABLES 7th ed table reproduced by lclane.net; PCHIP interpolation, 20 C"
+SO00,silicone fluid,PMX-200 nominal 0.65 cSt,,25.0,0.00049465,761.0,Dow typical grade and specific gravity at 25 C; not certified lot properties
+SO01,silicone fluid,PMX-200 nominal 1 cSt,,25.0,0.0008179999999999999,818.0,Dow typical grade and specific gravity at 25 C; not certified lot properties
+SO02,silicone fluid,PMX-200 nominal 1.5 cSt,,25.0,0.0012795,853.0,Dow typical grade and specific gravity at 25 C; not certified lot properties
+SO03,silicone fluid,PMX-200 nominal 2 cSt,,25.0,0.001746,873.0,Dow typical grade and specific gravity at 25 C; not certified lot properties
+SO04,silicone fluid,PMX-200 nominal 3 cSt,,25.0,0.0027,900.0,Dow typical grade and specific gravity at 25 C; not certified lot properties
+SO05,silicone fluid,PMX-200 nominal 5 cSt,,25.0,0.004600000000000001,920.0,Dow typical grade and specific gravity at 25 C; not certified lot properties
+SO06,silicone fluid,PMX-200 nominal 10 cSt,,25.0,0.009399999999999999,940.0,Dow typical grade and specific gravity at 25 C; not certified lot properties
+SO07,silicone fluid,PMX-200 nominal 20 cSt,,25.0,0.0191,955.0,Dow typical grade and specific gravity at 25 C; not certified lot properties
+SO08,silicone fluid,PMX-200 nominal 50 cSt,,25.0,0.048,960.0,Dow typical grade and specific gravity at 25 C; not certified lot properties
+SO09,silicone fluid,PMX-200 nominal 100 cSt,,25.0,0.0968,968.0,Dow typical grade and specific gravity at 25 C; not certified lot properties
+SO10,silicone fluid,PMX-200 nominal 200 cSt,,25.0,0.19419999999999998,971.0,Dow typical grade and specific gravity at 25 C; not certified lot properties
+SO11,silicone fluid,PMX-200 nominal 350 cSt,,25.0,0.3402,972.0,Dow typical grade and specific gravity at 25 C; not certified lot properties
+SO12,silicone fluid,PMX-200 nominal 500 cSt,,25.0,0.486,972.0,Dow typical grade and specific gravity at 25 C; not certified lot properties
+SO13,silicone fluid,PMX-200 nominal 1000 cSt,,25.0,0.972,972.0,Dow typical grade and specific gravity at 25 C; not certified lot properties
+SO14,silicone fluid,PMX-200 nominal 12500 cSt,,25.0,12.1625,973.0,Dow typical grade and specific gravity at 25 C; not certified lot properties

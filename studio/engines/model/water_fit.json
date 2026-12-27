@@ -1,0 +1,25 @@
+{
+  "omega0_rad_s": 8.724844697663388,
+  "gamma_per_s": 0.17672368568205105,
+  "quadratic_norm": 0.09126514231657099,
+  "friction_norm_per_s2": 0.34108421349585466,
+  "magnetic_lambda": 0.3492200053043163,
+  "release_s": 1.2060994743875588,
+  "held_gain": 1.053279110553388,
+  "offset_norm": 0.001396709074697667,
+  "weighted_rmse": 0.057996990117675014,
+  "equilibrium_counts": [
+    535.0,
+    4068.0,
+    4457.0
+  ],
+  "approx_held_counts": [
+    2176.0,
+    6778.0,
+    13462.5
+  ],
+  "water_reference_temperature_assumed_C": 25.0,
+  "water_reference_release_mm_unknown": true,
+  "source": "Pasted text(8).txt last status CSV, trial 5; estimated plateau/late rest; not valid held-reference capture",
+  "notes": "Normalized linear+quadratic+Coulomb fit to projected raw counts; conditional reduced-order identification, not independent measurement. No fitted viscosity used."
+}

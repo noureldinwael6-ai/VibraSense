@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "surface",
+    "title": "Surface pressure",
+    "caption": "Pressure on the modeled sphere and its attachment.",
+    "source": "CFD/WhatsApp Image 2026-12-03 at 3.19.19 PM (1).jpeg",
+    "sha256": "6f89c535f00139cf5cfa5c03c17eec1b65d65d3233a965900857340e606f9ad9",
+    "bytes": 39776
+  },
+  {
+    "slug": "section",
+    "title": "Pressure cut plane",
+    "caption": "A planar section through the pressure field around the body.",
+    "source": "CFD/WhatsApp Image 2026-12-03 at 3.19.19 PM.jpeg",
+    "sha256": "02800a7d727f2fc0d4e7469f5fe5c7611de57507fa721bcd3eb8da89cdc003b9",
+    "bytes": 29880
+  },
+  {
+    "slug": "paths",
+    "title": "Flow trajectories",
+    "caption": "Trajectories pass around the body; the color legend identifies pressure in pascals.",
+    "source": "CFD/WhatsApp Image 2026-12-03 at 3.19.20 PM.jpeg",
+    "sha256": "bc388923f140122ffec87f7af581f92a90a0d13032b4322c30a5b3c0b2c0da4a",
+    "bytes": 106738
+  }
+]

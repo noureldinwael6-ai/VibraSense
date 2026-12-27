@@ -1,0 +1,162 @@
+VibraSense Studio | Unified M8 · 05f4d0b | Unified offline estimator | Windows x64
+
+1. Extract the whole package to a local folder. Close any older session once all
+   recordings are saved. Double-click Start VibraSense.bat and keep the console open.
+   Select Guided at the top. Your library stays on this PC. The new firmware
+   clarifies the LCD prompt. Existing compatible boards can use the PC cues.
+
+   Overview checks the experiment library and compatible local evidence. Select
+   View result for an existing recording. Choose Test an unknown fluid to measure,
+   Calibrate with a standard to enter a known viscosity, or Run a simulation for
+   a virtual example. Advanced keeps all original setup and analysis tools.
+   On the result screen, use Export experiment ZIP to keep the originals and
+   analysis together. The analysis assistant calculates locally. Tick Also ask
+   local AI to choose Qwen or another installed model. You can type questions
+   about the recording. Use Cancel answer to stop a request. Calculations and
+   their qualifications remain available even if the local model is unavailable.
+
+   In Guided, enable Sound cues before starting a continuous measurement if
+   desired. The test beep confirms playback. One beep means pull to the mark,
+   two mean release. Follow the live PC prompt. If the connection is lost,
+   keep the board powered. Check the saved attempt before repeating anything.
+   A break in the preview indicates missing data. The full raw file is retained.
+
+2. Choose Test a fluid. Confirm your apparatus before connecting the device.
+   The built-in experimental profile requires the matching 60 g bottom-mounted rig,
+   10 g spring and 80 mm vessel. Select the measured 60 g setup only if it matches.
+   Use the calibration hub for other measured setups. Enter measured density in kg/m³
+   and check the probe temperature. Never enter a target viscosity for an unknown.
+
+3. For direct magnetic measurements use the automatic hold and release. Start at
+   rest. Enter a measured mark only if you can reproduce it. For a 30 mm pull,
+   enter 30. Wait for "Pull down" on the PC and pause at that mark. Release gently on the PC cue. Keep clear
+   through recording. The standard 20 s PC capture can extend to 60 s if motion
+   persists. If the ball slips early, stay clear and let Studio finish saving.
+   Check Saved trials for each comparison or retry tip. A partial recording
+   cannot replace a complete release. Keep USB connected until saved.
+   Wait for "Saved" before disconnecting. Continuous recordings can be analyzed
+   even when the qualified calibration count is zero. If the static hold pauses,
+   read the details. For small swings, return to rest and select Start automatic
+   hold and release. Resolve clipping, stale XYZ or pending transfers first.
+   Repeat without changing the specimen, stroke or setup. Failed attempts are retained.
+
+4. Open Results & analysis. Check Damping Analysis for each release, even if
+   viscosity is withheld. Expand the waveform to inspect a sample and compare
+   ideal returns. Use Explain damping for interpretation. A single relaxation
+   can reveal a time constant without establishing viscosity or damping ratio.
+   The optional dynamic measurements in Calibration hub require independent
+   stiffness and immersed mass evidence for this specific setup.
+   Confirm the same specimen to combine compatible releases.
+   Record at least three usable releases with temperatures within 0.5 °C.
+   Use Advanced Analysis for repeat scatter, the learned joint check and drag sensitivity.
+   Simulation ranges can miss real liquids. Validate against independent standards.
+   A water consistency check does not establish accuracy for oil or unknown liquids.
+
+5. Open Fluid comparisons to review a recording, import a Studio ZIP, RAW1 CSV or
+   private calibration, or ask local AI. For a seconds CSV with time_s, bx, by, bz
+   and fresh_valid, enter the observed release time in the review and measured °C
+   if known. Save review, enter density and click Apply. The marker can be zero
+   only when departure actually occurred at time zero.
+   For an older test, open Fluid comparisons and expand Import evidence.
+   Select Find project recordings, choose the experiment ZIP and select
+   Analyze project recording. On another PC, use Import with the ZIP instead.
+   The best available release opens first. All saved attempts remain visible.
+   Choose Which fluids are similar? for a property comparison. Similarity
+   cannot identify a chemical. Confirm the assumed rig and review the warnings.
+   Choose What should I do next? or Compare standards for offline advice.
+   Optional local AI highlights checked findings. Use default Qwen, or open
+   Local model options and Check this PC to select an installed Ollama model.
+   Research comparisons never approve a physical calibration.
+
+6. Save the report as JSON or CSV. Export the experiment ZIP to retain the raw data.
+   Back up %LOCALAPPDATA%\VibraSenseCodex while Studio is closed. Keep experiment
+   files and private calibration exports separate from the application ZIP.
+
+Virtual laboratory
+   Open Simulation studio and the scientific digital twin. Choose a compatible
+   buffered trial under Magnetic replay and use its saved settings. Check the
+   geometry, leave low-memory mode off and run the simulation. The full release
+   and the archived 8 s window have separate comparisons. Matches CSV contains
+   simulation inputs only. No physical calibration is created by a comparison.
+
+Detailed operating notes
+
+VibraSense for Windows | MOTION1 + HOLD2 | Automatic raw holds
+
+1. Start the latest application
+   Open the extracted Codex last version folder and double-click Start VibraSense.bat.
+   Leave the console open. If the browser stays closed, open the local address printed there.
+   If an old page remains, press Ctrl+F5 when idle. Save any pending transfer first.
+   The Qwen model and firmware tools are included. No separate AI setup is needed.
+
+2. Check before connecting
+   Open Setup & firmware, then Check package only. Expect 325376 bytes at 0x10000.
+   This checks files on the PC. It does not identify the board.
+   Opening a serial port or inspecting the board can reset it. If a recording is waiting,
+   keep it powered and complete recovery in the original session before any reset or update.
+   Confirm the board type, wiring, safe LCD bus levels and sufficient storage for backups.
+   Close Arduino Serial Monitor and any other program using the port.
+
+3. Check whether an upload is needed
+   In Manage device select the confirmed ESP32 port and connect at 115200 baud.
+   Check fresh XYZ and probe readings. VS5.1 alone does not identify the motion feature.
+   In Test fluid, Direct magnetic, Rest and positive hold, look for Continue to automatic
+   recording or static holds. If this appears and Record continuous attempt is available
+   at equilibrium, the board already supports MOTION1. Skip the upload for this feature.
+
+4. Upload only if needed and authorized
+   The built-in updater expects an idle, working VS5.1 ESP32 Dev Module with 4 MB flash,
+   the matching default layout and a QMC5883L-compatible sensor. No pending buffer or holds.
+   After connecting, reopen Setup & firmware so it displays the selected port.
+   Choose Inspect and back up. Confirm only if a reset is safe.
+   Verify the port, board identity and backup. Stop on any mismatch or failed check.
+   Within three minutes choose Write update and type WRITE followed by a space and the
+   displayed port. Example only, WRITE COM3 applies only when COM3 is your confirmed port.
+   Leave USB and power connected. Wait for the verified firmware handshake.
+   If the review expires, inspect again. Never erase the whole board or write app0 at zero.
+   A blank or incompatible board requires separate setup. See Manual Arduino fallback
+   on the firmware page. Use the complete Firmware\source\VibraSense7 folder in the
+   current portable app. Do not use manual flashing to bypass a failed safety check.
+
+5. Save a measured initial stretch
+   Set equilibrium at rest. Follow any negative and return steps shown.
+   Pull down to your measured mark, enter the actual positive distance in mm and save.
+   Keep holding the mark. If motion persists on HOLD2 + RAW1 + EVID1 firmware, Studio
+   saves a fresh raw window automatically. Wait for Raw hold saved on this PC.
+   Press Start capture and release gently only when the PC displays Release now.
+   Keep clear until saved. Estimated holds allow review and export, not calibration credit.
+   A sensor fault or missing readings still need attention. Never release without a cue.
+
+   Alternative timed test
+   Choose Test fluid or Calibrate with fluids. Enter sample name and independent density.
+   For calibration also enter independent viscosity and source at the measured temperature.
+   Choose Direct magnetic and Rest and positive hold. Continue to automatic recording or
+   static holds. Enter 30 only for an independently measured 30 mm downward mark. Otherwise
+   leave the measured mark blank. Check immersion, clearance and full travel first.
+   Select Record continuous attempt. No static equilibrium or stretch capture is required.
+   Let it hang freely for 4 seconds, pull down over 4 seconds, hold for 2 seconds,
+   release gently on cue, then keep clear for 20 seconds. Follow the LCD and screen.
+   Keep USB connected through download. If a static step pauses, return to rest.
+   Choose Prepare timed test if offered. The original experiment stays saved.
+
+6. Save and finish
+   Wait for Continuous attempt saved. Open Results & analysis, select your sample and
+   choose Export ZIP. Reopen the ZIP and check the raw CSV before disconnecting.
+   Review all attempts includes excluded runs. Ask local AI is optional.
+   Timed estimates do not count toward qualified static calibration releases.
+   Studio keeps the library under %LOCALAPPDATA%\VibraSenseCodex by default.
+   Export to a drive with adequate free space. Close Studio with Ctrl+C only when idle.
+
+7. Back up before moving computers
+   Overview > Save a backup or find my data > Download full data backup.
+   Keep the backup separate from the app ZIP. With Studio closed, extract the
+   app, open Command Prompt in the extracted folder and use a NEW folder name.
+   Replace D:\my-backup.zip with your full data backup path.
+   "Start VibraSense.bat" --restore "D:\my-backup.zip" --data-dir "%LOCALAPPDATA%\VibraSenseRestored" --no-browser
+   To open that restored library again run
+   "Start VibraSense.bat" --data-dir "%LOCALAPPDATA%\VibraSenseRestored"
+   Check the trial counts and exports before retiring any backup.
+
+To move the app, send the full VibraSense-Unified-M8-Windows-x64.zip.
+Extract it completely. OfflineAI includes the local model. The app archive does
+not contain your personal library. The smaller update alone is insufficient.

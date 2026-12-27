@@ -1,0 +1,1 @@
+ESP32 Arduino core 3.3.12, Wire 3.3.12, LiquidCrystal I2C 1.1.2, OneWire 2.3.8, DallasTemperature 4.0.6. Source and notices in this folder. The separate unmodified esptool 5.3.1 binary is covered by tools/LICENSE. Corresponding upstream sources at https://github.com/espressif/esptool/tree/v5.3.1 and https://github.com/espressif/arduino-esp32/tree/3.3.12.

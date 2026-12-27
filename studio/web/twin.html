@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Scientific digital twin · VibraSense</title>
+<link rel="stylesheet" href="/web/twin.css"></head>
+<body><main>
+<header><a href="/#simulation">← Simulation studio</a><h1>Scientific digital twin</h1><p>Simulate a vertical release and compare motion, forces and magnetic response. Both views follow one computed axis.</p></header>
+<div class="workspace">
+<form id="scenario" class="panel"><h2>Scenario</h2>
+<label>Apparatus<select name="setup" id="setup"><option value="">Illustrative geometry</option></select></label>
+<p id="mountSummary" class="muted"></p>
+<details id="sensorPlacement"><summary>Sensor location and orientation</summary>
+<div id="placement" class="fields"></div><p class="placementHint"></p>
+<p>Equilibrium is zero. Positive displacement is down. Use negative offsets for a magnet above the sphere centre. Enter the radial direction from sensor +X toward +Y. At zero offset use 0°.</p></details>
+<div id="mainFields" class="fields"></div>
+<label>Drag law<select name="law"><option value="finite">MathLab finite-Re sphere</option><option value="stokes">Stokes limit</option></select></label>
+<label>Compare with<select name="compare"><option value="fluid">Second viscosity</option><option value="law">Alternate drag law</option><option value="none">Single response</option></select></label>
+<label class="check"><input type="checkbox" name="water"> Use water properties at entered temperature</label>
+<label>Magnetic replay<select name="recording" id="recording" aria-describedby="waveformHelp"><option value="">None</option></select></label>
+<button type="button" id="matchSettings" disabled>Use saved trial settings</button>
+<p id="settingsNote" class="muted" role="status"></p>
+<p id="waveformHelp" class="muted">Choose a saved trial to compare its full XYZ trace with the base simulation. Match the apparatus, stroke, density, temperature and duration. Compatible simulations are compared automatically with bank access enabled. Archived counts remain available for replay.</p>
+<details id="magneticInputs"><summary>Magnetic field and sensor limits</summary>
+<p class="muted">Simulation inputs only. Leave the effective moment blank for normalized XYZ. For µT, enter a moment for the assembled magnet and ball. A steel ball can change the field.</p>
+<div class="fields" id="strength"></div>
+<label class="check"><input id="mag-clipping" type="checkbox" disabled aria-describedby="clipHelp"> Simulate sensor clipping</label>
+<p class="muted" id="clipHelp">Enter a moment and axis limit to enable a separate clipped XYZ plot and CSV columns. Each sensor axis is capped after drift. Normalized noise, offset and spikes stay separate.</p>
+<p class="muted">World +Z is up. +X points toward the radial offset. Tilt starts at the selected magnetic pole direction. Azimuth runs from +X toward +Y. Sensor rotations adjust the reference mount.</p>
+<div class="fields" id="angles"></div>
+<fieldset><legend>Synthetic missing conversions</legend>
+<p class="muted">Set the rate of new sensor readings independently of the sample rate. Enter 1–200 Hz or zero to switch off. Try 50 Hz with 100 reads per second. Every other read will have no new value.</p>
+<div class="fields" id="conversionInputs"></div>
+<p class="muted">Loss is the probability that a scheduled conversion fails. Stale means none was due. A gap hides the attempt’s result. The CSV keeps every attempt and leaves missing XYZ blank. Bank comparisons are unavailable in this mode.</p></fieldset>
+<fieldset><legend>Synthetic timing jitter</legend>
+<div class="fields" id="jitterInputs"></div>
+<p id="jitterLimit" class="muted"></p>
+<p class="muted">Each sensor read can move earlier or later by up to this amount. Zero turns jitter off. The seed repeats the offsets. Release and recording boundaries stay fixed. Jitter adds no missing readings.</p></fieldset>
+<fieldset><legend>Synthetic release uncertainty</legend>
+<p class="muted">Free motion starts at 0 s. Enter how early or late an assumed release could be when aligning the signal. Each bound can be 0–2,000 ms. Set both to zero to switch off.</p>
+<div class="fields" id="releaseInputs"></div>
+<p class="muted">These bounds classify readings without moving the magnet, changing read times or editing recorded release marks. A hand hold adds samples before zero.</p></fieldset>
+<fieldset><legend>Synthetic hand movement before release</legend>
+<p class="muted">Model one tug and return during a two-second hold. The peak is measured from the positive hold, down for positive values and up for negative values. Set the peak to zero to turn it off.</p>
+<div class="fields" id="handInputs"></div>
+<p class="muted">Movement time includes the return. Final hold is the time left before release. Together they must fit within two seconds. Allow at least four sample intervals for movement. The CSV includes the hold. Free motion still starts at zero.</p></fieldset>
+<fieldset><legend>Synthetic magnet rotation</legend>
+<p class="muted">The magnet turns back and forth from its starting pose. Choose a world axis and enter a signed peak from −180° to +180°. Positive angles follow the right-hand rule. Around +Y, a positive turn moves an upward pole toward +X.</p>
+<div class="fields" id="orientationInputs">
+<label>World axis<select id="mag-orientation_axis"><option value="X">+X</option><option value="Y" selected>+Y</option><option value="Z">+Z</option></select></label>
+</div>
+<p class="muted">Zero peak turns rotation off. Use a frequency above zero and below half the sample rate. Rotation starts at zero, follows a sine wave and leaves the sensor fixed. The angle bound below describes uncertainty separately.</p></fieldset>
+<fieldset><legend>Synthetic lateral motion</legend>
+<p class="muted">Enter the signed peak shift in world X and Y. Both start at zero and follow the same sine wave. +Y completes the right-handed frame. Set both peaks to zero to turn motion off.</p>
+<div class="fields" id="lateralInputs"></div>
+<p class="muted">Keep the combined peak below radial clearance and frequency above zero and below half the sample rate. This adds an off-axis field summary and CSV columns. Mechanics and plots stay axial. Position estimates and bank comparisons are unavailable during lateral motion.</p></fieldset>
+<p class="muted">Use one angular bound for each orientation and a total XYZ error bound. Choose the spacing to distinguish along the stroke.</p>
+<div class="fields" id="uncertainties"></div>
+<div id="vectors"></div>
+<p class="muted">Drift is zero at release and changes linearly along each sensor axis, including during a simulated hold. Leave all three rates at zero to turn it off. A normalized rate of 0.01 adds 1% of release contrast per second. Entering a moment switches to separate rates in µT/s.</p>
+<p class="muted">Blank range means unchecked. Fixed background and axis bias cancel in normalized differences but can take a channel outside its range.</p>
+</details>
+<details><summary>Geometry, damping and sensor faults</summary><div id="advancedFields" class="fields"></div></details>
+<label class="check"><input type="checkbox" name="memory_limited" id="limited"> Low-memory mode</label>
+<div class="actions"><button id="run">Run simulation</button><button type="button" id="cancel" disabled>Cancel</button></div>
+<progress id="progress" max="1" value="0"></progress><p id="status" aria-live="polite"></p>
+<div class="actions"><a id="json" hidden>Config JSON</a><a id="csv" hidden>Trajectory CSV</a></div>
+<label>Open a saved scenario<input id="restore" type="file" accept=".json"></label>
+</form>
+<div class="results">
+<section class="panel" aria-labelledby="apparatus"><div class="bar"><h2 id="apparatus">Apparatus</h2>
+<div class="actions"><button type="button" id="section" aria-pressed="true">2D section</button><button type="button" id="orbit" aria-pressed="false">3D orbit</button></div></div>
+<canvas id="view" width="800" height="390" tabindex="0" aria-label="Computed apparatus motion. Use arrow keys to orbit in 3D."></canvas>
+<p id="viewHelp" class="muted">Equilibrium and ± holds are marked on the ruler. Arrows indicate force direction.</p>
+<div class="actions"><button id="play" disabled>Play</button><button id="reset" disabled>Reset</button>
+<label>Speed<select id="speed"><option>.25</option><option>.5</option><option selected>1</option><option>2</option><option>4</option></select></label>
+<label>Camera zoom<input type="range" id="zoom" min=".65" max="1.7" step=".05" value="1"></label></div>
+<label>Time<input type="range" id="time" min="0" max="0" value="0" disabled></label><output id="current"></output>
+</section>
+<section class="panel"><div class="bar"><h2>Response</h2><label>Plot<select id="metric">
+<option value="motion">Displacement and sensitivity</option><option value="velocity">Velocity</option><option value="acceleration">Acceleration</option>
+<option value="force">Dynamic forces</option><option value="energy">Mechanical energy</option><option value="field">Normalized magnetic XYZ</option>
+<option value="drift" disabled>Sensor drift (synthetic XYZ)</option>
+<option value="clipped" disabled>Clipped sensor XYZ (synthetic µT)</option>
+<option value="stroke">XYZ versus signed travel</option><option value="absolute" disabled>Predicted magnetic XYZ (µT)</option>
+<option value="moving" id="movingPlot" disabled>Moving magnet XYZ</option><option value="recorded">Recorded magnetic XYZ</option><option value="regime">Reynolds number</option><option value="kc">Keulegan–Carpenter number</option><option value="wo">Womersley number</option>
+<option value="loss">Bank compatibility loss</option></select></label></div>
+<canvas id="plot" width="800" height="265" aria-label="Simulation response plot"></canvas><p id="legend" class="muted"></p>
+<section id="waveformResult" hidden aria-labelledby="waveformTitle">
+<div class="bar"><h3 id="waveformTitle">Recorded waveform vs base simulation</h3>
+<a id="waveformCsv" hidden>Residual CSV</a></div>
+<p id="waveformStatus" role="status"></p><p id="waveformDetail" class="muted"></p>
+</section>
+<section id="simulationMatches" hidden aria-labelledby="matchesHeading">
+<div class="bar"><h3 id="matchesHeading">Closest simulated responses</h3><a id="matchesCsv" hidden>Matches CSV</a></div>
+<p id="matchNote" role="status"></p>
+<div id="matchControls" hidden>
+<div class="match-row">
+<label>Compare against<select id="matchSource"></select></label>
+<label>Simulated input and XYZ error<select id="matchRank"></select></label>
+<label>View<select id="matchAxis"><option value="3">XYZ magnitude</option><option value="0">X</option><option value="1">Y</option><option value="2">Z</option><option value="4">Residual length</option></select></label>
+</div>
+<p id="matchSupport"></p>
+<canvas id="matchPlot" width="800" height="265" aria-label="Recorded sample pairs and selected simulated response by elapsed time"></canvas>
+<p class="muted" id="matchLegend"></p>
+</div>
+<p class="muted" id="matchScope"></p>
+</section>
+<section id="fieldCheck" hidden aria-labelledby="fieldHeading">
+<div class="bar"><h3 id="fieldHeading">Can the field distinguish positions?</h3>
+<button type="button" id="plotStroke">Plot field vs travel</button></div>
+<p id="fieldStatus" role="status"></p><p id="fieldRange" class="muted"></p>
+<p id="jitterStatus" role="status" hidden></p>
+<p id="conversionStatus" role="status" hidden></p>
+<p id="releaseStatus" role="status" hidden></p>
+<p id="handStatus" role="status" hidden></p>
+<p id="lateralStatus" role="status" hidden></p>
+<p id="orientationStatus" role="status" hidden></p>
+<p id="driftStatus" role="status" hidden></p>
+<p id="clipStatus" role="status" hidden></p>
+<details><summary>Axis sensitivity and turning points</summary>
+<div id="fieldAxes"></div>
+<p class="muted">This check assumes one vertical path and fixed geometry. The point dipole omits finite magnet and steel ball effects. Check it against independent measurements before using it for displacement. Noise, spikes and gaps in the normalized trace are separate simulation faults.</p></details>
+</section>
+<details open><summary>Solver and regime checks</summary><div id="diagnostics">Run a scenario to compute diagnostics.</div></details></section>
+<section class="panel"><h2>Plan a calibration stroke</h2><p>Rank existing virtual strokes by expected log-viscosity information within the entered clearance.</p>
+<p id="planHelp" class="muted"></p><button id="plan">Compare candidate strokes</button><output id="planResult" aria-live="polite"></output><p><a href="/web/hub.html">Open the calibration hub</a></p></section>
+</div></div>
+</main><link rel="stylesheet" href="/web/scientist.css"><script src="/web/scientist.js"></script>
+<link rel="stylesheet" href="/web/workspace.css"><script src="/web/workspace.js"></script>
+<script src="/web/placement.js"></script><script src="/web/field_panel.js"></script><script src="/web/twin_view.js"></script><script src="/web/twin.js"></script></body></html>

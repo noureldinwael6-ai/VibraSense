@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Setup and firmware · VibraSense</title><link rel="stylesheet" href="/web/twin.css">
+<style>main{max-width:880px;margin:auto}section{margin:18px 0}output{display:block;margin:14px 0;overflow-wrap:anywhere}pre{white-space:pre-wrap;overflow-wrap:anywhere}input,select{max-width:100%}</style></head>
+<body><main><header><a href="/">← Return to Studio</a><h1>Setup and firmware</h1>
+<p>Connect in Studio. Save fresh equilibrium, measure the stretch, then start while held. Release once on cue. Review each attempt and export the series. <a href="/#sensor">Raw diagnostics</a></p></header>
+<section class="panel"><h2>Provisional bottom mount</h2><p>The ball alone is 10 mm. The 58 g assembly includes the magnet. Capacity is nominal. Leave unmeasured values blank. These notes stay in this browser and cannot qualify a measurement.</p>
+<form id="rig"><div class="fields" id="notes"></div><button>Save provisional notes</button> <a href="/web/hub.html">Create a measured setup</a></form><output id="saved"></output></section>
+<section class="panel"><h2>Virtual calibration reference</h2><p id="summary"></p><p>Simulation only. The historical holdout data and physical calibration records remain separate. Parameters below belong to the selected virtual case. They do not fill the provisional setup.</p>
+<div class="fields"><label>Simulation and geometry<select id="scenario"></select></label><label>Virtual case<select id="case"></select></label></div>
+<output id="compare"></output><details><summary>Case values, units and source</summary><pre id="details"></pre></details></section>
+<section class="panel"><h2>ESP32 Dev Module · 4 MB</h2><p>Target VS5.1 MOTION1 + HOLD2 · QMC5883L-compatible · app0 only. Verify the package checksum before use. <strong>Inspection resets the board.</strong> Finish all recordings first. Keep USB and power stable. Backups are private and stored under the profile’s backups folder.</p>
+<p id="port"></p><div class="actions"><button id="dry">Check package only</button><button id="inspect" disabled>Inspect and back up</button><button id="write" disabled>Write update</button><button id="cancel" disabled>Cancel before write</button></div>
+<output id="status" role="status"></output><details><summary>Manual Arduino fallback</summary><p>Preserve and export all pending data first. Disconnect Studio. In Arduino IDE, open Firmware/source/VibraSense7/VibraSense7.ino. Use ESP32 Dev Module with core 3.3.12, 4 MB default partitions, LiquidCrystal I2C 1.1.2, OneWire 2.3.8 and DallasTemperature 4.0.6. Verify without uploading. Have the operator check hardware, layout and backup before separately authorizing an upload. Keep erase-all off. Reconnect and check the HOLD2 handshake and fresh sensor data.</p></details></section></main>
+<script src="/web/release.js"></script></body></html>

@@ -1,0 +1,155 @@
+{
+  "05ddf3a8151cbce0f82815ae5af635264c00dcf4a6f6c0b881ffa3af4dbcc1c6": {
+    "air": {
+      "by_interval": {},
+      "cv_percent": null,
+      "decay": 0.006526607336837399,
+      "hz": 1.385602669085982,
+      "mad": 0.0,
+      "mean_decay": 0.006526607336837399,
+      "n": 1,
+      "sd": null
+    },
+    "roles": {
+      "2cd03a1ed8319d3c57e79db40f7542c4f15847d6079287a3b89769a4330df83c": "negative",
+      "3206a2849eb6ad3d1ecd768df11bd5e95bbad4bbebd24ae201775792cc8a17e3": "water",
+      "4177cb18553f4c1b9d0ca0375d1ce409734da9347a6db68b59599fdf1b546177": "water",
+      "430527f4646d0341dadea360de93e7954b0fc72abf6869fe24fa6c93f589ddce": "transfer",
+      "5a3c0cd8beca2cb3d9bd0e036a2b0c75ba72d5c003559031e18ae1b62b0c838e": "water",
+      "a56f88c7454bb3f55e36f5b0647fc47ba4734d0275e01a2535262913c003859f": "water",
+      "c5d9add277546dda06fa01c6715f4daf79a8e03ef2d98a551dd53dd88e5bcff8": "water",
+      "dae19bd90920df60100c03d2a00673e3981749f9148fd21deb90d4e69a3c9df0": "water",
+      "ebf9fa5f5343572c9ca43e77a46a456458aafd47f68da26a04b243e5db2d68be": "air",
+      "f15a1b2a3eb22b6c70b5c4740b787e87c3950ba6febfb4f39c96100642051517": "water"
+    },
+    "setup": "f7f10dca5c2537bc801cc37f717997a5d14fd72a9dafae511e26e90db96c854c",
+    "sources": [
+      "2cd03a1ed8319d3c57e79db40f7542c4f15847d6079287a3b89769a4330df83c",
+      "3206a2849eb6ad3d1ecd768df11bd5e95bbad4bbebd24ae201775792cc8a17e3",
+      "4177cb18553f4c1b9d0ca0375d1ce409734da9347a6db68b59599fdf1b546177",
+      "430527f4646d0341dadea360de93e7954b0fc72abf6869fe24fa6c93f589ddce",
+      "5a3c0cd8beca2cb3d9bd0e036a2b0c75ba72d5c003559031e18ae1b62b0c838e",
+      "a56f88c7454bb3f55e36f5b0647fc47ba4734d0275e01a2535262913c003859f",
+      "c5d9add277546dda06fa01c6715f4daf79a8e03ef2d98a551dd53dd88e5bcff8",
+      "dae19bd90920df60100c03d2a00673e3981749f9148fd21deb90d4e69a3c9df0",
+      "ebf9fa5f5343572c9ca43e77a46a456458aafd47f68da26a04b243e5db2d68be",
+      "f15a1b2a3eb22b6c70b5c4740b787e87c3950ba6febfb4f39c96100642051517"
+    ],
+    "version": "xyz-joint-1.0",
+    "water": {
+      "by_interval": {
+        "3": 0.2209126729258464,
+        "5": 0.23991330879791548,
+        "7": 0.2670502301282661
+      },
+      "cp": 1.0163080261363913,
+      "cv_percent": 0.17110062703429305,
+      "decay": 0.23991330879791548,
+      "density": 1000.0,
+      "hz": 1.3943234873928265,
+      "mad": 0.0002902625081625809,
+      "mean_decay": 0.23991330879791548,
+      "n": 2,
+      "sd": 0.0004104931756919531,
+      "temperature_c": 19.40625
+    }
+  },
+  "b47c0b9af8b12b77a2c22758d9a29e262b129eb169a1fd3a5436e5ad3d6e9220": {
+    "air": {
+      "by_interval": {},
+      "cv_percent": null,
+      "decay": 0.006526602253077457,
+      "hz": 1.3856026692516923,
+      "mad": 0.0,
+      "mean_decay": 0.006526602253077457,
+      "n": 1,
+      "noise": 0.00022263870446510357,
+      "sd": null,
+      "sources": [
+        "ebf9fa5f5343572c9ca43e77a46a456458aafd47f68da26a04b243e5db2d68be"
+      ]
+    },
+    "coefficients": {
+      "air_s_inv": 0.006526602253077457,
+      "fit_id": "xyz-damped-three-harmonics-drift-v1/5-17s",
+      "gain_cp_s": 4.354623319097975,
+      "minimum_net_s_inv": 0.00824358759163041,
+      "reference_ids": [
+        "5a3c0cd8beca2cb3d9bd0e036a2b0c75ba72d5c003559031e18ae1b62b0c838e",
+        "4177cb18553f4c1b9d0ca0375d1ce409734da9347a6db68b59599fdf1b546177"
+      ],
+      "setup_key": "f7f10dca5c2537bc801cc37f717997a5d14fd72a9dafae511e26e90db96c854c"
+    },
+    "fit_id": "xyz-damped-three-harmonics-drift-v1/5-17s",
+    "gain_cp_s": 4.354623319097975,
+    "gain_sd": 0.012418422000914602,
+    "method": "water-linear-air-corrected/v1",
+    "roles": {
+      "2cd03a1ed8319d3c57e79db40f7542c4f15847d6079287a3b89769a4330df83c": "negative",
+      "3206a2849eb6ad3d1ecd768df11bd5e95bbad4bbebd24ae201775792cc8a17e3": "water",
+      "4177cb18553f4c1b9d0ca0375d1ce409734da9347a6db68b59599fdf1b546177": "water",
+      "430527f4646d0341dadea360de93e7954b0fc72abf6869fe24fa6c93f589ddce": "transfer",
+      "5a3c0cd8beca2cb3d9bd0e036a2b0c75ba72d5c003559031e18ae1b62b0c838e": "water",
+      "a56f88c7454bb3f55e36f5b0647fc47ba4734d0275e01a2535262913c003859f": "water",
+      "c5d9add277546dda06fa01c6715f4daf79a8e03ef2d98a551dd53dd88e5bcff8": "water",
+      "dae19bd90920df60100c03d2a00673e3981749f9148fd21deb90d4e69a3c9df0": "water",
+      "ebf9fa5f5343572c9ca43e77a46a456458aafd47f68da26a04b243e5db2d68be": "air",
+      "f15a1b2a3eb22b6c70b5c4740b787e87c3950ba6febfb4f39c96100642051517": "water"
+    },
+    "setup": "f7f10dca5c2537bc801cc37f717997a5d14fd72a9dafae511e26e90db96c854c",
+    "sources": [
+      "2cd03a1ed8319d3c57e79db40f7542c4f15847d6079287a3b89769a4330df83c",
+      "3206a2849eb6ad3d1ecd768df11bd5e95bbad4bbebd24ae201775792cc8a17e3",
+      "4177cb18553f4c1b9d0ca0375d1ce409734da9347a6db68b59599fdf1b546177",
+      "430527f4646d0341dadea360de93e7954b0fc72abf6869fe24fa6c93f589ddce",
+      "5a3c0cd8beca2cb3d9bd0e036a2b0c75ba72d5c003559031e18ae1b62b0c838e",
+      "a56f88c7454bb3f55e36f5b0647fc47ba4734d0275e01a2535262913c003859f",
+      "c5d9add277546dda06fa01c6715f4daf79a8e03ef2d98a551dd53dd88e5bcff8",
+      "dae19bd90920df60100c03d2a00673e3981749f9148fd21deb90d4e69a3c9df0",
+      "ebf9fa5f5343572c9ca43e77a46a456458aafd47f68da26a04b243e5db2d68be",
+      "f15a1b2a3eb22b6c70b5c4740b787e87c3950ba6febfb4f39c96100642051517"
+    ],
+    "training": [
+      {
+        "decay": 0.23962280526850485,
+        "density": 1000.0,
+        "fit_id": "xyz-damped-three-harmonics-drift-v1/5-17s",
+        "gain_cp_s": 4.363404469506458,
+        "hz": 1.4000596212128098,
+        "noise": 0.002738828306783553,
+        "source": "5a3c0cd8beca2cb3d9bd0e036a2b0c75ba72d5c003559031e18ae1b62b0c838e",
+        "temperature_c": 19.375,
+        "water_cp": 1.0170930140625005
+      },
+      {
+        "decay": 0.24020352810345125,
+        "density": 1000.0,
+        "fit_id": "xyz-damped-three-harmonics-drift-v1/5-17s",
+        "gain_cp_s": 4.345842168689492,
+        "hz": 1.3885874725096152,
+        "noise": 0.0021685440360425736,
+        "source": "4177cb18553f4c1b9d0ca0375d1ce409734da9347a6db68b59599fdf1b546177",
+        "temperature_c": 19.4375,
+        "water_cp": 1.015523038210282
+      }
+    ],
+    "version": "xyz-joint-1.0",
+    "water": {
+      "by_interval": {
+        "3": 0.22091278519359941,
+        "5": 0.23991316668597806,
+        "7": 0.2670498699134714
+      },
+      "cp": 1.0163080261363913,
+      "cv_percent": 0.17115903235021251,
+      "decay": 0.23991316668597806,
+      "density": 1000.0,
+      "hz": 1.3943235468612125,
+      "mad": 0.00029036141747319777,
+      "mean_decay": 0.23991316668597806,
+      "n": 2,
+      "sd": 0.00041063305458047245,
+      "temperature_c": 19.40625
+    }
+  }
+}

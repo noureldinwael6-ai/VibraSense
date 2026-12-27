@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calibration hub · VibraSense</title><link rel="stylesheet" href="/web/styles.css">
+<style>
+body{overflow:auto;background:#f3f6f6;color:#17323b;font:16px system-ui,sans-serif}main{max-width:920px;margin:auto;padding:28px 20px 60px}h1{margin:.4em 0}main>details,main>section{padding:20px;margin:16px 0;background:white;border:1px solid #c8d7d7;border-radius:10px}summary{cursor:pointer;font-weight:650}label{display:grid;gap:4px;font-size:.9rem}input,textarea,select{padding:8px;border:1px solid #8ea8a9;border-radius:5px;width:100%;font:inherit}select[multiple]{min-height:6em}input[type=checkbox]{width:auto}.fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:12px 0}button{margin:7px 5px 4px 0;padding:8px 13px;color:white;background:#14635e;border:0;border-radius:5px;cursor:pointer}button:disabled{opacity:.55}pre{max-height:28em;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere}.response{margin-top:12px;border-left:3px solid #219589;padding:8px 12px}.failed{border-color:#a53b20}a{color:#10635c}p{line-height:1.5}.status{color:#355763}fieldset{padding:12px;border:1px solid #c8d7d7;margin:12px 0}
+</style></head><body><main>
+<a href="/">← VibraSense Studio</a><h1>Calibration hub</h1>
+<section><label>Apparatus used for this campaign<select id="rig"></select></label><p id="status" class="status" aria-live="polite">Opening local calibration evidence…</p></section>
+<details id="geometry"><summary>Measure an apparatus</summary><p>Use a balance, calipers and ruler. Changing the assembly creates a separate setup. Record instrument uncertainty and how you measured both travel limits.</p>
+<form id="rigForm"><div id="dimensions" class="fields"></div>
+<h3>Magnet and sensor</h3>
+<p>Record measured values only. Displacement is positive down from equilibrium. Use a negative magnet offset if the magnet is above the sphere centre. For this axial model, record the radial direction from sensor +X toward +Y. At zero offset use 0° by convention.</p>
+<div id="placement" class="fields"></div><p class="placementHint"></p>
+<label>Spring measurements, one per line (direction, extension in mm, added mass in g)<textarea name="loads" rows="6" required placeholder="loading, …, …&#10;unloading, …, …"></textarea></label>
+<details><summary>Independent dynamic measurements for slow returns (optional)</summary>
+<p>Leave blank unless dynamic stiffness and a conservative upper bound for the total immersed moving mass were measured independently under matching conditions. Changing these inputs creates a new setup.</p>
+<label>Effective dynamic stiffness (N/m)<input type="number" step="any" name="dynamic_k_Nm"></label>
+<label>Stiffness uncertainty ± (N/m)<input type="number" step="any" name="dynamic_u_Nm"></label>
+<label>Upper bound including added mass (g)<input type="number" step="any" name="mass_upper_g"></label>
+<label>Measurement source and applicable conditions<input name="dynamic_evidence"></label>
+</details>
+<p>Measure at least three distinct extensions in each direction.</p><button>Save measured setup</button></form></details>
+<p id="placementSummary"></p>
+<details><summary>Measure and verify ruler positions</summary>
+<p id="coordinateHint"></p>
+<p>Measure at least four training positions in one dated session. Reserve at least two intermediate holdouts in a different session, bracketing the travel you intend to use. Name each session uniquely. Use a new setup after changes to the mount, magnetic background or sensor settings.</p>
+<p>For live signed displacement, enter QMC5883L, the range in G and the conversion rate in Hz from sensor readback. Confirm the assembly and background separately. Direct magnetic damping and frequency need no ruler.</p>
+<div class="fields"><label>Session<input id="session"></label><label>Ruler position (mm)<input id="z" type="number" step="any"></label><label>Ruler uncertainty (mm)<input id="zu" type="number" step="any"></label><label>Role<select id="pointRole"><option>training</option><option>holdout</option><option>validation</option></select></label></div>
+<button data-op="point">Read connected sensor and save</button>
+<div class="fields"><label>Historical ruler session<select id="historic"></select></label></div><button data-op="history">Compare offsets and gains</button>
+<label><span><input type="checkbox" id="confirmGeometry"> I verified the historical geometry and reviewed the independent alignment checks.</span></label><button data-op="transfer">Archive transformed positions for comparison</button>
+<p id="approvedRuler"></p>
+<div class="fields"><label>Observed field (X,Y,Z in counts)<input id="fieldVector" placeholder="X, Y, Z"></label></div><button data-op="position">Use approved axial ruler</button></details>
+<details><summary>Import evidence</summary><p>Preview a valid file before archiving. Choose an original CSV, JSON array or SQLite table. Measured axial points require z_mm, bx_raw, by_raw, bz_raw, sd_bx, sd_by, sd_bz, z_u_mm, session and date (YYYY-MM-DD). Historical, synthetic and reconstructed sources remain available for comparison.</p>
+<div class="fields"><label>File (up to 8 MiB)<input type="file" id="archive"></label><label>SQLite table<select id="table"></select></label><label>Origin<select id="origin"><option>reported</option><option>measured</option><option>synthetic</option><option>planned</option><option>reconstructed</option></select></label><label>Role<select id="importRole"><option>comparison</option><option>training</option><option>holdout</option><option>validation</option></select></label><label>Reference or source notes<input id="reference"></label></div>
+<label><span><input type="checkbox" id="attest"> I verified the measured coordinates, units, sensor settings, magnetic background and source against this setup.</span></label><button data-op="preview">Preview file</button><button data-op="import" disabled>Archive previewed file</button></details>
+<details><summary>Dry baseline and known-fluid campaigns</summary><p><a href="/?campaign=air">Record a dry baseline</a> using the same assembly. <a href="/?campaign=known">Record five releases of a known fluid</a> for each stroke. Choose <a href="/?campaign=blind">a coded blind sample</a> on a separate day and reserve its batch for validation. Register a completed run below.</p>
+<div class="fields"><label>Experiment<select id="exp"></select></label><label>Role<select id="campaignRole"><option>training</option><option>holdout</option><option>validation</option><option>diagnostic</option></select></label><label>Fluid identity<input id="fluid"></label><label>Batch or sample code<input id="batch"></label><label>Reference certificate or source<input id="source"></label><label>Reference temperature (°C)<input type="number" step="any" id="refT"></label><label>Reference viscosity uncertainty (cP)<input type="number" step="any" id="unc"></label><label>Independent blind truth for holdout (cP)<input type="number" step="any" id="truth"></label></div>
+<fieldset id="flowEvidence" hidden>
+<legend>Flow behavior for this batch</legend>
+<label>What does the independent reference support?
+<select id="flowLaw">
+<option value="">Unknown or undocumented</option>
+<option value="newtonian">Newtonian within a documented rate range</option>
+<option value="rate_dependent">Rate-dependent model at a known reference rate</option>
+</select></label>
+<p>Leave this unknown for a single viscosity value without flow evidence. Archiving freezes the declaration with this campaign.</p>
+<div id="flowConditions" hidden>
+<label>Independent flow curve or certificate and conditions<textarea id="flowBasis" maxlength="500" rows="2"></textarea></label>
+<div class="fields">
+<label>Minimum rate (1/s)<input id="flowMin" type="number" min="0" step="any"></label>
+<label>Maximum rate (1/s)<input id="flowMax" type="number" min="0" step="any"></label>
+</div>
+<div id="rateParameters" hidden>
+<p>Diagnostic only. Supply the rate of the recorded cP value and independent parameters for μ ∝ [1 + (τγ̇)²]<sup>(n−1)/2</sup>. Use n below 1 for thinning or above 1 for thickening.</p>
+<div class="fields">
+<label>Reference rate (1/s)<input id="flowRate" type="number" min="0" step="any"></label>
+<label>Flow index n<input id="flowIndex" type="number" min="0" step="any"></label>
+<label>Time scale τ (s)<input id="flowTime" type="number" min="0" step="any"></label>
+</div></div>
+<p>Use the reference temperature above. A verified displacement trial supplies speed divided by sphere radius as a rate proxy.</p>
+</div></fieldset>
+<button data-op="register">Archive campaign releases</button><button data-op="water">Look up water at reference temperature</button><p id="course"></p></details>
+<details><summary>Build, validate and approve a revision</summary><p>Review checks to enable approval. Only a passing revision can be approved. Compare error and repeatability for each held-out fluid. Switch to Advanced for the full numerical evidence. Targets are absolute bias ≤10% and repeat CV ≤5%. Stretch goals are ≤5% bias, ≤2% CV and temperature variation ≤0.5 °C.</p>
+<label>Calibration method<select id="method"><option value="ruler">Axial ruler</option><option value="empirical">Empirical · four or more known fluids</option><option value="continuous">Continuous mechanics · three or more property levels</option><option value="bank">Discrete virtual profiles · three or more property levels</option></select></label>
+<div id="rulerSelection"><label>Training session<select id="trainingSession"></select></label>
+<p>All independent checks on this setup are included. Only the checked span can qualify. A weak inverse or combined uncertainty above 2 mm blocks approval.</p></div>
+<button data-op="build">Build candidate</button>
+<label>Saved revision<select id="revision"></select></label><button data-op="report">Review checks and changes</button><button data-op="approve" disabled>Approve reviewed revision or roll back</button><button data-op="export">Download bundle</button><label>Model bundle for comparison<input id="bundleFile" type="file" accept=".json"></label><button data-op="bundle">Verify and import bundle</button></details>
+<details><summary>Evaluate an unknown sample</summary><p><a href="/?campaign=unknown">Record an unknown</a> and register it as diagnostic above. For a paired-stroke estimate, select runs for the same fluid, batch and day.</p>
+<label>Registered sample conditions (Ctrl-click for multiple)<select multiple id="samples"></select></label><label>Approved method<select id="inference"><option>empirical</option><option>bank</option><option>continuous</option></select></label><button data-op="infer">Evaluate selected conditions</button></details>
+<details><summary>Choose the next experiment</summary><p>Compare virtual strokes within the measured travel limits. The sensor stays under operator control.</p>
+<div class="fields"><label>Measured density (kg/m³)<input type="number" id="rho" step="any"></label><label>Viscosity of interest (cP)<input type="number" id="target" step="any"></label></div><button data-op="design">Compare stroke information</button>
+<label>Search virtual properties by ID, family or label<input id="query"></label><button data-op="catalog">Search catalog</button></details>
+</main><link rel="stylesheet" href="/web/scientist.css"><script src="/web/scientist.js"></script>
+<link rel="stylesheet" href="/web/workspace.css"><script src="/web/workspace.js"></script>
+<script src="/web/placement.js"></script><script src="/web/hub.js"></script></body></html>

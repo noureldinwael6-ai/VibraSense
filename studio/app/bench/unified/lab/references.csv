@@ -1,0 +1,199 @@
+condition,fluid,family,temp_C,ref_cP,rho_kg_m3,source,density_source
+1,Water,Water,5.0,1.5181983418720126,1000.0,W,approx
+2,Water,Water,10.0,1.3059017277544198,1000.0,W,approx
+3,Water,Water,15.0,1.1375478201724665,999.0,W,approx
+4,Water,Water,19.40625,1.016307537550573,998.3,W,approx
+5,Water,Water,20.0,1.0015672646030014,998.2,W,approx
+6,Water,Water,25.0,0.889996773678783,997.0,W,approx
+7,Water,Water,30.0,0.7972062022678065,996.0,W,approx
+8,Water,Water,35.0,0.7191214497387279,994.0,W,approx
+9,Water,Water,40.0,0.6527334742093661,992.0,W,approx
+10,Water,Water,45.0,0.5957788268993122,990.0,W,approx
+11,Water,Water,50.0,0.5465265005450516,988.0,W,approx
+12,Water,Water,60.0,0.4660392941469923,983.0,W,approx
+13,Glycerol 10%,Glycerol,10.0,1.74,1029.12,G2,"G1 at 20 C or interpolated, assumed T adjustment"
+14,Glycerol 10%,Glycerol,20.0,1.31,1024.0,G1,"G1 at 20 C or interpolated, assumed T adjustment"
+15,Glycerol 10%,Glycerol,30.0,1.03,1018.88,G2,"G1 at 20 C or interpolated, assumed T adjustment"
+16,Glycerol 10%,Glycerol,40.0,0.826,1013.76,G2,"G1 at 20 C or interpolated, assumed T adjustment"
+17,Glycerol 10%,Glycerol,50.0,0.68,1008.64,G2,"G1 at 20 C or interpolated, assumed T adjustment"
+18,Glycerol 10%,Glycerol,60.0,0.575,1003.52,G2,"G1 at 20 C or interpolated, assumed T adjustment"
+19,Glycerol 20%,Glycerol,10.0,2.41,1056.25,G2,"G1 at 20 C or interpolated, assumed T adjustment"
+20,Glycerol 20%,Glycerol,20.0,1.76,1051.0,G1,"G1 at 20 C or interpolated, assumed T adjustment"
+21,Glycerol 20%,Glycerol,30.0,1.35,1045.74,G2,"G1 at 20 C or interpolated, assumed T adjustment"
+22,Glycerol 20%,Glycerol,40.0,1.07,1040.49,G2,"G1 at 20 C or interpolated, assumed T adjustment"
+23,Glycerol 20%,Glycerol,50.0,0.879,1035.23,G2,"G1 at 20 C or interpolated, assumed T adjustment"
+24,Glycerol 20%,Glycerol,60.0,0.731,1029.98,G2,"G1 at 20 C or interpolated, assumed T adjustment"
+25,Glycerol 30%,Glycerol,10.0,3.49,1083.39,G2,"G1 at 20 C or interpolated, assumed T adjustment"
+26,Glycerol 30%,Glycerol,20.0,2.5,1078.0,G1,"G1 at 20 C or interpolated, assumed T adjustment"
+27,Glycerol 30%,Glycerol,30.0,1.87,1072.61,G2,"G1 at 20 C or interpolated, assumed T adjustment"
+28,Glycerol 30%,Glycerol,40.0,1.46,1067.22,G2,"G1 at 20 C or interpolated, assumed T adjustment"
+29,Glycerol 30%,Glycerol,50.0,1.16,1061.83,G2,"G1 at 20 C or interpolated, assumed T adjustment"
+30,Glycerol 30%,Glycerol,60.0,0.956,1056.44,G2,"G1 at 20 C or interpolated, assumed T adjustment"
+31,Glycerol 40%,Glycerol,10.0,5.37,1109.52,G2,"G1 at 20 C or interpolated, assumed T adjustment"
+32,Glycerol 40%,Glycerol,20.0,3.72,1104.0,G1,"G1 at 20 C or interpolated, assumed T adjustment"
+33,Glycerol 40%,Glycerol,30.0,2.72,1098.48,G2,"G1 at 20 C or interpolated, assumed T adjustment"
+34,Glycerol 40%,Glycerol,40.0,2.07,1092.96,G2,"G1 at 20 C or interpolated, assumed T adjustment"
+35,Glycerol 40%,Glycerol,50.0,1.62,1087.44,G2,"G1 at 20 C or interpolated, assumed T adjustment"
+36,Glycerol 40%,Glycerol,60.0,1.3,1081.92,G2,"G1 at 20 C or interpolated, assumed T adjustment"
+37,Glycerol 50%,Glycerol,10.0,9.01,1136.65,G2,"G1 at 20 C or interpolated, assumed T adjustment"
+38,Glycerol 50%,Glycerol,20.0,6.0,1131.0,G1,"G1 at 20 C or interpolated, assumed T adjustment"
+39,Glycerol 50%,Glycerol,30.0,4.21,1125.35,G2,"G1 at 20 C or interpolated, assumed T adjustment"
+40,Glycerol 50%,Glycerol,40.0,3.1,1119.69,G2,"G1 at 20 C or interpolated, assumed T adjustment"
+41,Glycerol 50%,Glycerol,50.0,2.37,1114.04,G2,"G1 at 20 C or interpolated, assumed T adjustment"
+42,Glycerol 50%,Glycerol,60.0,1.86,1108.38,G2,"G1 at 20 C or interpolated, assumed T adjustment"
+43,Glycerol 60%,Glycerol,10.0,17.4,1163.79,G2,"G1 at 20 C or interpolated, assumed T adjustment"
+44,Glycerol 60%,Glycerol,20.0,10.8,1158.0,G1,"G1 at 20 C or interpolated, assumed T adjustment"
+45,Glycerol 60%,Glycerol,30.0,7.19,1152.21,G2,"G1 at 20 C or interpolated, assumed T adjustment"
+46,Glycerol 60%,Glycerol,40.0,5.08,1146.42,G2,"G1 at 20 C or interpolated, assumed T adjustment"
+47,Glycerol 60%,Glycerol,50.0,3.76,1140.63,G2,"G1 at 20 C or interpolated, assumed T adjustment"
+48,Glycerol 60%,Glycerol,60.0,2.85,1134.84,G2,"G1 at 20 C or interpolated, assumed T adjustment"
+49,Glycerol 65%,Glycerol,10.0,25.3,1176.85,G2,"G1 at 20 C or interpolated, assumed T adjustment"
+50,Glycerol 65%,Glycerol,20.0,15.2,1171.0,G2,"G1 at 20 C or interpolated, assumed T adjustment"
+51,Glycerol 65%,Glycerol,30.0,9.85,1165.14,G2,"G1 at 20 C or interpolated, assumed T adjustment"
+52,Glycerol 65%,Glycerol,40.0,6.8,1159.29,G2,"G1 at 20 C or interpolated, assumed T adjustment"
+53,Glycerol 65%,Glycerol,50.0,4.89,1153.43,G2,"G1 at 20 C or interpolated, assumed T adjustment"
+54,Glycerol 65%,Glycerol,60.0,3.66,1147.58,G2,"G1 at 20 C or interpolated, assumed T adjustment"
+55,Glycerol 70%,Glycerol,10.0,38.8,1189.92,G2,"G1 at 20 C or interpolated, assumed T adjustment"
+56,Glycerol 70%,Glycerol,20.0,22.5,1184.0,G1,"G1 at 20 C or interpolated, assumed T adjustment"
+57,Glycerol 70%,Glycerol,30.0,14.1,1178.08,G2,"G1 at 20 C or interpolated, assumed T adjustment"
+58,Glycerol 70%,Glycerol,40.0,9.4,1172.16,G2,"G1 at 20 C or interpolated, assumed T adjustment"
+59,Glycerol 70%,Glycerol,50.0,6.61,1166.24,G2,"G1 at 20 C or interpolated, assumed T adjustment"
+60,Glycerol 70%,Glycerol,60.0,4.86,1160.32,G2,"G1 at 20 C or interpolated, assumed T adjustment"
+61,Glycerol 75%,Glycerol,10.0,65.2,1203.99,G2,"G1 at 20 C or interpolated, assumed T adjustment"
+62,Glycerol 75%,Glycerol,20.0,35.5,1198.0,G2,"G1 at 20 C or interpolated, assumed T adjustment"
+63,Glycerol 75%,Glycerol,30.0,21.2,1192.01,G2,"G1 at 20 C or interpolated, assumed T adjustment"
+64,Glycerol 75%,Glycerol,40.0,13.6,1186.02,G2,"G1 at 20 C or interpolated, assumed T adjustment"
+65,Glycerol 75%,Glycerol,50.0,9.25,1180.03,G2,"G1 at 20 C or interpolated, assumed T adjustment"
+66,Glycerol 75%,Glycerol,60.0,6.61,1174.04,G2,"G1 at 20 C or interpolated, assumed T adjustment"
+67,Glycerol 80%,Glycerol,10.0,116.0,1217.05,G2,"G1 at 20 C or interpolated, assumed T adjustment"
+68,Glycerol 80%,Glycerol,20.0,60.1,1211.0,G1,"G1 at 20 C or interpolated, assumed T adjustment"
+69,Glycerol 80%,Glycerol,30.0,33.9,1204.94,G2,"G1 at 20 C or interpolated, assumed T adjustment"
+70,Glycerol 80%,Glycerol,40.0,20.8,1198.89,G2,"G1 at 20 C or interpolated, assumed T adjustment"
+71,Glycerol 80%,Glycerol,50.0,13.6,1192.84,G2,"G1 at 20 C or interpolated, assumed T adjustment"
+72,Glycerol 80%,Glycerol,60.0,9.42,1186.78,G2,"G1 at 20 C or interpolated, assumed T adjustment"
+73,Glycerol 85%,Glycerol,10.0,223.0,1230.12,G2,"G1 at 20 C or interpolated, assumed T adjustment"
+74,Glycerol 85%,Glycerol,20.0,109.0,1224.0,G2,"G1 at 20 C or interpolated, assumed T adjustment"
+75,Glycerol 85%,Glycerol,30.0,58.0,1217.88,G2,"G1 at 20 C or interpolated, assumed T adjustment"
+76,Glycerol 85%,Glycerol,40.0,33.5,1211.76,G2,"G1 at 20 C or interpolated, assumed T adjustment"
+77,Glycerol 85%,Glycerol,50.0,21.2,1205.64,G2,"G1 at 20 C or interpolated, assumed T adjustment"
+78,Glycerol 85%,Glycerol,60.0,14.2,1199.52,G2,"G1 at 20 C or interpolated, assumed T adjustment"
+79,Glycerol 90%,Glycerol,10.0,498.0,1243.18,G2,"G1 at 20 C or interpolated, assumed T adjustment"
+80,Glycerol 90%,Glycerol,20.0,219.0,1237.0,G1,"G1 at 20 C or interpolated, assumed T adjustment"
+81,Glycerol 90%,Glycerol,30.0,109.0,1230.82,G2,"G1 at 20 C or interpolated, assumed T adjustment"
+82,Glycerol 90%,Glycerol,40.0,60.0,1224.63,G2,"G1 at 20 C or interpolated, assumed T adjustment"
+83,Glycerol 90%,Glycerol,50.0,35.5,1218.44,G2,"G1 at 20 C or interpolated, assumed T adjustment"
+84,Glycerol 90%,Glycerol,60.0,22.5,1212.26,G2,"G1 at 20 C or interpolated, assumed T adjustment"
+85,Glycerol 95%,Glycerol,10.0,1270.0,1257.25,G2,"G1 at 20 C or interpolated, assumed T adjustment"
+86,Glycerol 95%,Glycerol,20.0,523.0,1251.0,G1,"G1 at 20 C or interpolated, assumed T adjustment"
+87,Glycerol 95%,Glycerol,30.0,237.0,1244.74,G2,"G1 at 20 C or interpolated, assumed T adjustment"
+88,Glycerol 95%,Glycerol,40.0,121.0,1238.49,G2,"G1 at 20 C or interpolated, assumed T adjustment"
+89,Glycerol 95%,Glycerol,50.0,67.0,1232.23,G2,"G1 at 20 C or interpolated, assumed T adjustment"
+90,Glycerol 95%,Glycerol,60.0,39.9,1225.98,G2,"G1 at 20 C or interpolated, assumed T adjustment"
+91,Glycerol 98%,Glycerol,10.0,2460.0,1265.29,G2,"G1 at 20 C or interpolated, assumed T adjustment"
+92,Glycerol 98%,Glycerol,20.0,939.0,1259.0,G2,"G1 at 20 C or interpolated, assumed T adjustment"
+93,Glycerol 98%,Glycerol,30.0,409.0,1252.7,G2,"G1 at 20 C or interpolated, assumed T adjustment"
+94,Glycerol 98%,Glycerol,40.0,196.0,1246.41,G2,"G1 at 20 C or interpolated, assumed T adjustment"
+95,Glycerol 98%,Glycerol,50.0,104.0,1240.12,G2,"G1 at 20 C or interpolated, assumed T adjustment"
+96,Glycerol 98%,Glycerol,60.0,59.8,1233.82,G2,"G1 at 20 C or interpolated, assumed T adjustment"
+97,Glycerol 99%,Glycerol,10.0,3090.0,1267.3,G2,"G1 at 20 C or interpolated, assumed T adjustment"
+98,Glycerol 99%,Glycerol,20.0,1150.0,1261.0,G2,"G1 at 20 C or interpolated, assumed T adjustment"
+99,Glycerol 99%,Glycerol,30.0,500.0,1254.69,G2,"G1 at 20 C or interpolated, assumed T adjustment"
+100,Glycerol 99%,Glycerol,40.0,235.0,1248.39,G2,"G1 at 20 C or interpolated, assumed T adjustment"
+101,Glycerol 99%,Glycerol,50.0,122.0,1242.09,G2,"G1 at 20 C or interpolated, assumed T adjustment"
+102,Glycerol 99%,Glycerol,60.0,69.1,1235.78,G2,"G1 at 20 C or interpolated, assumed T adjustment"
+103,Glycerol 100%,Glycerol,10.0,3900.0,1270.32,G2,"G1 at 20 C or interpolated, assumed T adjustment"
+104,Glycerol 100%,Glycerol,20.0,1412.0,1264.0,G1,"G1 at 20 C or interpolated, assumed T adjustment"
+105,Glycerol 100%,Glycerol,30.0,612.0,1257.68,G2,"G1 at 20 C or interpolated, assumed T adjustment"
+106,Glycerol 100%,Glycerol,40.0,284.0,1251.36,G2,"G1 at 20 C or interpolated, assumed T adjustment"
+107,Glycerol 100%,Glycerol,50.0,142.0,1245.04,G2,"G1 at 20 C or interpolated, assumed T adjustment"
+108,Glycerol 100%,Glycerol,60.0,81.3,1238.72,G2,"G1 at 20 C or interpolated, assumed T adjustment"
+109,Sucrose 5%,Sucrose,20.0,1.148,1017.9,S,table
+110,Sucrose 10%,Sucrose,20.0,1.337,1038.0,S,table
+111,Sucrose 15%,Sucrose,20.0,1.592,1058.8,S,table
+112,Sucrose 20%,Sucrose,20.0,1.946,1080.6,S,table
+113,Sucrose 25%,Sucrose,20.0,2.449,1103.3,S,table
+114,Sucrose 30%,Sucrose,20.0,3.189,1126.8,S,table
+115,Sucrose 35%,Sucrose,20.0,4.323,1151.3,S,table
+116,Sucrose 40%,Sucrose,20.0,6.163,1176.6,S,table
+117,Sucrose 45%,Sucrose,20.0,9.376,1202.8,S,table
+118,Sucrose 50%,Sucrose,20.0,15.42,1229.9,S,table
+119,Sucrose 55%,Sucrose,20.0,28.07,1257.8,S,table
+120,Sucrose 60%,Sucrose,20.0,58.5,1286.7,S,table
+121,Avocado oil,Cooking oil,26.0,57.6,911.1,O1,assumed 915 - 0.65*(T-20)
+122,Avocado oil,Cooking oil,38.0,36.4,903.3,O1,assumed 915 - 0.65*(T-20)
+123,Avocado oil,Cooking oil,50.0,28.7,895.5,O1,assumed 915 - 0.65*(T-20)
+124,Canola oil,Cooking oil,30.0,46.2,908.5,O1,assumed 915 - 0.65*(T-20)
+125,Canola oil,Cooking oil,50.0,24.5,895.5,O1,assumed 915 - 0.65*(T-20)
+126,Canola oil,Cooking oil,90.0,10.8,869.5,O1,assumed 915 - 0.65*(T-20)
+127,Grapeseed oil,Cooking oil,26.0,46.6,911.1,O1,assumed 915 - 0.65*(T-20)
+128,Grapeseed oil,Cooking oil,38.0,31.1,903.3,O1,assumed 915 - 0.65*(T-20)
+129,Grapeseed oil,Cooking oil,50.0,22.7,895.5,O1,assumed 915 - 0.65*(T-20)
+130,Macadamia oil,Cooking oil,26.0,58.3,911.1,O1,assumed 915 - 0.65*(T-20)
+131,Macadamia oil,Cooking oil,38.0,39.4,903.3,O1,assumed 915 - 0.65*(T-20)
+132,Macadamia oil,Cooking oil,50.0,27.2,895.5,O1,assumed 915 - 0.65*(T-20)
+133,Olive oil,Cooking oil,26.0,56.2,911.1,O1,assumed 915 - 0.65*(T-20)
+134,Olive oil,Cooking oil,38.0,34.1,903.3,O1,assumed 915 - 0.65*(T-20)
+135,Olive oil,Cooking oil,50.0,26.1,895.5,O1,assumed 915 - 0.65*(T-20)
+136,Olive oil,Cooking oil,70.0,15.7,882.5,O1,assumed 915 - 0.65*(T-20)
+137,Peanut oil,Cooking oil,26.0,57.4,911.1,O1,assumed 915 - 0.65*(T-20)
+138,Peanut oil,Cooking oil,38.0,38.0,903.3,O1,assumed 915 - 0.65*(T-20)
+139,Peanut oil,Cooking oil,54.0,23.6,892.9,O1,assumed 915 - 0.65*(T-20)
+140,Rapeseed oil,Cooking oil,26.0,59.2,911.1,O1,assumed 915 - 0.65*(T-20)
+141,Rapeseed oil,Cooking oil,38.0,37.6,903.3,O1,assumed 915 - 0.65*(T-20)
+142,Rapeseed oil,Cooking oil,50.0,30.5,895.5,O1,assumed 915 - 0.65*(T-20)
+143,Rice bran oil,Cooking oil,26.0,59.3,911.1,O1,assumed 915 - 0.65*(T-20)
+144,Rice bran oil,Cooking oil,38.0,39.8,903.3,O1,assumed 915 - 0.65*(T-20)
+145,Rice bran oil,Cooking oil,50.0,28.0,895.5,O1,assumed 915 - 0.65*(T-20)
+146,Safflower oil,Cooking oil,26.0,44.5,911.1,O1,assumed 915 - 0.65*(T-20)
+147,Safflower oil,Cooking oil,38.0,29.9,903.3,O1,assumed 915 - 0.65*(T-20)
+148,Safflower oil,Cooking oil,50.0,23.9,895.5,O1,assumed 915 - 0.65*(T-20)
+149,Sesame oil,Cooking oil,26.0,52.5,911.1,O1,assumed 915 - 0.65*(T-20)
+150,Sesame oil,Cooking oil,38.0,35.1,903.3,O1,assumed 915 - 0.65*(T-20)
+151,Sesame oil,Cooking oil,50.0,25.1,895.5,O1,assumed 915 - 0.65*(T-20)
+152,Soybean oil,Cooking oil,30.0,40.5,908.5,O1,assumed 915 - 0.65*(T-20)
+153,Soybean oil,Cooking oil,50.0,23.2,895.5,O1,assumed 915 - 0.65*(T-20)
+154,Soybean oil,Cooking oil,90.0,9.8,869.5,O1,assumed 915 - 0.65*(T-20)
+155,Sunflower oil,Cooking oil,20.0,55.4,915.0,O2,assumed 915 - 0.65*(T-20)
+156,Canola oil,Cooking oil,22.0,63.5,912.8,O3,15 C proxy
+157,Corn oil,Cooking oil,22.0,59.2,916.2,O3,15 C proxy
+158,Olive oil,Cooking oil,22.0,74.1,912.6,O3,15 C proxy
+159,Peanut oil,Cooking oil,22.0,72.2,899.5,O3,15 C proxy
+160,Soybean oil,Cooking oil,22.0,57.1,915.6,O3,15 C proxy
+161,Microalgae oil,Other oil,20.0,65.08193,915.6,B,table
+162,Ethyl biodiesel,Other oil,20.0,6.85308,874.3,B,table
+163,Microalgae oil,Other oil,25.0,51.94662,912.11,B,table
+164,Ethyl biodiesel,Other oil,25.0,6.00147,870.65,B,table
+165,Microalgae oil,Other oil,30.0,42.18426,908.66,B,table
+166,Ethyl biodiesel,Other oil,30.0,5.28794,867.0,B,table
+167,Microalgae oil,Other oil,35.0,35.17765,905.2,B,table
+168,Ethyl biodiesel,Other oil,35.0,4.69467,863.34,B,table
+169,Microalgae oil,Other oil,40.0,29.64448,901.76,B,table
+170,Ethyl biodiesel,Other oil,40.0,4.19965,859.71,B,table
+171,Microalgae oil,Other oil,45.0,24.90216,898.32,B,table
+172,Ethyl biodiesel,Other oil,45.0,3.80059,856.07,B,table
+173,Microalgae oil,Other oil,50.0,21.59191,894.88,B,table
+174,Ethyl biodiesel,Other oil,50.0,3.43251,852.42,B,table
+175,Microalgae oil,Other oil,55.0,18.63727,891.46,B,table
+176,Ethyl biodiesel,Other oil,55.0,3.10011,848.8,B,table
+177,Microalgae oil,Other oil,60.0,16.18822,888.04,B,table
+178,Ethyl biodiesel,Other oil,60.0,2.83225,845.16,B,table
+179,Acetone,Solvent,20.0,0.32,791.0,L,table
+180,Acetonitrile,Solvent,20.0,0.37,786.0,L,table
+181,1-Butanol,Solvent,20.0,2.95,810.0,L,table
+182,Butyl acetate,Solvent,20.0,0.73,882.0,L,table
+183,Cyclohexane,Solvent,20.0,0.98,779.0,L,table
+184,Cyclopentane,Solvent,20.0,0.44,751.0,L,table
+185,Ethyl acetate,Solvent,20.0,0.46,902.0,L,table
+186,Heptane,Solvent,20.0,0.42,684.0,L,table
+187,Hexane,Solvent,20.0,0.31,659.0,L,table
+188,Methanol,Solvent,20.0,0.55,791.0,L,table
+189,Dimethyl sulfoxide,Solvent,20.0,2.24,1101.0,L,table
+190,Pentane,Solvent,20.0,0.24,626.0,L,table
+191,1-Propanol,Solvent,20.0,2.26,804.0,L,table
+192,Tetrahydrofuran,Solvent,20.0,0.55,889.0,L,table
+193,Toluene,Solvent,20.0,0.59,865.0,L,table
+194,Isooctane,Solvent,20.0,0.5,692.0,L,table
+195,o-Xylene,Solvent,20.0,0.81,870.0,L,table
+196,p-Xylene,Solvent,20.0,0.65,866.0,L,table
+197,Ethanol,Solvent,25.0,1.04,789.0,L2,table
+198,2-Propanol,Solvent,25.0,2.04,786.0,L2,table

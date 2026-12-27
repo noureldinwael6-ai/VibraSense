@@ -1,0 +1,13 @@
+{
+  "study38/minimal.npz": "3fc9181f422598dbca438f3e64c2a40bec43bbf15f8bd840bba3bf3cba9f7ed6",
+  "study38/dynamics.npz": "5fb9dba4221c689edeab07ec4aa7cb626def9f644964b817670b804a79576643",
+  "study38/topology.npz": "edb68a10fda6714e39bc586b23b7b196a60704d906642c1ddfc201a6890e9060",
+  "study38/tensor.npz": "f877fc12c174ff8a81ba3a1d9d3dc4ada6448568f2b62291315a2e1bbe02a8a5",
+  "study38/joint.npz": "3428104fd0a48116d4406f88afcb6a31e30972a2e05200c0d839735616f1d165",
+  "study38/weights.csv": "4cea8aa92d39f5cfadb72765f8e035e9e3273445985b36313e93fd36c055a052",
+  "study38/power.json": "994b048e576c4a4664885f7ee88f8ffbd68d59f6efdd8b6f055acc1953211730",
+  "study38/edge_calibration.csv": "460aeb1747909c854751e7ef2a1296eb4b355b3d310e635643d74490ff83db65",
+  "study39/reference_design.csv": "b3d93511d120df8440624674c70a7aa719f015f365620b3e220341e08f92e153",
+  "study39/reference_prior.npy": "c89af79b5e1ca45b4eb0685940d0f14e6d27ae340583cd3fc5fc8c9ce6c557b2",
+  "rig31/results/selection.csv": "b66fc549e867312327c69878ed0930853ab2b67cf950b481329edff9264e5c7d"
+}

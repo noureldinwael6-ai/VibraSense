@@ -1,0 +1,122 @@
+[
+  {
+    "file": "v2_original_1.csv",
+    "rows": 1426,
+    "sha256": "957b1651a999fd41b6f8ea9c9233c9c54aa6dcceac89a846467837c885a2bd99",
+    "python": {
+      "flags": 2,
+      "model": "UNRESOLVED",
+      "period_s": null,
+      "observed_decay_index_per_s": null,
+      "normalized_integral_5s": null
+    },
+    "native": {
+      "flags": 2,
+      "model": "UNRESOLVED",
+      "period_s": null,
+      "observed_decay_index_per_s": null,
+      "normalized_integral_5s": null
+    },
+    "flags_and_model_agree": true
+  },
+  {
+    "file": "v3_distorted_1.csv",
+    "rows": 1501,
+    "sha256": "c6b4693f743e6d9aa03f872825580a287bfb3bbaf5d2f722dd4683ce6049b1cb",
+    "python": {
+      "flags": 2,
+      "model": "UNRESOLVED",
+      "period_s": null,
+      "observed_decay_index_per_s": null,
+      "normalized_integral_5s": null
+    },
+    "native": {
+      "flags": 2,
+      "model": "UNRESOLVED",
+      "period_s": null,
+      "observed_decay_index_per_s": null,
+      "normalized_integral_5s": null
+    },
+    "flags_and_model_agree": true
+  },
+  {
+    "file": "v31_repeat_1.csv",
+    "rows": 1501,
+    "sha256": "54598e8a14af8f376f763100e8aa3a6f779ef3a28ebff86522173498235bfaee",
+    "python": {
+      "flags": 2,
+      "model": "UNRESOLVED",
+      "period_s": null,
+      "observed_decay_index_per_s": null,
+      "normalized_integral_5s": null
+    },
+    "native": {
+      "flags": 2,
+      "model": "UNRESOLVED",
+      "period_s": null,
+      "observed_decay_index_per_s": null,
+      "normalized_integral_5s": null
+    },
+    "flags_and_model_agree": true
+  },
+  {
+    "file": "v32_large_1.csv",
+    "rows": 1501,
+    "sha256": "095986bff522f5c8a107b3ddc8672c0c688fcb6b7aaf81eefbcea3296bec4330",
+    "python": {
+      "flags": 2,
+      "model": "UNRESOLVED",
+      "period_s": null,
+      "observed_decay_index_per_s": null,
+      "normalized_integral_5s": null
+    },
+    "native": {
+      "flags": 2,
+      "model": "UNRESOLVED",
+      "period_s": null,
+      "observed_decay_index_per_s": null,
+      "normalized_integral_5s": null
+    },
+    "flags_and_model_agree": true
+  },
+  {
+    "file": "v32_15mm_1.csv",
+    "rows": 1501,
+    "sha256": "26a19cf443b27df491ee5f8f6b394321dc940c5fdc8065d78561ab63a5fb2b2b",
+    "python": {
+      "flags": 96,
+      "model": "SHORT_TRANSIENT",
+      "period_s": null,
+      "observed_decay_index_per_s": null,
+      "normalized_integral_5s": null
+    },
+    "native": {
+      "flags": 96,
+      "model": "SHORT_TRANSIENT",
+      "period_s": null,
+      "observed_decay_index_per_s": null,
+      "normalized_integral_5s": null
+    },
+    "flags_and_model_agree": true
+  },
+  {
+    "file": "v32_latest_1.csv",
+    "rows": 1501,
+    "sha256": "45409165eb8ba51a3abcea7cb034639529e96151c603902a70284c7027765817",
+    "python": {
+      "flags": 64,
+      "model": "LINEAR_LIKE",
+      "period_s": 0.7082063532910161,
+      "observed_decay_index_per_s": 0.6437300834445283,
+      "normalized_integral_5s": null
+    },
+    "native": {
+      "flags": 64,
+      "model": "LINEAR_LIKE",
+      "period_s": 0.710492611,
+      "observed_decay_index_per_s": 0.570577383,
+      "normalized_integral_5s": null
+    },
+    "flags_and_model_agree": true
+  }
+]

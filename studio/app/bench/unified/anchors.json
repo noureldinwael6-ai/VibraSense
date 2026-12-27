@@ -1,0 +1,41 @@
+{
+  "air": "ebf9fa5f5343572c9ca43e77a46a456458aafd47f68da26a04b243e5db2d68be",
+  "water": {
+    "5a3c0cd8beca2cb3d9bd0e036a2b0c75ba72d5c003559031e18ae1b62b0c838e": {
+      "reference": 1.01709301406,
+      "omega": 8.76913799653,
+      "decay": 0.237660505324,
+      "temp_C": 19.375
+    },
+    "3206a2849eb6ad3d1ecd768df11bd5e95bbad4bbebd24ae201775792cc8a17e3": {
+      "reference": 1.01552303821,
+      "omega": 8.72823359138,
+      "decay": 0.23309710649,
+      "temp_C": 19.4375
+    },
+    "c5d9add277546dda06fa01c6715f4daf79a8e03ef2d98a551dd53dd88e5bcff8": {
+      "reference": 1.01552303821,
+      "omega": 8.71253863206,
+      "decay": 0.229319968563,
+      "temp_C": 19.4375
+    },
+    "4177cb18553f4c1b9d0ca0375d1ce409734da9347a6db68b59599fdf1b546177": {
+      "reference": 1.01552303821,
+      "omega": 8.71293818567,
+      "decay": 0.239324613333,
+      "temp_C": 19.4375
+    },
+    "dae19bd90920df60100c03d2a00673e3981749f9148fd21deb90d4e69a3c9df0": {
+      "reference": 1.01709301406,
+      "omega": 8.68770324206,
+      "decay": 0.23453764876,
+      "temp_C": 19.375
+    },
+    "f15a1b2a3eb22b6c70b5c4740b787e87c3950ba6febfb4f39c96100642051517": {
+      "reference": 1.01709301406,
+      "omega": 8.6921523915,
+      "decay": 0.232841034113,
+      "temp_C": 19.375
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "methods.py": {
+    "archive": "VibraSense_Mathematical_Laboratory_Core.zip",
+    "member": "VibraSense_MathLab/methods.py",
+    "sha256": "8b65109b46c7e7006459d3d383ab2df2710ef34367d1ab9134809918bf84a087"
+  },
+  "model.py": {
+    "archive": "VibraSense_Mathematical_Laboratory_Core.zip",
+    "member": "VibraSense_MathLab/model.py",
+    "sha256": "163e5476e59de7a6b8d01be928707e04a66cc3d4511e9e0d47dd25660d7943a7"
+  },
+  "current_model.py": {
+    "archive": "VibraSense_Mathematical_Laboratory_Core.zip",
+    "member": "VibraSense_MathLab/current_model.py",
+    "sha256": "cf47911b6a556f732c6e4838bf2e84523b7eba4c8a93eaf4683725a773c5fdfa"
+  },
+  "direct_physics.py": {
+    "archive": "VibraSense_Mathematical_Laboratory_Core.zip",
+    "member": "VibraSense_MathLab/direct_physics.py",
+    "sha256": "644f3eefb92330d04ffe092955bc667b7d2e398ad081049aa21f4b88e4c5e348"
+  },
+  "benchmark.py": {
+    "archive": "VibraSense_Mathematical_Laboratory_Core.zip",
+    "member": "VibraSense_MathLab/benchmark.py",
+    "sha256": "abc636e14c90cc0170d02605bd0147304e79668667d77d89e50aa4e0b7c10a6e"
+  },
+  "calibrate.py": {
+    "archive": "VibraSense_Mathematical_Laboratory_Core.zip",
+    "member": "VibraSense_MathLab/calibrate.py",
+    "sha256": "d3d788151cbbf1ee041cfee004f1261e11b1355cd70c3d7e3a8db1c3782b5d3d"
+  },
+  "estimate.py": {
+    "archive": "VibraSense_Mathematical_Laboratory_Core.zip",
+    "member": "VibraSense_MathLab/estimate.py",
+    "sha256": "b2d8b0096567218ed17230607ef261e2411cfb88d5a64f8c8667a7e7f7e8e568"
+  },
+  "example/capture.csv": {
+    "archive": "VibraSense_Mathematical_Laboratory_Core.zip",
+    "member": "VibraSense_MathLab/example/capture.csv",
+    "sha256": "d53adb98a262eda929b1af87355234fe07be100ea9caf82d810902f1d67a201e"
+  },
+  "example/metadata.json": {
+    "archive": "VibraSense_Mathematical_Laboratory_Core.zip",
+    "member": "VibraSense_MathLab/example/metadata.json",
+    "sha256": "3fdaccfd8a20441a624af8cbd4babb97d45532879c52a2194cf8e8d9ccafcba6"
+  },
+  "example/fitted_profile.json": {
+    "archive": "VibraSense_Mathematical_Laboratory_Core.zip",
+    "member": "VibraSense_MathLab/example/fitted_profile.json",
+    "sha256": "a9c8f054df5a9bbe56831d8a0f248454a563e9ed10b9df0c3b4edbdb9be280dd"
+  },
+  "example/estimate_output.json": {
+    "archive": "VibraSense_Mathematical_Laboratory_Core.zip",
+    "member": "VibraSense_MathLab/example/estimate_output.json",
+    "sha256": "2e147042f9acf6e46db1c955d5fcacb487777573ef6b3e60b94bbce72610ada6"
+  },
+  "current/inverse_ensemble.npz": {
+    "archive": "VibraSense_Digital_Twin_Complete_Model.zip",
+    "member": "VibraSense_DigitalTwin/current/inverse_ensemble.npz",
+    "sha256": "b00639d02ce22fff496ab8839ad7d172324bcce7197584ded4b7eaa9ade02ece"
+  },
+  "data/wave_bank.npz": {
+    "archive": "VibraSense_Mathematical_Laboratory_Core.zip",
+    "member": "VibraSense_MathLab/data/wave_bank.npz",
+    "sha256": "3eeafcd73cecc8571f1cce5350b0f89ae410c10d6ca3f59ad04a5e36149417f4"
+  }
+}

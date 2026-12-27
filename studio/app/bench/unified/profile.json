@@ -1,0 +1,23 @@
+{
+  "version": "V4-physics",
+  "air_rate": 0.006526602252545795,
+  "air_omega": 8.706000779420535,
+  "water_rate": 0.23381737762506502,
+  "water_omega": 8.712738408868667,
+  "water_mu": 1.0163080261363913,
+  "water_density": 998.3,
+  "water_rate_sd": 0.003600336271328077,
+  "water_omega_sd": 0.02951808753710745,
+  "moving_mass": 0.06333333333333332,
+  "ball_radius": 0.005,
+  "static_k": 9.055384615384614,
+  "reference_trials": [
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+  ],
+  "water_gain": 4.471434192280931
+}

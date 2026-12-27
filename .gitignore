@@ -1,0 +1,37 @@
+# Local environments, build products and caches
+.venv/
+.work/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.nb[ci]
+/dist/
+/build/
+/Releases/
+/OfflineAI/
+/Windows/*
+!/Windows/research/
+# Keep personal profiles, hardware backups and exported recordings local
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.log
+*.sqlite*
+!studio/app/m5/references.sqlite
+*.db
+*.zip
+!studio/calibrations/library.zip
+!Windows/research/VibraSense_Digital_Twin_Complete_Model.zip
+!Windows/research/VibraSense_Mathematical_Laboratory_Core.zip
+RAW1-*.csv
+EVID1-*.csv
+Private replay.json
+Private shift.npz
+/data/
+/backups/
+/evidence/
+/studio/archives/
+/experiments/
+

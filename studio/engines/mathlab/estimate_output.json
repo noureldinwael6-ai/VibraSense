@@ -1,0 +1,25 @@
+{
+  "status": "WITHHOLD_PHYSICAL_RESULT",
+  "mode": "conditional_fitted_profile",
+  "closest_mu_cP": 5.035862319983691,
+  "conditional_kinematic_cSt": 4.481790704576091,
+  "compatibility_lo_cP": 0.35,
+  "compatibility_hi_cP": 28.495587832406112,
+  "compatibility_ratio": 81.41596523544604,
+  "normalized_mismatch": 0.003283053170889616,
+  "heuristic_bayes_median_cP": 2.9544230794543855,
+  "heuristic_bayes_95_range_cP": [
+    0.35,
+    16.717697388310025
+  ],
+  "capture_flags": "PASS",
+  "orthogonal_rms": 0.002718000443738834,
+  "field_chord_counts": 3885.9802436230243,
+  "temperature_C": 25.0,
+  "weak_no_history_cP": 1625.8722648670032,
+  "weak_fractional_cP": 1625.8722648670032,
+  "energy_balance_cP": 1776.9966788133668,
+  "weak_residual": 7.508937297010308,
+  "additional_quality": "PASS",
+  "warning": "Synthetic model, not metrological certification. Real validation required; narrow conditional range does not rule out model bias. Do not present closest estimate as measured viscosity."
+}

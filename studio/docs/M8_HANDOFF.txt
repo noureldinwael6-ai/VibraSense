@@ -1,0 +1,43 @@
+VibraSense M8.2D  |  Commissioning on the development PC
+Physical verification PENDING  |  No recordings made for this handoff
+
+This packet goes with the “Codex last version” workspace at m8.2d-checkpoint.
+Extract it separately to read the guides. Run the launchers from the workspace.
+The packet contains reference material and firmware source. The app runs from
+the existing development environment. No firmware upload is required by this guide.
+
+Before the session
+  1. Use the verified PC setup. If it changed, run Check VibraSense Dev.bat.
+     Stop if the offline check fails. It needs .venv and .work/m81d-firmware.
+     The local ESP32 build matches the supplied sketch. This says nothing
+     about the image installed on a board. See evidence/m8/1d/firmware/manifest.json.
+  2. Run New commissioning attempt.bat before connecting. Save the worksheet
+     in Notepad as you go. A printable blank is in studio/docs/M8_COMMISSIONING.txt.
+     Confirm board, exact port, wiring including LCD bus levels, and that no
+     pending recording is at risk if opening the port resets the board. Stop
+     if uncertain. Obtain permission to connect and separate permission to record.
+
+One attempt
+  3. Open Start VibraSense Dev.bat. Use Sensors & distance on the confirmed
+     instrument. Check identity, boot ID, RAW1, EVID1 and sensor readiness.
+     If a buffer is pending, recover it first. Do not reset, upload or change settings.
+  4. Follow studio/docs/M8_WORKFLOW.md and the worksheet. Keep the sensor below
+     the beaker. Allow time for the complete return to rest. Use the PC for cues.
+     Record the observed motion independently of the software's release estimate.
+  5. Keep the Evidence ZIP, worksheet and original development profile together.
+     Compare the observed stages with the saved raw rows, timing and flags.
+     If interrupted, keep power and the same profile, port and boot. Use Resume
+     transfer. Preserve the journal and any recoverable prefix if it fails.
+     Keep the same sheet for a resumed transfer. Never erase a buffer to retry.
+
+Repeat only when ready
+  Create another sheet before Repeat recording. Keep failures and incomplete
+  attempts. A failure breaks the consecutive count. Aim for five consecutive,
+  distinct, complete recordings. Investigate missing rows, timing interruptions
+  and lost motion before continuing. Preserve the traces and original thresholds.
+  This tests acquisition reliability only. No physical accuracy has been established.
+
+Saved sheets  %LOCALAPPDATA%\VibraSenseCodex-M8-Dev\commissioning
+Review help   studio/docs/M8_SENSOR.md, M8_REFERENCES.md and M8_RELEASE.md
+Build source  studio/firmware/VibraSense7
+Prior checks  evidence/m8/2d/preflight/windows.log and the two pytest logs

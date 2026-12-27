@@ -1,0 +1,542 @@
+[
+  {
+    "id": "65fcfa724ac4b6bffb2cf79f4151fde2ebf13575134339bf154c1c7b40d49e82",
+    "filename": "COM3_v3_2026-12-08_measured.csv",
+    "title": "Installed Adaptive v3 · 3 saved anchors",
+    "kind": "On-device calibration dump",
+    "rows": 3,
+    "origins": [
+      "COM3 / COM3_v3_2026-12-08_measured.csv / cf3c69c7-fdf3-4f02-acca-a85bd254c767 / link 12"
+    ],
+    "rank": 0
+  },
+  {
+    "id": "4acee048e17f147d4a8c3143bc5152ef3d7e4643990e2616654e9e2860819ccf",
+    "filename": "VibraSense_v6_WORKING_ANCHORS_7.csv",
+    "title": "Z-Stable v6 · 7 measured anchors",
+    "kind": "Measured working anchors",
+    "rows": 7,
+    "origins": [
+      "VibraSense_Original_Files_and_Research.zip!PROJECT_FILES/VibraSense_Damping_v1/Data/working_v6_7_anchors.csv",
+      "VibraSense_Original_Files_and_Research.zip!PROJECT_FILES/VibraSense_Updated_Calibration_2026-12-07/VibraSense_v6_WORKING_ANCHORS_7.csv"
+    ],
+    "rank": 1
+  },
+  {
+    "id": "62dbc064278ff40dbbefaf2a1df2242d8f266efe88b811cccec3dee2a25f462a",
+    "filename": "VibraSense_historical_v4_2_40_UNCHANGED.csv",
+    "title": "Historical v4.2 · 40 measured vectors",
+    "kind": "Measured three-axis session",
+    "rows": 40,
+    "origins": [
+      "VibraSense_Original_Files_and_Research.zip!PROJECT_FILES/VibraSense_Updated_Calibration_2026-12-07/VibraSense_historical_v4_2_40_UNCHANGED.csv"
+    ],
+    "rank": 2
+  },
+  {
+    "id": "9fcb7c8ae68bfd84371505b0b9194fd2e530d82d95b10a334b00d6e30b308e51",
+    "filename": "VibraSense_historical_v7_111_UNCHANGED.csv",
+    "title": "Historical v7 · 111 measured vectors",
+    "kind": "Measured three-axis session",
+    "rows": 111,
+    "origins": [
+      "VibraSense_Original_Files_and_Research.zip!PROJECT_FILES/VibraSense_Updated_Calibration_2026-12-07/VibraSense_historical_v7_111_UNCHANGED.csv"
+    ],
+    "rank": 3
+  },
+  {
+    "id": "36f1f82c78f90ee16be0eca648438efdddba5cafb8c8e5b2180428001318b742",
+    "filename": "GY273_recovered_calibration_2026-12-03.csv",
+    "title": "Early scalar survey · 41 readings",
+    "kind": "Reported field in µT",
+    "rows": 41,
+    "origins": [
+      "VibraSense_Original_Files_and_Research.zip!PROJECT_FILES/GY273_recovered_calibration_2026-12-03.csv",
+      "VibraSense_Original_Files_and_Research.zip!PROJECT_FILES/VibraSense_ZSmart_v5/Data/older_scalar_survey_UNMIXED.csv",
+      "VibraSense_Original_Files_and_Research.zip!PROJECT_FILES/VibraSense_Z_XY_v4_1/Data/Earlier_scalar_survey_separate_units.csv",
+      "VibraSense_Original_Files_and_Research.zip!PROJECT_FILES/VibraSense_Z_XY_v4_2_LINK_FIXED/Data/Earlier_scalar_survey_separate_units.csv",
+      "Codes and tests arduino/VibraSense_Z_Distance_Research_v2_LCD1602/VibraSense_Z_Research_v2/Data/older_scalar_field_survey_separate_units.csv",
+      "Codes and tests arduino/VibraSense_Z_XY_v4_2_LINK_FIXED_COMPLETE/Data/Earlier_scalar_survey_separate_units.csv"
+    ],
+    "rank": 4
+  },
+  {
+    "id": "f74448a968b196eb005964240c6b43d6cd0bd56002c61a9e4318f0f92a3130b9",
+    "filename": "VibraSense_ALL_SESSIONS_158_POINTS.csv",
+    "title": "Session index · 158 measured vectors",
+    "kind": "Grouped original records",
+    "rows": 158,
+    "origins": [
+      "VibraSense_Original_Files_and_Research.zip!PROJECT_FILES/VibraSense_Updated_Calibration_2026-12-07/VibraSense_ALL_SESSIONS_158_POINTS.csv"
+    ],
+    "rank": 5
+  },
+  {
+    "id": "34191e099589a61c1639fba967f0a54d306d3838cfe87585eddb267c4d41a261",
+    "filename": "2026-12-07_user_peak_transcription.csv",
+    "title": "Damping v1.3 · 128 recorded extrema",
+    "kind": "Measured magnetic extrema",
+    "rows": 128,
+    "origins": [
+      "VibraSense_Original_Files_and_Research.zip!PROJECT_FILES/VibraSense_Damping_v1_3/Data/2026-12-07_user_peak_transcription.csv",
+      "Codes and tests arduino/VibraSense_Damping_v1_3_COMPLETE/Data/2026-12-07_user_peak_transcription.csv"
+    ],
+    "rank": 6
+  },
+  {
+    "id": "d565afd7c2b0e2dd81e49c21c210e6b63d0e8d64759284f692d3c15d34c327f3",
+    "filename": "111_original_measurements_UNCHANGED.csv",
+    "title": "111 original measurements UNCHANGED",
+    "kind": "Historical measured data / source subset",
+    "rows": 111,
+    "origins": [
+      "Codes and tests arduino/VibraSense_Z_Distance_Research_v2_LCD1602/VibraSense_Z_Research_v2/Data/111_original_measurements_UNCHANGED.csv"
+    ],
+    "rank": 7
+  },
+  {
+    "id": "643321cd8467f896bd99fe1e16bf920c02288329a13ca8e9a546a771259534cc",
+    "filename": "EXPERIMENTAL_lateral_sensitivity_scenarios_NOT_measurements.csv",
+    "title": "EXPERIMENTAL lateral sensitivity scenarios NOT measurements",
+    "kind": "Modeled or mixed evidence / see row labels",
+    "rows": 10,
+    "origins": [
+      "VibraSense_Original_Files_and_Research.zip!PROJECT_FILES/VibraSense_Z_Priority_v8/Data/EXPERIMENTAL_lateral_sensitivity_scenarios_NOT_measurements.csv",
+      "Codes and tests arduino/VibraSense_Z_Priority_v8_Full_Package/VibraSense_Z_Priority_v8/Data/EXPERIMENTAL_lateral_sensitivity_scenarios_NOT_measurements.csv"
+    ],
+    "rank": 7
+  },
+  {
+    "id": "95487e5b8df7e0cfb0ea1f2e52e741021298dcbcbb73d43564d76a0bbc2f11f9",
+    "filename": "INDEPENDENT_RULER_VALIDATION_POSITIONS.csv",
+    "title": "INDEPENDENT RULER VALIDATION POSITIONS",
+    "kind": "Position plan / see row evidence",
+    "rows": 10,
+    "origins": [
+      "VibraSense_Original_Files_and_Research.zip!PROJECT_FILES/VibraSense_Z_XY_v4_1/Data/INDEPENDENT_RULER_VALIDATION_POSITIONS.csv",
+      "VibraSense_Original_Files_and_Research.zip!PROJECT_FILES/VibraSense_Z_XY_v4_2_LINK_FIXED/Data/INDEPENDENT_RULER_VALIDATION_POSITIONS.csv",
+      "Codes and tests arduino/VibraSense_Z_XY_v4_2_LINK_FIXED_COMPLETE/Data/INDEPENDENT_RULER_VALIDATION_POSITIONS.csv"
+    ],
+    "rank": 7
+  },
+  {
+    "id": "3a0740bed4a130f915e32b16476a03e9200e39444fd1cf0c3f87261d9efd265b",
+    "filename": "MASTER_measured_plus_interpolated_paths.csv",
+    "title": "MASTER measured plus interpolated paths",
+    "kind": "Modeled or mixed evidence / see row labels",
+    "rows": 607,
+    "origins": [
+      "VibraSense_Original_Files_and_Research.zip!PROJECT_FILES/VibraSense_Recovery/MASTER_measured_plus_interpolated_paths.csv",
+      "VibraSense_Original_Files_and_Research.zip!PROJECT_FILES/VibraSense_Recovery_Deliverable/Data/MASTER_measured_plus_interpolated_paths.csv",
+      "VibraSense_Original_Files_and_Research.zip!PROJECT_FILES/VibraSense_Z_Priority_v8/Data/previous_recovered_paths_labeled.csv",
+      "Codes and tests arduino/VibraSense_Z_Priority_v8_Full_Package/VibraSense_Z_Priority_v8/Data/previous_recovered_paths_labeled.csv"
+    ],
+    "rank": 7
+  },
+  {
+    "id": "f1054ac8667fad6171dc0d491cfeefeddf2c3c673388032de888bf30bbe60479",
+    "filename": "Original_629_position_plan_with_recovery_status.csv",
+    "title": "Original 629 position plan with recovery status",
+    "kind": "Position plan / see row evidence",
+    "rows": 629,
+    "origins": [
+      "VibraSense_Original_Files_and_Research.zip!PROJECT_FILES/VibraSense_Recovery/Original_629_position_plan_with_recovery_status.csv",
+      "VibraSense_Original_Files_and_Research.zip!PROJECT_FILES/VibraSense_Recovery_Deliverable/Data/Original_629_position_plan_with_recovery_status.csv",
+      "VibraSense_Original_Files_and_Research.zip!PROJECT_FILES/VibraSense_Z_Priority_v8/Data/original_629_point_plan_status.csv",
+      "Codes and tests arduino/VibraSense_Z_Priority_v8_Full_Package/VibraSense_Z_Priority_v8/Data/original_629_point_plan_status.csv"
+    ],
+    "rank": 7
+  },
+  {
+    "id": "6418d30886f2c1f7cdb4c4f75fe5782d6c4fdb968bd888fe7b5c067fee2ea7e2",
+    "filename": "RECOMMENDED_NEW_CURRENT_SETUP_POINTS.csv",
+    "title": "RECOMMENDED NEW CURRENT SETUP POINTS",
+    "kind": "Position plan / see row evidence",
+    "rows": 21,
+    "origins": [
+      "VibraSense_Original_Files_and_Research.zip!PROJECT_FILES/VibraSense_Z_Adaptive_v3/Data/RECOMMENDED_NEW_CURRENT_SETUP_POINTS.csv",
+      "Codes and tests arduino/VibraSense_Z_Adaptive_v3_Corrected_LCD1602/VibraSense_Z_Adaptive_v3/Data/RECOMMENDED_NEW_CURRENT_SETUP_POINTS.csv"
+    ],
+    "rank": 7
+  },
+  {
+    "id": "499fafd3b90b1bdf3317bfddb83f2b878ab23744cdb6d8d7dca0ca8a93e6eaa1",
+    "filename": "SUGGESTED_107_CURRENT_CALIBRATION_POSITIONS.csv",
+    "title": "SUGGESTED 107 CURRENT CALIBRATION POSITIONS",
+    "kind": "Position plan / see row evidence",
+    "rows": 107,
+    "origins": [
+      "VibraSense_Original_Files_and_Research.zip!PROJECT_FILES/VibraSense_Z_XY_v4/Data/SUGGESTED_107_CURRENT_CALIBRATION_POSITIONS.csv",
+      "VibraSense_Original_Files_and_Research.zip!PROJECT_FILES/VibraSense_Z_XY_v4_1/Data/SUGGESTED_107_CURRENT_CALIBRATION_POSITIONS.csv",
+      "VibraSense_Original_Files_and_Research.zip!PROJECT_FILES/VibraSense_Z_XY_v4_2_LINK_FIXED/Data/SUGGESTED_107_CURRENT_CALIBRATION_POSITIONS.csv",
+      "Codes and tests arduino/VibraSense_Z_XY_v4_2_LINK_FIXED_COMPLETE/Data/SUGGESTED_107_CURRENT_CALIBRATION_POSITIONS.csv"
+    ],
+    "rank": 7
+  },
+  {
+    "id": "9c629e3ccb7df034a87d2ac5d4676c64df67fb6bb646f3910548bc472c3a30a3",
+    "filename": "SYNTHETIC_example_not_real.csv",
+    "title": "SYNTHETIC example not real",
+    "kind": "Derived analysis or test evidence",
+    "rows": 900,
+    "origins": [
+      "VibraSense_Original_Files_and_Research.zip!PROJECT_FILES/VibraSense_Z_Priority_v8/Analysis/SYNTHETIC_example_not_real.csv",
+      "Codes and tests arduino/VibraSense_Z_Priority_v8_Full_Package/VibraSense_Z_Priority_v8/Analysis/SYNTHETIC_example_not_real.csv"
+    ],
+    "rank": 7
+  },
+  {
+    "id": "938e64a45c832ee479ee9aab7d5c8c7772e6b70399dc8064bc8671ef6ccfb8b8",
+    "filename": "TEST_REFERENCE_RESULTS.csv",
+    "title": "TEST REFERENCE RESULTS",
+    "kind": "Derived analysis or test evidence",
+    "rows": 3,
+    "origins": [
+      "VibraSense_Original_Files_and_Research.zip!PROJECT_FILES/VibraSense_ZSmart_v5_1_BiasFix/TEST_REFERENCE_RESULTS.csv",
+      "Codes and tests arduino/VibraSense_ZSmart_v5_1_BiasFix_COMPLETE/TEST_REFERENCE_RESULTS.csv"
+    ],
+    "rank": 7
+  },
+  {
+    "id": "3b0a098247f7fcfe8d7eea217dab06ad060019cc6e91286f4866a15568d544ba",
+    "filename": "VALIDATION_TEMPLATE.csv",
+    "title": "VALIDATION TEMPLATE",
+    "kind": "Position plan / see row evidence",
+    "rows": 7,
+    "origins": [
+      "Codes and tests arduino/VibraSense_Z_Distance_Research_v2_LCD1602/VibraSense_Z_Research_v2/Data/VALIDATION_TEMPLATE.csv"
+    ],
+    "rank": 7
+  },
+  {
+    "id": "06ca5181f1584c332eb1e03fdeabf78419d2779920d9bd854178969cee25fbd5",
+    "filename": "VibraSense_Calibration_Checklist.csv",
+    "title": "VibraSense Calibration Checklist",
+    "kind": "Position plan / see row evidence",
+    "rows": 124,
+    "origins": [
+      "VibraSense_Original_Files_and_Research.zip!PROJECT_FILES/VibraSense_3D_Calibration_v5/VibraSense_Calibration_Checklist.csv"
+    ],
+    "rank": 7
+  },
+  {
+    "id": "00337ca62a2ee1dbbb2223558e4137227a33764aed040e25e0918427ce167b96",
+    "filename": "VibraSense_Calibration_Plan.csv",
+    "title": "VibraSense Calibration Plan",
+    "kind": "Position plan / see row evidence",
+    "rows": 629,
+    "origins": [
+      "VibraSense_Original_Files_and_Research.zip!PROJECT_FILES/VibraSense_3D_v6/VibraSense_Calibration_Plan.csv",
+      "VibraSense_Original_Files_and_Research.zip!PROJECT_FILES/VibraSense_3D_v7/VibraSense_Calibration_Plan.csv",
+      "VibraSense_Original_Files_and_Research.zip!PROJECT_FILES/VibraSense_3D_v7_2/VibraSense_Calibration_Plan.csv",
+      "VibraSense_Original_Files_and_Research.zip!PROJECT_FILES/VibraSense_3D_v7_3/VibraSense_Calibration_Plan.csv",
+      "VibraSense_Original_Files_and_Research.zip!PROJECT_FILES/VibraSense_3D_v7_4/VibraSense_Calibration_Plan.csv",
+      "Codes and tests arduino/VibraSense_3D_v7_4_RAM_FIXED/VibraSense_3D_v7_4/VibraSense_Calibration_Plan.csv"
+    ],
+    "rank": 7
+  },
+  {
+    "id": "9df16cdfd0f8274624d2a88b0e0f1c0d238da7cc8e9b653c53658e611fba5d8d",
+    "filename": "X_at_60mm_original.csv",
+    "title": "X at 60mm original",
+    "kind": "Historical measured data / source subset",
+    "rows": 34,
+    "origins": [
+      "Codes and tests arduino/VibraSense_Z_Distance_Research_v2_LCD1602/VibraSense_Z_Research_v2/Data/X_at_60mm_original.csv"
+    ],
+    "rank": 7
+  },
+  {
+    "id": "d9600549129e3338c6e0f65bea34eecdf5e84f638fd415731ac9f54d5204ae44",
+    "filename": "X_at_Z60_minus200_to200mm_1mm.csv",
+    "title": "X at Z60 minus200 to200mm 1mm",
+    "kind": "Modeled path / see row evidence",
+    "rows": 401,
+    "origins": [
+      "VibraSense_Original_Files_and_Research.zip!PROJECT_FILES/VibraSense_Recovery/X_at_Z60_minus200_to200mm_1mm.csv",
+      "VibraSense_Original_Files_and_Research.zip!PROJECT_FILES/VibraSense_Recovery_Deliverable/Data/X_at_Z60_minus200_to200mm_1mm.csv",
+      "VibraSense_Original_Files_and_Research.zip!PROJECT_FILES/VibraSense_Z_Priority_v8/Data/X_at_Z60_interpolated_1mm.csv",
+      "Codes and tests arduino/VibraSense_Z_Priority_v8_Full_Package/VibraSense_Z_Priority_v8/Data/X_at_Z60_interpolated_1mm.csv"
+    ],
+    "rank": 7
+  },
+  {
+    "id": "5e5c3d86ea90cfe54a37261d81ecd7e221d4abdb6914056212c6b4f1af0f9dc1",
+    "filename": "Z_50_200_original_anchors.csv",
+    "title": "Z 50 200 original anchors",
+    "kind": "Historical measured data / source subset",
+    "rows": 31,
+    "origins": [
+      "Codes and tests arduino/VibraSense_Z_Distance_Research_v2_LCD1602/VibraSense_Z_Research_v2/Data/Z_50_200_original_anchors.csv"
+    ],
+    "rank": 7
+  },
+  {
+    "id": "ffd24780e20471e7e5dc1d494be606b350545c26d85594318a880c51a9935dda",
+    "filename": "Z_coarse_50_to_200mm_1mm.csv",
+    "title": "Z coarse 50 to 200mm 1mm",
+    "kind": "Modeled path / see row evidence",
+    "rows": 151,
+    "origins": [
+      "VibraSense_Original_Files_and_Research.zip!PROJECT_FILES/VibraSense_Recovery/Z_coarse_50_to_200mm_1mm.csv",
+      "VibraSense_Original_Files_and_Research.zip!PROJECT_FILES/VibraSense_Recovery_Deliverable/Data/Z_coarse_50_to_200mm_1mm.csv"
+    ],
+    "rank": 7
+  },
+  {
+    "id": "1abfd2937660da77d6463d09b4d286b52d4ca3437275284ae10cc321bd7ada21",
+    "filename": "Z_coarse_interpolated_1mm.csv",
+    "title": "Z coarse interpolated 1mm",
+    "kind": "Modeled path / see row evidence",
+    "rows": 151,
+    "origins": [
+      "VibraSense_Original_Files_and_Research.zip!PROJECT_FILES/VibraSense_Z_Priority_v8/Data/Z_coarse_interpolated_1mm.csv",
+      "Codes and tests arduino/VibraSense_Z_Priority_v8_Full_Package/VibraSense_Z_Priority_v8/Data/Z_coarse_interpolated_1mm.csv"
+    ],
+    "rank": 7
+  },
+  {
+    "id": "f3884657adce49a32fa14d39d6631d95cabfa65e9e014a68f0ca0cb2e5270b61",
+    "filename": "Z_dense_77_to_124mm_1mm.csv",
+    "title": "Z dense 77 to 124mm 1mm",
+    "kind": "Modeled path / see row evidence",
+    "rows": 48,
+    "origins": [
+      "VibraSense_Original_Files_and_Research.zip!PROJECT_FILES/VibraSense_Recovery/Z_dense_77_to_124mm_1mm.csv",
+      "VibraSense_Original_Files_and_Research.zip!PROJECT_FILES/VibraSense_Recovery_Deliverable/Data/Z_dense_77_to_124mm_1mm.csv"
+    ],
+    "rank": 7
+  },
+  {
+    "id": "767a15d9730d0d522b0402be7c5e4454d7b6c6bba5fe31ffc05bbb55c6e6a61b",
+    "filename": "Z_dense_independent_session.csv",
+    "title": "Z dense independent session",
+    "kind": "Historical measured data / source subset",
+    "rows": 39,
+    "origins": [
+      "Codes and tests arduino/VibraSense_Z_Distance_Research_v2_LCD1602/VibraSense_Z_Research_v2/Data/Z_dense_independent_session.csv"
+    ],
+    "rank": 7
+  },
+  {
+    "id": "ecb8f2f1a6b4a182db6e10e89fb2b7f3299ec4eee386a7c2fcf932925628bb77",
+    "filename": "Z_fine_interpolated_1mm.csv",
+    "title": "Z fine interpolated 1mm",
+    "kind": "Modeled path / see row evidence",
+    "rows": 48,
+    "origins": [
+      "VibraSense_Original_Files_and_Research.zip!PROJECT_FILES/VibraSense_Z_Priority_v8/Data/Z_fine_interpolated_1mm.csv",
+      "Codes and tests arduino/VibraSense_Z_Priority_v8_Full_Package/VibraSense_Z_Priority_v8/Data/Z_fine_interpolated_1mm.csv"
+    ],
+    "rank": 7
+  },
+  {
+    "id": "2e3afc27467658d0ec00e0ea5a81e29b4ed64c5adca4904ae4a596ea95d572d3",
+    "filename": "benchmark_results.csv",
+    "title": "benchmark results",
+    "kind": "Derived analysis or test evidence",
+    "rows": 8,
+    "origins": [
+      "VibraSense_Original_Files_and_Research.zip!PROJECT_FILES/VibraSense_Z_Adaptive_v3/Tests/benchmark_results.csv",
+      "Codes and tests arduino/VibraSense_Z_Adaptive_v3_Corrected_LCD1602/VibraSense_Z_Adaptive_v3/Tests/benchmark_results.csv"
+    ],
+    "rank": 7
+  },
+  {
+    "id": "65a792ff013d2616b19227dc2bf9a1e56ab42d4b44e538405859ea6681150e1b",
+    "filename": "calibration_session_difference_analysis.csv",
+    "title": "calibration session difference analysis",
+    "kind": "Derived analysis or test evidence",
+    "rows": 39,
+    "origins": [
+      "Codes and tests arduino/VibraSense_Z_Distance_Research_v2_LCD1602/VibraSense_Z_Research_v2/Data/calibration_session_difference_analysis.csv"
+    ],
+    "rank": 7
+  },
+  {
+    "id": "0578b9880d83fd6e398740fe2578d78cefae8d6c6a04ebb80e92881ea9110b5f",
+    "filename": "centerline_leave_one_out.csv",
+    "title": "centerline leave one out",
+    "kind": "Derived analysis or test evidence",
+    "rows": 30,
+    "origins": [
+      "VibraSense_Original_Files_and_Research.zip!PROJECT_FILES/VibraSense_ZSmart_v5/Tests/centerline_leave_one_out.csv"
+    ],
+    "rank": 7
+  },
+  {
+    "id": "8421df6e1ebea12ea67b87c5949bf8179161b067eeb5ed2b33e5f02b320d24f4",
+    "filename": "current_40_measured_UNCHANGED.csv",
+    "title": "current 40 measured UNCHANGED",
+    "kind": "Historical measured data / source subset",
+    "rows": 40,
+    "origins": [
+      "VibraSense_Original_Files_and_Research.zip!PROJECT_FILES/VibraSense_ZSmart_v5/Data/current_40_measured_UNCHANGED.csv",
+      "VibraSense_Original_Files_and_Research.zip!PROJECT_FILES/VibraSense_Z_Stable_v6/Analysis/most_recent_40_measured_UNCHANGED.csv"
+    ],
+    "rank": 7
+  },
+  {
+    "id": "3d81410480fbefc0cc950f89e98f8c11851071d8160185bc800232e7462c2b70",
+    "filename": "interpolated_Z45_to200_1mm_CLEARLY_LABELED.csv",
+    "title": "interpolated Z45 to200 1mm CLEARLY LABELED",
+    "kind": "Modeled path / see row evidence",
+    "rows": 156,
+    "origins": [
+      "VibraSense_Original_Files_and_Research.zip!PROJECT_FILES/VibraSense_ZSmart_v5/Data/interpolated_Z45_to200_1mm_CLEARLY_LABELED.csv"
+    ],
+    "rank": 7
+  },
+  {
+    "id": "550d2a0049d4513fc5121c1b40d37ad9a066e8ff49e758c09bd211d8975b4fe8",
+    "filename": "leave_one_out_validation.csv",
+    "title": "leave one out validation",
+    "kind": "Derived analysis or test evidence",
+    "rows": 80,
+    "origins": [
+      "VibraSense_Original_Files_and_Research.zip!PROJECT_FILES/VibraSense_Recovery/leave_one_out_validation.csv",
+      "VibraSense_Original_Files_and_Research.zip!PROJECT_FILES/VibraSense_Recovery_Deliverable/Data/leave_one_out_validation.csv"
+    ],
+    "rank": 7
+  },
+  {
+    "id": "258870d349822793a033b055cfb3ffcb94fb0de415009acbd261dacdfbc4bbe1",
+    "filename": "measured_Z_calibration_50_to_200mm.csv",
+    "title": "measured Z calibration 50 to 200mm",
+    "kind": "Historical measured data / source subset",
+    "rows": 31,
+    "origins": [
+      "VibraSense_Original_Files_and_Research.zip!PROJECT_FILES/VibraSense_Simple_Distance/measured_Z_calibration_50_to_200mm.csv",
+      "VibraSense_Original_Files_and_Research.zip!PROJECT_FILES/VibraSense_Simple_Distance_v1_1_FIXED/measured_Z_calibration_50_to_200mm.csv",
+      "VibraSense_Original_Files_and_Research.zip!PROJECT_FILES/VibraSense_Simple_Distance_v1_2/measured_Z_calibration_50_to_200mm.csv",
+      "Codes and tests arduino/VibraSense_Simple_Distance_Display/VibraSense_Simple_Distance/measured_Z_calibration_50_to_200mm.csv",
+      "Codes and tests arduino/VibraSense_Simple_Distance_v1_2_VERIFIED/VibraSense_Simple_Distance_v1_2/measured_Z_calibration_50_to_200mm.csv"
+    ],
+    "rank": 7
+  },
+  {
+    "id": "840e7bae76d2b286f89823e1aeaa4ce3beb9220e2538833a86edaa4f3bdc672e",
+    "filename": "measured_original.csv",
+    "title": "measured original",
+    "kind": "Historical measured data / source subset",
+    "rows": 111,
+    "origins": [
+      "VibraSense_Original_Files_and_Research.zip!PROJECT_FILES/VibraSense_Recovery/measured_original.csv",
+      "VibraSense_Original_Files_and_Research.zip!PROJECT_FILES/VibraSense_Recovery_Deliverable/Data/measured_original.csv",
+      "VibraSense_Original_Files_and_Research.zip!PROJECT_FILES/VibraSense_ZSmart_v5/Data/older_111_UNMIXED.csv",
+      "VibraSense_Original_Files_and_Research.zip!PROJECT_FILES/VibraSense_Z_Adaptive_v3/Data/111_original_measurements_UNCHANGED.csv",
+      "VibraSense_Original_Files_and_Research.zip!PROJECT_FILES/VibraSense_Z_Priority_v8/Data/measured_original_111.csv",
+      "VibraSense_Original_Files_and_Research.zip!PROJECT_FILES/VibraSense_Z_Stable_v6/Analysis/older_111_measured_NOT_MERGED.csv",
+      "VibraSense_Original_Files_and_Research.zip!PROJECT_FILES/VibraSense_Z_XY_v4_1/Data/Original_111_three_axis_measured.csv",
+      "VibraSense_Original_Files_and_Research.zip!PROJECT_FILES/VibraSense_Z_XY_v4_2_LINK_FIXED/Data/Original_111_three_axis_measured.csv",
+      "Codes and tests arduino/VibraSense_Z_Adaptive_v3_Corrected_LCD1602/VibraSense_Z_Adaptive_v3/Data/111_original_measurements_UNCHANGED.csv",
+      "Codes and tests arduino/VibraSense_Z_Priority_v8_Full_Package/VibraSense_Z_Priority_v8/Data/measured_original_111.csv",
+      "Codes and tests arduino/VibraSense_Z_XY_v4_2_LINK_FIXED_COMPLETE/Data/Original_111_three_axis_measured.csv"
+    ],
+    "rank": 7
+  },
+  {
+    "id": "01d0cb069f5b04d21e0d1e81439ba050dae6a98ddb109c4de463942b983e5e74",
+    "filename": "ml_benchmark_results.csv",
+    "title": "ml benchmark results",
+    "kind": "Derived analysis or test evidence",
+    "rows": 5,
+    "origins": [
+      "VibraSense_Original_Files_and_Research.zip!PROJECT_FILES/VibraSense_Z_Adaptive_v3/Tests/ml_benchmark_results.csv",
+      "Codes and tests arduino/VibraSense_Z_Adaptive_v3_Corrected_LCD1602/VibraSense_Z_Adaptive_v3/Tests/ml_benchmark_results.csv"
+    ],
+    "rank": 7
+  },
+  {
+    "id": "2d336242878a3de7256b31847099aafa88ee7d6c20b8cd5ee6992f3e1c6d7e76",
+    "filename": "off_axis_bias_without_correction.csv",
+    "title": "off axis bias without correction",
+    "kind": "Derived analysis or test evidence",
+    "rows": 7,
+    "origins": [
+      "VibraSense_Original_Files_and_Research.zip!PROJECT_FILES/VibraSense_ZSmart_v5/Tests/off_axis_bias_without_correction.csv"
+    ],
+    "rank": 7
+  },
+  {
+    "id": "26e9e4ba8ca19c4d37ded73bad4f6028c5bba06189604b2e6dd4aa2218dca97e",
+    "filename": "old_vs_current_not_mergeable.csv",
+    "title": "old vs current not mergeable",
+    "kind": "Derived analysis or test evidence",
+    "rows": 32,
+    "origins": [
+      "VibraSense_Original_Files_and_Research.zip!PROJECT_FILES/VibraSense_ZSmart_v5/Tests/old_vs_current_not_mergeable.csv"
+    ],
+    "rank": 7
+  },
+  {
+    "id": "aa05a716880d895e9a56c2f55c14899f3ced482bc6f018ae038f9f421334a314",
+    "filename": "quality_flags_original_points.csv",
+    "title": "quality flags original points",
+    "kind": "Historical measured data / source subset",
+    "rows": 111,
+    "origins": [
+      "VibraSense_Original_Files_and_Research.zip!PROJECT_FILES/VibraSense_Recovery/quality_flags_original_points.csv",
+      "VibraSense_Original_Files_and_Research.zip!PROJECT_FILES/VibraSense_Recovery_Deliverable/Data/quality_flags_original_points.csv"
+    ],
+    "rank": 7
+  },
+  {
+    "id": "915e6618d9f188d133612c5962c9906f99450733ff65dcd6dc8ec108f24ce6b7",
+    "filename": "truth_coarse_no_x.csv",
+    "title": "truth coarse no x",
+    "kind": "Derived analysis or test evidence",
+    "rows": 900,
+    "origins": [
+      "VibraSense_Original_Files_and_Research.zip!PROJECT_FILES/VibraSense_Z_Priority_v8/Tests/truth_coarse_no_x.csv"
+    ],
+    "rank": 7
+  },
+  {
+    "id": "85642be5c7774907a6152727bf5acc5bca6b67d95383ba21464e7cdfc919048d",
+    "filename": "truth_coarse_with_x.csv",
+    "title": "truth coarse with x",
+    "kind": "Derived analysis or test evidence",
+    "rows": 900,
+    "origins": [
+      "VibraSense_Original_Files_and_Research.zip!PROJECT_FILES/VibraSense_Z_Priority_v8/Tests/truth_coarse_with_x.csv",
+      "VibraSense_Original_Files_and_Research.zip!PROJECT_FILES/VibraSense_Z_Priority_v8/Tests/truth_fine_with_x.csv"
+    ],
+    "rank": 7
+  },
+  {
+    "id": "01a9c7a50d2c7f1e87c6311741f843cddd55a58dbe788ba4566fdea13eae444c",
+    "filename": "truth_xslope0.csv",
+    "title": "truth xslope0",
+    "kind": "Derived analysis or test evidence",
+    "rows": 900,
+    "origins": [
+      "VibraSense_Original_Files_and_Research.zip!PROJECT_FILES/VibraSense_Z_Priority_v8/Tests/truth_xslope0.csv",
+      "VibraSense_Original_Files_and_Research.zip!PROJECT_FILES/VibraSense_Z_Priority_v8/Tests/truth_xslope2.csv"
+    ],
+    "rank": 7
+  },
+  {
+    "id": "a5bacd1b1cf844f2cc9f63230c8e1c4d008d0f424a5b540aa228247b577eb977",
+    "filename": "truth_yhyp.csv",
+    "title": "truth yhyp",
+    "kind": "Derived analysis or test evidence",
+    "rows": 900,
+    "origins": [
+      "VibraSense_Original_Files_and_Research.zip!PROJECT_FILES/VibraSense_Z_Priority_v8/Tests/truth_yhyp.csv"
+    ],
+    "rank": 7
+  },
+  {
+    "id": "001257da590b65175642358c54ab42b13aa5779a1b185065e6a4362a381e004f",
+    "filename": "user_triplet_magnetic_amplitudes.csv",
+    "title": "user triplet magnetic amplitudes",
+    "kind": "Derived analysis or test evidence",
+    "rows": 124,
+    "origins": [
+      "VibraSense_Original_Files_and_Research.zip!PROJECT_FILES/VibraSense_Damping_v1_3/Data/user_triplet_magnetic_amplitudes.csv",
+      "Codes and tests arduino/VibraSense_Damping_v1_3_COMPLETE/Data/user_triplet_magnetic_amplitudes.csv"
+    ],
+    "rank": 7
+  }
+]

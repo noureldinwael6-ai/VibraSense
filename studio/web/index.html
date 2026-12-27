@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VibraSense Studio — Intelligent Laboratory</title><meta name="theme-color" content="#102c38">
+<link rel="stylesheet" href="/web/styles.css"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23112e3b'/%3E%3Cpath d='M9 34h10l6-16 10 30 7-19 5 5h8' stroke='%2349d7c6' stroke-width='5' fill='none' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="/web/scientist.css"><script src="/web/scientist.js"></script>
+<link rel="stylesheet" href="/web/damping.css"><link rel="stylesheet" href="/web/exhibition.css"></head><body>
+<div id="app">
+ <aside class="sidebar">
+  <a class="brand" href="#home" aria-label="VibraSense home"><div class="brand-icon"><svg viewBox="0 0 40 40" fill="none"><path d="M3 21h8l5-12 8 23 6-13 3 2h4" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="brand-word"><strong>VibraSense</strong><span>LABORATORY STUDIO</span></div></a>
+  <div class="nav-caption">WORKSPACE</div>
+  <nav id="main-nav" aria-label="Main navigation">
+   <button class="nav-link" data-page="calibrate"><span class="nav-symbol">◇</span><span>Calibration</span></button>
+   <button class="nav-link" data-page="sample"><span class="nav-symbol">◉</span><span>Test fluid</span></button>
+   <button class="nav-link" data-page="simulation"><span class="nav-symbol">∿</span><span>Simulation</span></button>
+   <button class="nav-link" data-page="records"><span class="nav-symbol">▥</span><span>Analysis &amp; library</span></button>
+   <div class="nav-caption inside">SUPPORT</div>
+   <button class="nav-link" data-page="handbook"><span class="nav-symbol">?</span><span>Help &amp; equations</span></button>
+   <details class="lab-tools"><summary>More tools</summary>
+   <button class="nav-link" data-page="classic"><span class="nav-symbol">◫</span><span>Classic overview</span></button>
+   <button class="nav-link" data-page="exhibition"><span class="nav-symbol">◎</span><span>Exhibition</span></button>
+   <button class="nav-link" data-page="test"><span class="nav-symbol">◉</span><span>Classic test</span></button>
+   <button class="nav-link" data-page="known"><span class="nav-symbol">◈</span><span>Classic calibration</span></button>
+   <button class="nav-link" data-page="sensor"><span class="nav-symbol">⌁</span><span>Sensors &amp; distance</span></button>
+   <div class="nav-caption inside">ANALYSIS</div>
+   <a class="nav-link" href="/web/bench.html"><span class="nav-symbol">∿</span><span>Fluid comparisons</span></a>
+   <a class="nav-link" href="/web/hub.html"><span class="nav-symbol">◇</span><span>Calibration hub</span></a>
+   <button class="nav-link" data-page="library"><span class="nav-symbol">▦</span><span>Calibration library</span></button>
+
+   <button class="nav-link" data-page="results"><span class="nav-symbol">▥</span><span>Results &amp; analysis</span></button>
+   <button class="nav-link" data-page="scientist"><span class="nav-symbol">✧</span><span>AI scientist</span></button>
+   <button class="nav-link" data-page="history"><span class="nav-symbol">▤</span><span>Experiments &amp; exports</span></button>
+   <button class="nav-link" data-page="advanced"><span class="nav-symbol">⚙</span><span>Settings &amp; help</span></button>
+  <a class="nav-link" href="/web/release.html"><span class="nav-symbol">↗</span><span>Setup &amp; firmware</span></a>
+   </details>
+  </nav>
+  <div class="sidebar-bottom"><div class="version-tag"><span class="status-light"></span><div><strong>Offline-first</strong><span>Measurement data stays on your PC</span></div></div><p>Mechanical &amp; Aerospace Engineering<br>Alexandria University</p></div>
+ </aside>
+ <main class="main-shell">
+  <header class="topbar"><button id="mobile-menu" type="button" aria-expanded="false" aria-controls="main-nav">Menu</button><div class="mobile-brand">VibraSense <span>07</span></div><div class="crumb"><span id="crumb-title">Overview</span><span class="crumb-chevron">/</span><span class="crumb-sub">Laboratory workspace</span></div><div class="top-actions"><div id="view-mode"></div><span class="top-live" id="top-live"><span class="ping"></span>Not connected</span><button class="btn btn-outline btn-sm" id="device-button" data-act="open-connect">Connect ESP32</button><button class="icon-btn" aria-label="Help" data-page="handbook">?</button></div></header>
+  <div id="main-status" class="offline-ribbon"><strong>Hardware connection:</strong> Select Connect ESP32 or try a clearly labeled demonstration without hardware.</div>
+  <div tabindex="-1" id="view" class="view loading-page"><div class="loader"></div><p>Loading your laboratory...</p></div>
+  <footer class="footer"><span>VibraSense Studio · Direct damping</span><span>Research estimates · check with independent standards</span><span id="footer-clock">Local only</span></footer>
+ </main>
+</div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<div id="modal-root" aria-live="polite"></div>
+<link rel="stylesheet" href="/web/workspace.css"><link rel="stylesheet" href="/web/guided.css"><link rel="stylesheet" href="/web/lab.css"><script src="/web/workspace.js"></script>
+<script type="module" src="/web/app.js"></script>
+</body></html>

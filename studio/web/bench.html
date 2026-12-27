@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Measurement review • VibraSense</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#142f3c;background:#f2f6f5;font:15px/1.5 "Segoe UI",Arial,sans-serif}
+main,header>div{max-width:1320px;margin:auto;padding:0 clamp(12px,3vw,42px)}
+header{background:#102f3e;color:white;padding:19px 0}header a{color:#bdf4eb}header strong{font-size:19px;margin-right:auto}
+nav,.line,header>div{display:flex;align-items:center;gap:10px;flex-wrap:wrap}nav{margin:18px 0}
+h1,h2,h3,p{margin:0 0 10px}h1{font-size:clamp(24px,3vw,34px);letter-spacing:-.8px}h2{font-size:20px}h3{font-size:16px}
+section,details{padding:20px;background:white;border:1px solid #d5e1e2;border-radius:14px;margin:12px 0;min-width:0}
+summary{font-weight:650;cursor:pointer}summary+*{margin-top:15px}button,select,input,.btn{border:1px solid #bdd1d3;background:#fff;color:#143948;border-radius:8px;padding:10px 12px;font:inherit;max-width:100%;min-height:42px}
+button,.btn{font-weight:650;cursor:pointer;text-decoration:none}button:hover,.btn:hover{border-color:#087c73;background:#e4f6f3}
+button.main,button[aria-current=true]{background:#006f69;color:white}button:disabled{opacity:.5;cursor:wait}
+label{display:grid;gap:4px;font-size:14px;font-weight:600;max-width:100%}label:has(input[type=checkbox]){display:flex;align-items:center}
+input[type=checkbox]{min-height:0;accent-color:#08766d}input[type=number]{width:132px}
+small,.sub{color:#496573;font-size:14px}.grid{display:grid;grid-template-columns:minmax(260px, 30%) minmax(0,1fr);gap:16px}
+.metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:8px;margin:12px 0}
+.metric{border-radius:9px;padding:12px;background:#f1f7f7}.metric b{display:block;font-size:18px;color:#075f5d}
+.note,#status{padding:12px 15px;background:#e0f4ee;border-radius:8px;margin:10px 0;border-left:4px solid #097e70}
+.warn,#status.error{background:#fff1da;color:#76460a;border-color:#cc791c}#status:empty{display:none}#status{position:sticky;top:0;z-index:2}
+.scroll{overflow:auto;max-height:430px}table{width:100%;border-collapse:collapse;text-align:left;font-size:14px}td,th{padding:9px;border-bottom:1px solid #e3eceb;vertical-align:top}th{position:sticky;top:0;background:#f1f7f7}
+svg{width:100%;height:auto;background:#fbfdfc;border-radius:10px}svg text{fill:#365566;font-size:13px}
+a{color:#006c68}#records button{border:0;border-radius:6px;text-align:left;width:100%;font-size:14px}#records label{margin:4px 0}
+#records input{flex-shrink:0}#records button:not([aria-current=true]){background:#f2f7f6}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px;max-height:330px;overflow:auto}
+#results>section:first-child{border-top:4px solid #05867a}.line{align-items:end}.grow{flex:1;min-width:180px}
+[hidden]{display:none!important}footer{margin:24px 0;color:#526975}
+@media(max-width:820px){.grid{display:block}#records{max-height:200px}section,details{padding:14px}}
+.v3bar{display:grid;grid-template-columns:45px 1fr minmax(80px,1fr);gap:10px;font-size:14px;align-items:center}.v3bar meter{width:100%}#recovery{overflow-wrap:anywhere}#virtual{border-left:4px solid #55759b}#virtualResult{margin-top:1rem}#knownWater{min-height:auto}</style><link rel="stylesheet" href="/web/damping.css"></head><body>
+<header><div><strong>VibraSense &nbsp; / &nbsp; Laboratory Studio</strong><a href="/">Back to Studio</a><a href="/web/hub.html">Calibration hub</a></div></header>
+<main>
+<nav><h1 class="grow">Measurement review</h1><button id="newTest" class="main">Test a fluid</button></nav>
+<p class="sub">Review one viscosity estimate, combine compatible releases and keep the original evidence.</p>
+<div id="status" role="status" aria-live="polite"></div>
+<details id="virtual"><summary>Advanced simulation library · Compare repeats and matched water</summary>
+<p>Choose a bundled group of eight simulated releases and its four same-setup water controls. Changing groups clears the pairing. No measured recording or uploaded CSV can enter this library.</p>
+<div class="line"><label>Virtual group · 1 to 3,564<input id="group" type="number" min="1" max="3564" value="2379"></label>
+<label class="grow">Virtual control<select id="control"></select></label>
+<button id="simulate" class="main">Run virtual comparison</button></div>
+<p class="sub">Groups 1–2,376 use shared setups. Later groups mix fresh familiar and unfamiliar responses. Try group 2,377 for the mixed-drag challenge.</p>
+<div id="virtualResult" aria-live="polite"></div>
+</details>
+<details id="import" open><summary>Import evidence or open a saved experiment</summary>
+<p>For a ready-to-use setup, import your private <b>.vscal.json</b> file. For new evidence, choose the role and setup before importing. Files stay on this PC.</p>
+<div class="line"><label class="grow">Apparatus<select id="rig"></select></label>
+<label>Source role<select id="role"><option value="unknown">Unknown liquid</option><option value="air">Air background</option><option value="water">Known water · IAPWS</option><option value="standard">Other known liquid</option><option value="transfer">Earlier session · transfer only</option><option value="negative">Negative control</option></select></label>
+<label class="grow">RAW1 CSV, Studio ZIP or private calibration<input type="file" accept=".csv,.zip,.json" id="file"></label><button class="main" id="add">Import</button></div>
+<div class="line" style="margin-top:12px"><button id="projectCheck">Find project recordings</button>
+<label class="grow" id="projectLabel" hidden>Project file<select id="projectFiles"></select></label>
+<button id="projectOpen" hidden>Analyze project recording</button></div>
+<p id="projectInfo" class="sub" role="status">Use local recordings from this project. Opening one adds a review copy and keeps the original unchanged.</p>
+<div class="line" style="margin-top:12px"><label class="grow">Saved Studio experiments<select id="experiment"></select></label><label><input type="checkbox" id="knownWater"> Known water experiment</label><button id="open">Analyze experiment</button></div>
+</details>
+<section><div class="line"><label class="grow"><input type="checkbox" id="sameSample"> I confirm these releases are from one specimen in the same setup</label>
+<label>Independent density (kg/m³)<input id="rho" type="number" min="0.01" max="2499" step="any" placeholder="Required"></label><button id="apply">Apply</button><button id="manage">Calibration library</button></div>
+<p class="sub">Use the measured density. For a seconds CSV, enter the observed release time and temperature in the review below. Leave temperature blank if unavailable.</p>
+<details id="comparisons"><summary>Advanced Analysis · compare a private calibration</summary><label>Historical reference<select id="model"></select></label>
+<p>Choosing a reference here affects the historical comparison only. The recommended estimate automatically uses the applicable evidence.</p></details></section>
+<section id="library" hidden><h2>Calibration library</h2>
+<div class="line"><label class="grow">Find by name, fluid, temperature, firmware or setup<input type="search" id="query"></label>
+<label>Show<select id="filter"><option value="active">Available</option><option value="archived">Archived</option><option value="all">All</option></select></label>
+<label>Sort by<select id="sort"><option value="name">Name</option><option value="created">Newest</option><option value="scatter">Water spread</option></select></label></div>
+<div class="scroll" id="models"></div>
+<p>Tick recordings at left below to build a model. Include one air control and at least one comparable water release. Only compatible known standards contribute. Saving a reference correction refits the selected evidence when possible. Use New revision with no boxes checked to refit the same recordings.</p>
+<div class="line"><label class="grow">Unique calibration name<input id="name" maxlength="100"></label>
+<button id="create" class="main">Create</button><button id="revision">New revision</button><button id="rename">Rename</button><button id="clone">Clone</button></div>
+<p id="hint" class="sub" aria-live="polite"></p><div id="manageDetails"></div>
+</section>
+<div class="grid"><aside><section><h2>Recordings</h2><p class="sub">Click a trial to review it. Checkboxes select evidence for model fitting.</p>
+<label>Filter recordings<input id="find" type="search" placeholder="Role, ID, file or fluid"></label>
+<label><input type="checkbox" id="all"> Select visible evidence</label><div class="scroll" id="records"></div></section>
+<details><summary>Measured 60 g setup</summary><p>10 g spring, approximately 65 mm extension. Apparent stiffness 9.055 N/m. Effective mass 63.33 g assumes a uniform spring. 10 mm ball, 80 mm vessel diameter, 170 mm vessel depth. Sensor below.</p><p>Fill, drag radius, immersion and orientation remain unknown. The static prediction of 1.90 Hz conflicts with the observed air mode.</p></details>
+</aside><article id="results"><section><h2>Choose a recording</h2><p>Import an experiment or select a saved recording to start.</p></section></article></div>
+<footer>Studio · Offline analysis · Research estimates require independent verification</footer>
+</main><script type="module" src="bench.js"></script></body></html>
