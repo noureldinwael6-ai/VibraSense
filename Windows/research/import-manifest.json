@@ -1,0 +1,23 @@
+{
+  "instructions": "Use the two original archive names in VIBRASENSE_RESEARCH_DIR to override these compact packs. Only the named NPZ members are needed. Verify their SHA-256 before use.",
+  "members": [
+    {
+      "archive": "VibraSense_Digital_Twin_Complete_Model.zip",
+      "member": "VibraSense_DigitalTwin/current/inverse_ensemble.npz",
+      "sha256": "b00639d02ce22fff496ab8839ad7d172324bcce7197584ded4b7eaa9ade02ece",
+      "bytes": 23937657,
+      "original_archive_sha256": "9976f8c1f892eb18e91c5ae058ab97ff74049bbc13c9e62e08dbeec6c5c1ef2e",
+      "runtime_pack_sha256": "480b7039736d15e865e1a51116097e1240803ecfded84d3376d6ebe52b1b22d1",
+      "origin": "archived synthetic model"
+    },
+    {
+      "archive": "VibraSense_Mathematical_Laboratory_Core.zip",
+      "member": "VibraSense_MathLab/data/wave_bank.npz",
+      "sha256": "3eeafcd73cecc8571f1cce5350b0f89ae410c10d6ca3f59ad04a5e36149417f4",
+      "bytes": 74886877,
+      "original_archive_sha256": "175746bfc753262eb1f2b271c3fa8e62fe36bacdbd36532da04b46bd85aa9d73",
+      "runtime_pack_sha256": "a64bb551103aa07689ea2a1c01462d8cd4039236afaf2f9c75b20f551d1fcac8",
+      "origin": "archived synthetic model"
+    }
+  ]
+}
