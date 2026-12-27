@@ -2,12 +2,16 @@
 
 VibraSense is a local laboratory application for studying fluid viscosity through damped motion. An ESP32 records magnetic field and temperature data. Studio processes the signals, compares measurements with reference fluids, and keeps a record of each trial.
 
-[Run from source](#run-from-source) · [Operating guide](docs/Windows.md) · [Measurement model](PHYSICS_MODEL.md) · [Instrument setup](docs/Commissioning.md)
+**[Download VibraSense for Windows x64 (1.51 GB)](https://github.com/noureldinwael6-ai/VibraSense/releases/download/studio-match-2026.12/VibraSense-Studio-Windows-x64.zip)** · [Release notes and SHA-256](https://github.com/noureldinwael6-ai/VibraSense/releases/tag/studio-match-2026.12)
+
+The portable download includes the application, calibration references, simulation banks, local Qwen assistant, ESP32 firmware and guides. GitHub’s **Code → Download ZIP** contains the [source project](#run-from-source).
+
+[Operating guide](docs/Windows.md) · [Measurement model](PHYSICS_MODEL.md) · [Instrument setup](docs/Commissioning.md)
 
 ## Using Studio on Windows
 
-1. Choose **Code → Download ZIP** and extract the full repository, or clone it with Git. Follow the [source setup](#run-from-source) below.
-2. If you already have the separate portable Windows kit, extract it and run **Start VibraSense.bat**. Keep the console open while using Studio.
+1. Download the Windows x64 ZIP above and extract the whole archive into a new folder.
+2. Open **Codex last version** and run **Start VibraSense.bat**. Keep the console open while using Studio.
 3. Choose **Simulation** to explore the software without an instrument. For a physical test, check the [setup guide](docs/Commissioning.md) before connecting the ESP32.
 4. For a measurement, select **Calibration** for a known fluid or **Test fluid** for a sample. Confirm the instrument, sample density, sensor temperature and release count. Set equilibrium, save the initial stretch, then follow the release prompt.
 5. Review the recorded trials in **Analysis & library**. Export an experiment ZIP for a single sample or make a full backup before moving computers.
